@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Project Wall</title>
+<meta name="description" content="A Hall of Knowledge: the world's archives, libraries, museums, galleries, manuscript libraries, heritage sites, universities, science centres, gardens, theatres, bookshops and community radio on one globe.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="The Project Wall"><meta property="og:title" content="The Project Wall: Earth's halls of knowledge on one globe">
+<meta property="og:description" content="The world's archives, libraries, museums, galleries, manuscript libraries, heritage sites, universities, science centres, gardens, theatres, bookshops and community radio on one globe.">
+<meta property="og:url" content="https://servantsofknowledge.github.io/the-project-wall/"><link rel="canonical" href="https://servantsofknowledge.github.io/the-project-wall/">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="The Project Wall: Earth's halls of knowledge on one globe">
+<meta name="theme-color" content="#1c1917">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "The Project Wall", "url": "https://servantsofknowledge.github.io/the-project-wall/", "publisher": {"@type": "NGO", "name": "Servants of Knowledge", "legalName": "Anubhava Mantapa Servants of Knowledge Association", "url": "https://servantsofknowledge.in/"}}</script>
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="26" height="26"><span>The Project <b>Wall</b></span></a>
+  <nav aria-label="Sections"><a href="#globe">Globe</a><a href="#halls">Halls</a><a href="#about">About</a></nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <h1>A Hall of Knowledge for the whole Earth</h1>
+    <p class="sub">Every place from every Servants of Knowledge wall, on one globe: archives, libraries, museums, heritage sites, universities, gardens, theatres, radio and more. Fed straight from each wall, so it grows as they do, and every new wall joins it.</p>
+    <p class="total" id="total" role="status">Opening the walls…</p>
+  </section>
+
+  <section id="globe" class="band">
+    <div class="legend" id="legend" role="group" aria-label="Show or hide a hall"></div>
+    <div class="globewrap">
+      <canvas id="cv" role="img" aria-label="A globe dotted with the world's places of knowledge. Drag to turn it, pinch to zoom, tap a large dot to open it."></canvas>
+    </div>
+    <p class="maphead" id="maphead" aria-live="polite"></p>
+    <div class="toolbar"><button type="button" class="chip" id="spin">❚❚ Stop</button><button type="button" class="chip" id="near-me">📍 Near me</button><button type="button" class="chip" id="india">India</button><button type="button" class="chip" id="whole">🌍 Earth</button></div>
+    <p class="note">Drag to turn the globe, pinch or scroll to zoom. Big dots are the walls’ hand-picked places: tap one to open it. Small dots are every other place the walls know of, from Wikidata and OpenStreetMap.</p>
+    <div class="card" id="card" hidden></div>
+  </section>
+
+  <section id="halls" class="band">
+    <div class="head"><h2>The halls</h2><p class="sub">Each hall is a wall of its own, with its own map, stories and days to visit.</p></div>
+    <div class="tiles" id="tiles"></div>
+  </section>
+
+  <section id="about" class="band about">
+    <div class="aboutgrid">
+    <div>
+    <h2>About</h2>
+    <p>The Project Wall gathers every Servants of Knowledge wall into one Hall of Knowledge: the places on Earth where people keep, make and share what we know. It keeps no copy of their places. It reads each wall’s own data when you open it, so whatever a wall adds shows up here too, and a new wall appears as soon as it goes live.</p>
+    <p>Each wall builds its data with its own GitHub Actions: a hand-checked list, plus every place of its kind on Wikidata (CC0) and, for some, OpenStreetMap (© OpenStreetMap contributors, ODbL). Land outlines: Natural Earth. Code: MIT.</p>
+    <h2>Who makes this</h2>
+    <p>The Project Wall is made by <a href="https://servantsofknowledge.in/">Servants of Knowledge</a> (SOK), an Indian non-profit that digitises books and makes them openly available. Its focus is the printed heritage of India, in India’s own languages, scanned, processed and shared so that anyone can read, search and cite it.</p>
+    <p>Today SOK runs 15 scanners that it builds itself from open designs, and it digitises 10–15 lakh pages every month. It also develops the open tools that take a book from the scanner to the reader: Repub, which straightens each scan and runs text recognition on it, and Research Desk, its open library platform. Together they let a library that cannot staff several separate systems run the whole chain itself.</p>
+    <p>SOK works with libraries and institutions that hold books worth keeping. These include the Gandhi Bhavan libraries, the National Law School of India University (33,000+ books) and the Indian Academy of Sciences, as well as offline libraries gifted to science centres and trusts. SOK opens whatever Indian copyright law permits, and invites authors, their families and publishers to open more under Creative Commons licences.</p>
+    <p>The work began in 2015, when two independent digitisation efforts joined forces. Scanning started in 2018 at the Indian Academy of Sciences in Bengaluru, with early support from the Internet Archive. When COVID-19 cut off the supply of imported scanners, SOK began building its own. In 2024 it was incorporated as the Anubhava Mantapa Servants of Knowledge Association, a Section 8 non-profit company in India. The name is deliberate. Anubhava Mantapa was the assembly founded by the 12th-century social reformer Basava. It is often called India’s first parliament, and it was meant to transcend barriers of caste and gender and to open knowledge to everyone. SOK shares that aim.</p>
+    <p><i>Scanning is the new spinning.</i> If it is useful to you, please <a href="https://servantsofknowledge.in/">support Servants of Knowledge</a> so that we can keep scanning, and keep these walls free.</p>
+    <p>Conceived and built by <a href="https://omshivaprakash.github.io/">Omshivaprakash</a> for Servants of Knowledge.</p>
+    </div>
+    <aside class="sokpanel" aria-label="Servants of Knowledge at a glance">
+      <h3>Servants of Knowledge</h3>
+      <p class="tag2"><i>Scanning is the new spinning.</i></p>
+      <dl class="nums">
+        <div><dt>20+</dt><dd>Indian languages</dd></div>
+        <div><dt>1.75+ lakh</dt><dd>books, manuscripts and more</dd></div>
+        <div><dt>10–15 lakh</dt><dd>pages digitised every month</dd></div>
+        <div><dt>2015</dt><dd>when the work began; scanning since 2018</dd></div>
+      </dl>
+      <h4>Open tools</h4>
+      <ul>
+        <li><b>Repub</b>: straightens each scan and runs text recognition on it.</li>
+        <li><b><a href="https://research.servantsofknowledge.in/">Research Desk</a></b>: an open library platform, from scanner to reader.</li>
+      </ul>
+      <h4>Working with</h4>
+      <p>Gandhi Bhavan libraries, National Law School of India University, Indian Academy of Sciences, science centres and trusts.</p>
+    </aside>
+    </div>
+  </section>
+</main>
+<footer class="sok"><span>A free project of <a href="https://servantsofknowledge.in/">Servants of Knowledge</a><span class="tagline">: <i>Scanning is the new spinning.</i> Building India’s public library from the ground up.</span></span> <a class="give" href="https://servantsofknowledge.in/">♥ Support<span class="tagline"> Servants of Knowledge</span></a></footer>
+<script src="land.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

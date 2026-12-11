@@ -1,0 +1,186 @@
+// The Project Wall: every Servants of Knowledge wall on one globe. Reads each wall's data at runtime
+// (same site, ../wall-of-<key>/data/), keeps no copy and runs no data jobs of its own. A wall that isn't live yet shows as "opening soon".
+let HALLS = [];  // from walls.json: one line per wall
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const json = u => fetch(u).then(r => { if (!r.ok) throw Error(u); return r.json(); });
+const site = h => `../wall-of-${h.k}/`;
+const R = Math.PI / 180;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const strip = () => document.body.style.setProperty('--strip', `linear-gradient(${HALLS.map((h, i) => `${h.c} ${i / HALLS.length * 100}% ${(i + 1) / HALLS.length * 100}%`).join(',')})`);
+
+// ---- globe: orthographic projection, centred on (lon0, lat0), zoom k
+let lon0 = 78, lat0 = 20, k = 1, spinning = !reduce, focus = null, me = null;
+let W = 0, cx = 0, cy = 0, rad = 0;
+function proj(lon, lat) {  // -> [x, y, visible]
+  const l = (lon - lon0) * R, p = lat * R, p0 = lat0 * R, cp = Math.cos(p);
+  const x = cp * Math.sin(l), y = Math.cos(p0) * Math.sin(p) - Math.sin(p0) * cp * Math.cos(l);
+  const z = Math.sin(p0) * Math.sin(p) + Math.cos(p0) * cp * Math.cos(l);
+  return [cx + x * rad, cy - y * rad, z > 0, x, y];
+}
+
+function draw() {
+  const cv = $('cv'), dpr = devicePixelRatio || 1;
+  W = cv.clientWidth;
+  if (cv.width !== Math.round(W * dpr)) { cv.width = cv.height = Math.round(W * dpr); }
+  const g = cv.getContext('2d'), css = getComputedStyle(document.body);
+  g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, W);
+  cx = cy = W / 2; rad = W / 2 * 0.94 * k;
+  g.save(); g.beginPath(); g.arc(cx, cy, rad, 0, 7); g.fillStyle = css.getPropertyValue('--sea'); g.fill();
+  g.strokeStyle = css.getPropertyValue('--line'); g.lineWidth = 1; g.stroke(); g.clip();
+  // land: points behind the globe are pushed out to its rim, so filled shapes stay closed.
+  // shortcut: rim projection instead of true horizon clipping; fine at 1:110m, switch to d3-geo if edges ever look wrong.
+  g.beginPath();
+  for (const poly of LAND) for (const ring of poly) {
+    let first = true, anyFront = false;
+    const pts = ring.map(([lo, la]) => { const p = proj(lo, la); if (p[2]) anyFront = true; return p; });
+    if (!anyFront) continue;
+    for (const [x, y, vis, ux, uy] of pts) {
+      const d = Math.hypot(ux, uy) || 1, px = vis ? x : cx + ux / d * rad, py = vis ? y : cy - uy / d * rad;
+      first ? g.moveTo(px, py) : g.lineTo(px, py); first = false;
+    }
+    g.closePath();
+  }
+  g.fillStyle = css.getPropertyValue('--land'); g.fill('evenodd');
+  // every other place, small; then the hand-picked places, big
+  let n = 0;
+  const s = Math.max(1.3, Math.min(3, k * 1.1));
+  g.globalAlpha = 0.6;
+  for (const h of HALLS) if (h.on && h.world) {
+    g.fillStyle = h.c;
+    for (const p of h.world) { const [x, y, v] = proj(p[1], p[0]); if (v) { g.fillRect(x - s / 2, y - s / 2, s, s); n++; } }
+  }
+  g.globalAlpha = 1; g.strokeStyle = css.getPropertyValue('--paper'); g.lineWidth = 1;
+  for (const h of HALLS) if (h.on && h.wall) {
+    g.fillStyle = h.c;
+    for (const a of h.wall) { const [x, y, v] = proj(a.lon, a.lat); if (v) { g.beginPath(); g.arc(x, y, 3.6, 0, 7); g.fill(); g.stroke(); n++; } }
+  }
+  for (const [p, col] of [[focus, css.getPropertyValue('--ink')], [me, '#b3261e']]) if (p) {
+    const [x, y, v] = proj(p.lon, p.lat);
+    if (v) { g.strokeStyle = col; g.lineWidth = 2; g.beginPath(); g.arc(x, y, 9, 0, 7); g.stroke(); }
+  }
+  g.restore();
+  $('maphead').innerHTML = `<b>${n.toLocaleString()}</b> places on this side of the Earth`;
+}
+
+let queued = false;
+const redraw = () => { if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; draw(); }); } };
+function tick() { if (spinning) { lon0 -= 0.15; draw(); } requestAnimationFrame(tick); }
+function setSpin(v) { spinning = v; $('spin').textContent = v ? '❚❚ Stop' : '▶ Turn'; }
+
+// drag to turn, pinch or wheel to zoom, tap to open the nearest hand-picked place
+const ptrs = new Map();
+let down = null, pinch = null;
+const cv = $('cv');
+cv.addEventListener('pointerdown', e => {
+  cv.setPointerCapture(e.pointerId); ptrs.set(e.pointerId, [e.clientX, e.clientY]);
+  if (ptrs.size === 1) down = { x: e.clientX, y: e.clientY, lon0, lat0, moved: false };
+  else { const [a, b] = [...ptrs.values()]; pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), k }; down = null; }
+  setSpin(false);
+});
+cv.addEventListener('pointermove', e => {
+  if (!ptrs.has(e.pointerId)) return;
+  ptrs.set(e.pointerId, [e.clientX, e.clientY]);
+  if (pinch && ptrs.size === 2) { const [a, b] = [...ptrs.values()]; zoom(pinch.k * Math.hypot(a[0] - b[0], a[1] - b[1]) / pinch.d); return; }
+  if (!down) return;
+  const dx = e.clientX - down.x, dy = e.clientY - down.y;
+  if (Math.abs(dx) + Math.abs(dy) > 4) down.moved = true;
+  const per = 180 / Math.PI / rad;  // degrees per pixel at the centre
+  lon0 = down.lon0 - dx * per; lat0 = Math.max(-85, Math.min(85, down.lat0 + dy * per));
+  redraw();
+});
+const up = e => {
+  ptrs.delete(e.pointerId);
+  if (ptrs.size < 2) pinch = null;
+  if (down && !down.moved && e.type === 'pointerup') pick(e);
+  down = null;
+};
+cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+cv.addEventListener('wheel', e => { e.preventDefault(); setSpin(false); zoom(k * Math.exp(-e.deltaY / 400)); }, { passive: false });
+const zoom = v => { k = Math.max(1, Math.min(12, v)); redraw(); };
+
+function pick(e) {
+  const b = cv.getBoundingClientRect(), mx = e.clientX - b.left, my = e.clientY - b.top;
+  let best = null, bd = 18 ** 2;
+  for (const h of HALLS) if (h.on && h.wall) for (const a of h.wall) {
+    const [x, y, v] = proj(a.lon, a.lat), d = (x - mx) ** 2 + (y - my) ** 2;
+    if (v && d < bd) { bd = d; best = a; }
+  }
+  focus = best; redraw();
+  const card = $('card'); card.hidden = !best;
+  if (best) {
+    const h = best.h, url = site(h) + '#' + h.hash + best.id;
+    card.innerHTML = `<span class="tag" style="--c:${h.c}">${esc(h.name)}</span><h3><a href="${url}">${esc(best.name)}</a></h3>
+      <p class="meta">${esc([best.city, best.country].filter(Boolean).join(', '))}${best.founded ? ` · founded ${esc(best.founded)}` : ''}</p>
+      <p>${esc(best.about)}</p><p><a class="more" href="${url}">Open on the Wall of ${esc(h.name)} ›</a></p>`;
+  }
+}
+
+function fly(lon, lat, kk) {  // ease the globe to a place
+  setSpin(false);
+  const from = [lon0, lat0, k], dl = ((lon - lon0 + 540) % 360) - 180, t0 = performance.now(), T = reduce ? 0 : 900;
+  const step = now => {
+    const t = T ? Math.min(1, (now - t0) / T) : 1, e = t < .5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2;
+    lon0 = from[0] + dl * e; lat0 = from[1] + (lat - from[1]) * e; k = from[2] + (kk - from[2]) * e; draw();
+    if (t < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
+$('spin').onclick = () => setSpin(!spinning);
+$('india').onclick = () => fly(80, 22, 3.2);
+$('whole').onclick = () => fly(lon0, 15, 1);
+$('near-me').onclick = () => {
+  if (!navigator.geolocation) return void ($('maphead').textContent = 'This browser cannot share your location.');
+  $('near-me').disabled = true;
+  navigator.geolocation.getCurrentPosition(p => {
+    me = { lat: p.coords.latitude, lon: p.coords.longitude }; $('near-me').disabled = false; fly(me.lon, me.lat, 8);
+  }, () => { $('near-me').disabled = false; $('maphead').textContent = 'Could not get your location.'; }, { timeout: 10000 });
+};
+addEventListener('resize', redraw);
+
+// ---- halls: chips, tiles, totals
+const count = h => (h.wall?.length || 0) + (h.world?.length || 0);
+const live = h => count(h) > 0;
+function drawHalls() {
+  $('legend').innerHTML = HALLS.map((h, i) => !live(h) ? '' : `<button type="button" class="chip" data-i="${i}" style="--c:${h.c}" aria-pressed="${h.on}"><i></i>${esc(h.name)} <small>${count(h).toLocaleString()}</small></button>`).join('');
+  $('tiles').innerHTML = HALLS.map(h => `<a class="tile${live(h) ? '' : ' soon'}" href="${site(h)}" style="--c:${h.c}">${live(h) ? `<img src="${site(h)}assets/og.png" alt="" loading="lazy" onerror="this.outerHTML='<span class=ph>${esc(h.name)}</span>'">` : `<span class="ph">${esc(h.name)}</span>`}
+    <span class="tb"><b>${live(h) ? count(h).toLocaleString() : '…'}</b> <span>Wall of ${esc(h.name)}</span><small>${live(h) ? `${(h.wall?.length || 0).toLocaleString()} hand-picked` : 'Opening soon'}</small></span></a>`).join('')
+    + `<a class="tile" href="../grand-wall-of-glam/" style="--c:#1c1917"><img src="../grand-wall-of-glam/assets/og.png" alt="" loading="lazy"><span class="tb"><b>GLAM</b> <span>Grand Wall of GLAM</span><small>Galleries, libraries, archives and museums through time</small></span></a>`;
+  const open = HALLS.filter(live), total = open.reduce((s, h) => s + count(h), 0);
+  const countries = new Set(open.flatMap(h => [...(h.wall || []).map(a => a.country), ...(h.world || []).map(p => p[2])]).filter(Boolean)).size;
+  $('total').innerHTML = open.length ? `<b>${total.toLocaleString()}</b> places of knowledge in <b>${countries}</b> countries, across ${open.length} of ${HALLS.length} halls${open.length < HALLS.length ? ' <small>(more opening soon)</small>' : ''}` : 'Opening the walls…';
+}
+$('legend').addEventListener('click', e => {
+  const b = e.target.closest('[data-i]');
+  if (b && !b.disabled) { const h = HALLS[b.dataset.i]; h.on = !h.on; b.setAttribute('aria-pressed', h.on); redraw(); }
+});
+
+// ---- load: each wall's hand-picked list first, then its world layers (Wikidata, and OpenStreetMap where it has one)
+(async () => {
+  HALLS = (await json('walls.json')).walls.map(w => ({ k: w.key, name: w.name, c: w.colour, hash: w.hash || 'a-', wall: null, world: null, on: true }));
+  strip(); drawHalls(); draw(); tick();
+  await Promise.all(HALLS.map(h => json(site(h) + `data/${h.k}.json`).then(d => { h.wall = (d[h.k] || []).filter(a => a.lat != null).map(a => ({ ...a, h })); drawHalls(); redraw(); }).catch(() => {})));
+  if (!HALLS.some(live)) $('total').textContent = 'Could not open the walls. Check your connection and reload.';
+  const seen = new Set(HALLS.flatMap(h => (h.wall || []).map(a => a.wikidata)).filter(Boolean));  // one dot per place
+  for (const h of HALLS) {  // in order, so a place on two walls lands on the first
+    const files = await Promise.all([`world-${h.k}`, `osm-${h.k}`].map(f => json(site(h) + `data/${f}.json`).catch(() => null)));
+    const rows = [];
+    for (const d of files) if (d && Array.isArray(d.fields)) {
+      const f = d.fields, la = f.indexOf('lat'), lo = f.indexOf('lon'), q = f.indexOf('wikidata'), c = f.indexOf('country');
+      for (const r of d[h.k] || []) {
+        if (r[la] == null || (q >= 0 && r[q] && (seen.has(r[q]) || !seen.add(r[q])))) continue;
+        rows.push([r[la], r[lo], c >= 0 ? r[c] : '']);
+      }
+    }
+    if (rows.length || h.wall) h.world = rows;
+    drawHalls(); redraw();
+  }
+})();
+
+// Links that leave the page (the walls, Servants of Knowledge…) open in a new tab, so the globe stays open.
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href]');
+  if (a && !a.getAttribute('href').startsWith('#')) { a.target = '_blank'; a.rel = 'noopener'; }
+}, true);
