@@ -3,8 +3,10 @@
 let HALLS = [];  // from walls.json: one line per wall
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+// a wall's file holds one list of places, named after the wall (not always its key: science-centres uses 'centres')
+const list = d => Object.entries(d).find(([key, v]) => key !== 'fields' && key !== 'days' && Array.isArray(v))?.[1] || [];
 const json = u => fetch(u).then(r => { if (!r.ok) throw Error(u); return r.json(); });
-const site = h => `../wall-of-${h.k}/`;
+const site = h => `../wall-of-${h.repo || h.k}/`;
 const R = Math.PI / 180;
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -159,17 +161,17 @@ $('legend').addEventListener('click', e => {
 
 // ---- load: each wall's hand-picked list first, then its world layers (Wikidata, and OpenStreetMap where it has one)
 (async () => {
-  HALLS = (await json('walls.json')).walls.map(w => ({ k: w.key, name: w.name, c: w.colour, hash: w.hash || 'a-', wall: null, world: null, on: true }));
+  HALLS = (await json('walls.json')).walls.map(w => ({ k: w.key, repo: w.repo, extra: w.extra || [], name: w.name, c: w.colour, hash: w.hash || 'a-', wall: null, world: null, on: true }));
   strip(); drawHalls(); draw(); tick();
-  await Promise.all(HALLS.map(h => json(site(h) + `data/${h.k}.json`).then(d => { h.wall = (d[h.k] || []).filter(a => a.lat != null).map(a => ({ ...a, h })); drawHalls(); redraw(); }).catch(() => {})));
+  await Promise.all(HALLS.map(h => json(site(h) + `data/${h.k}.json`).then(d => { h.wall = list(d).filter(a => a.lat != null).map(a => ({ ...a, h })); drawHalls(); redraw(); }).catch(() => {})));
   if (!HALLS.some(live)) $('total').textContent = 'Could not open the walls. Check your connection and reload.';
   const seen = new Set(HALLS.flatMap(h => (h.wall || []).map(a => a.wikidata)).filter(Boolean));  // one dot per place
   for (const h of HALLS) {  // in order, so a place on two walls lands on the first
-    const files = await Promise.all([`world-${h.k}`, `osm-${h.k}`].map(f => json(site(h) + `data/${f}.json`).catch(() => null)));
+    const files = await Promise.all([`world-${h.k}`, `osm-${h.k}`, ...h.extra].map(f => json(site(h) + `data/${f}.json`).catch(() => null)));
     const rows = [];
     for (const d of files) if (d && Array.isArray(d.fields)) {
       const f = d.fields, la = f.indexOf('lat'), lo = f.indexOf('lon'), q = f.indexOf('wikidata'), c = f.indexOf('country');
-      for (const r of d[h.k] || []) {
+      for (const r of list(d)) {
         if (r[la] == null || (q >= 0 && r[q] && (seen.has(r[q]) || !seen.add(r[q])))) continue;
         rows.push([r[la], r[lo], c >= 0 ? r[c] : '']);
       }

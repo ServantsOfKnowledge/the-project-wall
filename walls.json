@@ -1,5 +1,5 @@
 {
-  "about": "Every wall on The Project Wall. To add a wall, add one line: key (the repo is ServantsOfKnowledge/wall-of-<key>, its data data/<key>.json, data/world-<key>.json and optionally data/osm-<key>.json), its name after 'Wall of', and a dot colour. A wall that isn't live yet shows as 'opening soon'. Optional 'hash': the prefix of a place link on that wall (default 'a-').",
+  "about": "Every wall on The Project Wall. To add a wall, add one line: key (its data stem: data/<key>.json, data/world-<key>.json and, if it has one, data/osm-<key>.json), name after 'Wall of', and a dot colour. Optional: 'repo' when the repo is not wall-of-<key> (give the part after 'wall-of-'), 'extra' for more world-layer files in data/, 'hash' for the prefix of a place link on that wall (default 'a-'). A wall that isn't live yet shows as 'opening soon'.",
   "walls": [
     { "key": "archives", "name": "Archives", "colour": "#0f8a94" },
     { "key": "libraries", "name": "Libraries", "colour": "#4f5bd5" },
@@ -14,14 +14,14 @@
     { "key": "bookshops", "name": "Bookshops", "colour": "#78716c" },
     { "key": "radio", "name": "Radio", "colour": "#eab308" },
     { "key": "observatories", "name": "Observatories", "colour": "#1e3a8a" },
-    { "key": "languages", "name": "Languages", "colour": "#7c3aed" },
+    { "key": "folklore", "name": "Folklore", "colour": "#7c3aed" },
     { "key": "seed-banks", "name": "Seed Banks", "colour": "#15803d" },
-    { "key": "film", "name": "Film", "colour": "#475569" },
+    { "key": "filmarchives", "repo": "film-archives", "name": "Film Archives", "colour": "#475569" },
     { "key": "music", "name": "Music", "colour": "#c026d3" },
-    { "key": "arts-schools", "name": "Arts Schools", "colour": "#b45309" },
+    { "key": "gurukuls", "name": "Gurukuls", "colour": "#b45309" },
     { "key": "makerspaces", "name": "Makerspaces", "colour": "#0d9488" },
-    { "key": "temple-libraries", "name": "Temple Libraries", "colour": "#a16207" },
+    { "key": "sacred", "repo": "sacred-libraries", "name": "Sacred Libraries", "colour": "#a16207" },
     { "key": "open-knowledge", "name": "Open Knowledge", "colour": "#2563eb" },
-    { "key": "crafts", "name": "Crafts", "colour": "#e11d48" }
+    { "key": "crafts", "name": "Crafts", "colour": "#a21caf", "extra": ["gi-crafts"] }
   ]
 }
