@@ -1,5 +1,5 @@
 // The Project Wall: every Servants of Knowledge wall on one globe. Reads each wall's data at runtime
-// (same site, ../wall-of-<key>/data/), keeps no copy and runs no data jobs of its own. A wall that isn't live yet shows as "opening soon".
+// (same site, ../wall-of-<key>/data/), keeps no copy of places. Its one job, the weekly gap map (tools/gaps.py), only counts them. A wall that isn't live yet shows as "opening soon".
 let HALLS = [];  // from walls.json: one line per wall
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -29,22 +29,19 @@ function draw() {
   const g = cv.getContext('2d'), css = getComputedStyle(document.body);
   g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, W);
   cx = cy = W / 2; rad = W / 2 * 0.94 * k;
-  g.save(); g.beginPath(); g.arc(cx, cy, rad, 0, 7); g.fillStyle = css.getPropertyValue('--sea'); g.fill();
+  g.save(); g.beginPath(); rad > W * 4 ? g.rect(0, 0, W, W) : g.arc(cx, cy, rad, 0, 7);  // canvas draws huge arcs badly; up close the rim is off screen anyway g.fillStyle = css.getPropertyValue('--sea'); g.fill();
   g.strokeStyle = css.getPropertyValue('--line'); g.lineWidth = 1; g.stroke(); g.clip();
-  // land: points behind the globe are pushed out to its rim, so filled shapes stay closed.
-  // shortcut: rim projection instead of true horizon clipping; fine at 1:110m, switch to d3-geo if edges ever look wrong.
   g.beginPath();
-  for (const poly of LAND) for (const ring of poly) {
-    let first = true, anyFront = false;
-    const pts = ring.map(([lo, la]) => { const p = proj(lo, la); if (p[2]) anyFront = true; return p; });
-    if (!anyFront) continue;
-    for (const [x, y, vis, ux, uy] of pts) {
-      const d = Math.hypot(ux, uy) || 1, px = vis ? x : cx + ux / d * rad, py = vis ? y : cy - uy / d * rad;
-      first ? g.moveTo(px, py) : g.lineTo(px, py); first = false;
-    }
-    g.closePath();
-  }
+  for (const poly of LAND) for (const r of poly) ring(g, r);
   g.fillStyle = css.getPropertyValue('--land'); g.fill('evenodd');
+  if (GAP.on && GAP.data) {  // gap map: each country coloured by places per million people, no dots
+    g.strokeStyle = css.getPropertyValue('--paper'); g.lineWidth = .6;
+    for (const c of GAP.data.countries) { g.beginPath(); for (const r of c.g) ring(g, r); g.fillStyle = gapColour(c); g.fill(); g.stroke(); }
+    if (GAP.pick) { g.strokeStyle = css.getPropertyValue('--ink'); g.lineWidth = 2; g.beginPath(); for (const r of GAP.pick.g) ring(g, r); g.stroke(); }
+    g.restore();
+    $('maphead').innerHTML = GAP.pick ? `<b>${esc(GAP.pick.n)}</b>` : 'Tap a country to see what is missing';
+    return;
+  }
   // every other place, small; then the hand-picked places, big
   let n = 0;
   const s = Math.max(1.3, Math.min(3, k * 1.1));
@@ -58,12 +55,37 @@ function draw() {
     g.fillStyle = h.c;
     for (const a of h.wall) { const [x, y, v] = proj(a.lon, a.lat); if (v) { g.beginPath(); g.arc(x, y, 3.6, 0, 7); g.fill(); g.stroke(); n++; } }
   }
+  if (TRAIL.length) {  // the chosen knowledge trail: a line through its stops, numbered
+    g.strokeStyle = css.getPropertyValue('--ink'); g.lineWidth = 2; g.setLineDash([5, 4]); g.beginPath();
+    TRAIL.forEach((a, i) => { const [x, y] = proj(a.lon, a.lat); i ? g.lineTo(x, y) : g.moveTo(x, y); }); g.stroke(); g.setLineDash([]);
+    g.font = '600 11px Inter, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    TRAIL.forEach((a, i) => { const [x, y, v] = proj(a.lon, a.lat); if (!v) return; g.fillStyle = a.h.c; g.beginPath(); g.arc(x, y, 9, 0, 7); g.fill(); g.fillStyle = '#fff'; g.fillText(i + 1, x, y + .5); });
+  }
   for (const [p, col] of [[focus, css.getPropertyValue('--ink')], [me, '#b3261e']]) if (p) {
     const [x, y, v] = proj(p.lon, p.lat);
     if (v) { g.strokeStyle = col; g.lineWidth = 2; g.beginPath(); g.arc(x, y, 9, 0, 7); g.stroke(); }
   }
   g.restore();
   $('maphead').innerHTML = `<b>${n.toLocaleString()}</b> places on this side of the Earth`;
+}
+
+// add one ring of [lon, lat] to the current path; points behind the globe are pushed out to its rim, so filled shapes stay closed.
+// shortcut: rim projection instead of true horizon clipping; fine at 1:110m, switch to d3-geo if edges ever look wrong.
+function ring(g, r) {
+  let first = true;
+  const pts = r.map(([lo, la]) => proj(lo, la));
+  if (!pts.some(p => p[2])) return;
+  for (const [x, y, vis, ux, uy] of pts) {
+    const d = Math.hypot(ux, uy) || 1, px = vis ? x : cx + ux / d * rad, py = vis ? y : cy - uy / d * rad;
+    first ? g.moveTo(px, py) : g.lineTo(px, py); first = false;
+  }
+  g.closePath();
+}
+function unproj(x, y) {  // screen -> [lon, lat], or null off the globe
+  const ux = (x - cx) / rad, uy = (cy - y) / rad, r2 = ux * ux + uy * uy;
+  if (r2 > 1) return null;
+  const z = Math.sqrt(1 - r2), p0 = lat0 * R;
+  return [lon0 + Math.atan2(ux, z * Math.cos(p0) - uy * Math.sin(p0)) / R, Math.asin(z * Math.sin(p0) + uy * Math.cos(p0)) / R];
 }
 
 let queued = false;
@@ -100,10 +122,11 @@ const up = e => {
 };
 cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
 cv.addEventListener('wheel', e => { e.preventDefault(); setSpin(false); zoom(k * Math.exp(-e.deltaY / 400)); }, { passive: false });
-const zoom = v => { k = Math.max(1, Math.min(12, v)); redraw(); };
+const zoom = v => { k = Math.max(1, Math.min(3000, v)); redraw(); };  // 3000: close enough to walk a street
 
 function pick(e) {
   const b = cv.getBoundingClientRect(), mx = e.clientX - b.left, my = e.clientY - b.top;
+  if (GAP.on) return gapPick(unproj(mx, my));
   let best = null, bd = 18 ** 2;
   for (const h of HALLS) if (h.on && h.wall) for (const a of h.wall) {
     const [x, y, v] = proj(a.lon, a.lat), d = (x - mx) ** 2 + (y - my) ** 2;
@@ -115,7 +138,7 @@ function pick(e) {
     const h = best.h, url = site(h) + '#' + h.hash + best.id;
     card.innerHTML = `<span class="tag" style="--c:${h.c}">${esc(h.name)}</span><h3><a href="${url}">${esc(best.name)}</a></h3>
       <p class="meta">${esc([best.city, best.country].filter(Boolean).join(', '))}${best.founded ? ` · founded ${esc(best.founded)}` : ''}</p>
-      <p>${esc(best.about)}</p><p><a class="more" href="${url}">Open on the Wall of ${esc(h.name)} ›</a></p>`;
+      <p>${esc(best.about)}</p><p class="acts"><a class="more" href="${url}">Open on the Wall of ${esc(h.name)} ›</a> ${stampBtn(best)}</p>`;
   }
 }
 
@@ -161,9 +184,10 @@ $('legend').addEventListener('click', e => {
 
 // ---- load: each wall's hand-picked list first, then its world layers (Wikidata, and OpenStreetMap where it has one)
 (async () => {
-  HALLS = (await json('walls.json')).walls.map(w => ({ k: w.key, repo: w.repo, extra: w.extra || [], name: w.name, c: w.colour, hash: w.hash || 'a-', wall: null, world: null, on: true }));
+  HALLS = (await json('walls.json')).walls.map(w => ({ k: w.key, repo: w.repo, extra: w.extra || [], name: w.name, c: w.colour, hash: w.hash || 'a-', pass: w.passport, wall: null, world: null, on: true }));
   strip(); drawHalls(); draw(); tick();
   await Promise.all(HALLS.map(h => json(site(h) + `data/${h.k}.json`).then(d => { h.wall = list(d).filter(a => a.lat != null).map(a => ({ ...a, h })); drawHalls(); redraw(); }).catch(() => {})));
+  onWalls();  // passport and trails (explore.js) need the hand-picked lists
   if (!HALLS.some(live)) $('total').textContent = 'Could not open the walls. Check your connection and reload.';
   const seen = new Set(HALLS.flatMap(h => (h.wall || []).map(a => a.wikidata)).filter(Boolean));  // one dot per place
   for (const h of HALLS) {  // in order, so a place on two walls lands on the first

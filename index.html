@@ -18,7 +18,7 @@
 <body>
 <header class="topbar">
   <a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="26" height="26"><span>The Project <b>Wall</b></span></a>
-  <nav aria-label="Sections"><a href="#globe">Globe</a><a href="#halls">Halls</a><a href="#about">About</a></nav>
+  <nav aria-label="Sections"><a href="#globe">Globe</a><a href="#trails">Trails</a><a href="#passport">Passport</a><a href="#gaps">Gaps</a><a href="#halls">Halls</a><a href="#about">About</a></nav>
 </header>
 
 <main id="top">
@@ -34,9 +34,36 @@
       <canvas id="cv" role="img" aria-label="A globe dotted with the world's places of knowledge. Drag to turn it, pinch to zoom, tap a large dot to open it."></canvas>
     </div>
     <p class="maphead" id="maphead" aria-live="polite"></p>
-    <div class="toolbar"><button type="button" class="chip" id="spin">❚❚ Stop</button><button type="button" class="chip" id="near-me">📍 Near me</button><button type="button" class="chip" id="india">India</button><button type="button" class="chip" id="whole">🌍 Earth</button></div>
+    <div class="toolbar"><button type="button" class="chip" id="spin">❚❚ Stop</button><button type="button" class="chip" id="near-me">📍 Near me</button><button type="button" class="chip" id="india">India</button><button type="button" class="chip" id="whole">🌍 Earth</button><button type="button" class="chip" id="gap" aria-pressed="false">🗺 Gap map</button></div>
+    <p class="gapkey" id="gapkey" hidden></p>
     <p class="note">Drag to turn the globe, pinch or scroll to zoom. Big dots are the walls’ hand-picked places: tap one to open it. Small dots are every other place the walls know of, from Wikidata and OpenStreetMap.</p>
     <div class="card" id="card" hidden></div>
+  </section>
+
+  <section id="trails" class="band">
+    <div class="head"><h2>Knowledge trails</h2><p class="sub">A day’s walk through one city that crosses the walls: a library, then an archive, then a theatre, and on. One stop from each hall the city has, in walking order.</p></div>
+    <p class="trailbar"><label for="tr-city">City</label> <select id="tr-city"></select> <button type="button" class="chip" id="tr-show">🗺 Show on the globe</button> <button type="button" class="chip" id="tr-again">🎲 Another trail</button></p>
+    <div id="tr-out"><p>Loading the walls…</p></div>
+  </section>
+
+  <section id="passport" class="band">
+    <div class="head"><h2>Your passport</h2><p class="sub">One passport for every wall. A stamp you get on any wall, on the Grand Wall of GLAM or here counts. Stamp a place only after you have been there.</p></div>
+    <p class="total" id="pp-sum" role="status"></p>
+    <div class="pphalls" id="pp-halls"></div>
+    <div id="pp-list"></div>
+    <details class="ppmove"><summary>Keep it or move it to another phone</summary>
+      <p>Your passport lives only in this browser. Nothing about you is sent anywhere or kept by us: no account, no name, no email. That also means clearing this browser’s data clears your stamps. To keep them, or to carry them to another device, make a passport link and open it there. The link holds only your list of stamped places.</p>
+      <p class="acts"><button type="button" class="chip" id="pp-copy">🔗 Make my passport link</button></p>
+      <p><label for="pp-code">Passport link or code</label><br><textarea id="pp-code" rows="3" spellcheck="false" placeholder="Paste a passport link here to add its stamps"></textarea></p>
+      <p class="acts"><button type="button" class="chip" id="pp-add">Add these stamps</button> <span id="pp-msg" role="status"></span></p>
+    </details>
+  </section>
+
+  <section id="gaps" class="band">
+    <div class="head"><h2>Gaps on the map</h2><p class="sub">Countries with the fewest places on any wall for their size, as a to-do list for Wikidata editors. A gap here is a gap in open data, not in the world: tap a country for its emptiest states and a list of places that only need their coordinates added.</p></div>
+    <p class="acts"><button type="button" class="chip" id="gap-open">🗺 Open the gap map</button> <button type="button" class="chip" data-gap="IND">India, state by state</button></p>
+    <ol class="gaplist" id="gap-list"></ol>
+    <p class="note" id="gap-when"></p>
   </section>
 
   <section id="halls" class="band">
@@ -81,5 +108,6 @@
 <footer class="sok"><span>A free project of <a href="https://servantsofknowledge.in/">Servants of Knowledge</a><span class="tagline">: <i>Scanning is the new spinning.</i> Building India’s public library from the ground up.</span></span> <a class="give" href="https://servantsofknowledge.in/">♥ Support<span class="tagline"> Servants of Knowledge</span></a></footer>
 <script src="land.js"></script>
 <script src="app.js"></script>
+<script src="explore.js"></script>
 </body>
 </html>
