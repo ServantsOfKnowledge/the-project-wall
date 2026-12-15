@@ -24,6 +24,7 @@
     { "key": "communities", "name": "Communities", "colour": "#2563eb" },
     { "key": "community", "repo": "community-libraries", "name": "Community Libraries", "colour": "#f472b6" },
     { "key": "crafts", "name": "Crafts", "colour": "#a21caf", "extra": ["gi-crafts"] },
-    { "key": "photomaps", "repo": "photos-and-maps", "name": "Photos and Maps", "colour": "#3b4f6b" }
+    { "key": "photomaps", "repo": "photos-and-maps", "name": "Photos and Maps", "colour": "#3b4f6b" },
+    { "key": "press", "name": "Press", "colour": "#dc2626" }
   ]
 }
