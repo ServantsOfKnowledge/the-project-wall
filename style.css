@@ -145,3 +145,6 @@ textarea { width: 100%; max-width: 640px; font-size: .8rem; }
 .ppmove { margin-top: 1rem; max-width: 70ch; }
 .ppmove summary { cursor: pointer; font-weight: 600; }
 @media (max-width: 640px) { .ph1 { width: 3.6rem; height: 3.6rem; } .gaplist { grid-template-columns: 1fr; } }
+
+/* SOK logo in the footer */
+.sok .sok-logo { width: 24px; height: 24px; border-radius: 50%; vertical-align: middle; margin-right: 8px; }

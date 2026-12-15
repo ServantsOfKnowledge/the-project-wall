@@ -14,4 +14,4 @@ Live at https://servantsofknowledge.github.io/the-project-wall/
   and joins the globe by itself once its Pages site has data.
 - Globe: orthographic projection on a canvas, no libraries. Land: Natural Earth 1:110m (public domain) via world-atlas, in `land.js`.
 
-A free project of [Servants of Knowledge](https://servantsofknowledge.in/). Code: MIT.
+A project of [Servants of Knowledge](https://servantsofknowledge.in/). Code: MIT.
