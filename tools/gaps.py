@@ -91,7 +91,7 @@ def main():
         hit = c_tree.query(s_geo[i].representative_point(), predicate='intersects')
         if len(hit):
             C[hit[0]]['s'].setdefault(p.get('name') or p.get('name_en') or '?', 0)
-    pts = points(walls)
+    pts = [p for p in points(walls) if all(isinstance(v, (int, float)) and not isinstance(v, bool) for v in p[1:])]  # some layers carry odd rows
     lost = 0
     for wi, lon, lat in pts:
         pt = Point(lon, lat)
