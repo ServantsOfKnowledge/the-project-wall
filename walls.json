@@ -22,6 +22,7 @@
     { "key": "makerspaces", "name": "Makerspaces", "colour": "#0d9488", "extra": ["directories-makerspaces"] },
     { "key": "sacred", "repo": "sacred-libraries", "name": "Sacred Libraries", "colour": "#a16207" },
     { "key": "communities", "name": "Communities", "colour": "#2563eb" },
+    { "key": "community", "repo": "community-libraries", "name": "Community Libraries", "colour": "#f472b6" },
     { "key": "crafts", "name": "Crafts", "colour": "#a21caf", "extra": ["gi-crafts"] }
   ]
 }
