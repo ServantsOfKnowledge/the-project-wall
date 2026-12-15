@@ -205,8 +205,20 @@ $('legend').addEventListener('click', e => {
   }
 })();
 
-// Links that leave the page (the walls, Servants of Knowledge…) open in a new tab, so the globe stays open.
+// The walls (same site, ../wall-of-…/) open inside the page, in a full-screen viewer; phone Back closes it.
+// Other links (Servants of Knowledge, Wikidata…) open in a new tab, so the globe stays open.
+const viewer = $('viewer');
+function openWall(href) {
+  $('v-frame').contentWindow.location.replace(href); $('v-full').href = href;  // replace: no extra Back steps
+  if (!viewer.open) { viewer.showModal(); history.pushState({ wall: 1 }, ''); }
+}
+const closeWall = () => { if (viewer.open) { viewer.close(); $('v-frame').contentWindow.location.replace('about:blank'); } };
+$('v-close').onclick = closeWall;
+viewer.addEventListener('cancel', e => { e.preventDefault(); $('v-close').click(); });  // Esc
+addEventListener('popstate', closeWall);
 document.addEventListener('click', e => {
-  const a = e.target.closest('a[href]');
-  if (a && !a.getAttribute('href').startsWith('#')) { a.target = '_blank'; a.rel = 'noopener'; }
+  const a = e.target.closest('a[href]'), href = a?.getAttribute('href');
+  if (!a || href.startsWith('#') || a.id === 'v-full') return;
+  if (href.startsWith('../')) { e.preventDefault(); openWall(href); return; }
+  a.target = '_blank'; a.rel = 'noopener';
 }, true);
