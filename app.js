@@ -133,7 +133,7 @@ function pick(e) {
     if (v && d < bd) { bd = d; best = a; }
   }
   focus = best; redraw();
-  const card = $('card'); card.hidden = !best;
+  const card = $('card'); card.hidden = !best; card.classList.remove('hallcard');
   if (best) {
     const h = best.h, url = site(h) + '#' + h.hash + best.id;
     card.innerHTML = `<span class="tag" style="--c:${h.c}">${esc(h.name)}</span><h3><a href="${url}">${esc(best.name)}</a></h3>
@@ -173,8 +173,9 @@ function drawHalls() {
   $('tiles').innerHTML = HALLS.map(h => `<a class="tile${live(h) ? '' : ' soon'}" href="${site(h)}" style="--c:${h.c}">${live(h) ? `<img src="${site(h)}assets/og.png" alt="" loading="lazy" onerror="this.outerHTML='<span class=ph>${esc(h.name)}</span>'">` : `<span class="ph">${esc(h.name)}</span>`}
     <span class="tb"><b>${live(h) ? count(h).toLocaleString() : '…'}</b> <span>Wall of ${esc(h.name)}</span><small>${live(h) ? `${(h.wall?.length || 0).toLocaleString()} hand-picked` : 'Opening soon'}</small></span></a>`).join('')
     + `<a class="tile" href="../grand-wall-of-glam/" style="--c:#1c1917"><img src="../grand-wall-of-glam/assets/og.png" alt="" loading="lazy"><span class="tb"><b>GLAM</b> <span>Grand Wall of GLAM</span><small>Galleries, libraries, archives and museums through time</small></span></a>`;
-  $('dock-walls').innerHTML = HALLS.map(h => `<li${live(h) ? '' : ' class="soon"'}><a href="${site(h)}" style="--c:${h.c}"><i></i>${esc(h.name)}<small>${live(h) ? count(h).toLocaleString() : 'soon'}</small></a></li>`).join('')
+  const dockHtml = HALLS.map(h => `<li${live(h) ? '' : ' class="soon"'}><a href="${site(h)}" data-hall="${h.k}" style="--c:${h.c}"><i></i>${esc(h.name)}<small>${live(h) ? count(h).toLocaleString() : 'soon'}</small></a></li>`).join('')
     + `<li><a href="../grand-wall-of-glam/" style="--c:#1c1917"><i></i>Grand Wall of GLAM</a></li>`;
+  if ($('dock-walls').innerHTML !== dockHtml) $('dock-walls').innerHTML = dockHtml;  // don't swap a link out from under a finger
   const open = HALLS.filter(live), total = open.reduce((s, h) => s + count(h), 0);
   const countries = new Set(open.flatMap(h => [...(h.wall || []).map(a => a.country), ...(h.world || []).map(p => p[2])]).filter(Boolean)).size;
   $('total').innerHTML = open.length ? `<b>${total.toLocaleString()}</b> places of knowledge in <b>${countries}</b> countries, across ${open.length} of ${HALLS.length} halls${open.length < HALLS.length ? ' <small>(more opening soon)</small>' : ''}` : 'Opening the walls…';
@@ -225,6 +226,7 @@ document.addEventListener('click', e => {
   const a = e.target.closest('a[href]'), href = a?.getAttribute('href');
   if (!a || a.id === 'v-full') return;
   if (a.closest('.dock') && innerWidth < 1100) setDock(false);
+  if (a.dataset.hall) { e.preventDefault(); showHall(HALLS.find(h => h.k === a.dataset.hall)); return; }
   if (href.startsWith('#')) { closeWall(); return; }
   if (href.startsWith('../')) { e.preventDefault(); openWall(href); return; }
   a.target = '_blank'; a.rel = 'noopener';
@@ -253,3 +255,21 @@ dock.addEventListener('touchstart', e => { sx = e.touches[0].clientX; }, { passi
 dock.addEventListener('touchend', e => slideEnd(e.changedTouches[0].clientX));
 dock.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse') sx = e.clientX; });
 dock.addEventListener('pointerup', e => { if (e.pointerType === 'mouse') slideEnd(e.clientX); });
+
+// Picking a wall in the menu shows it on the globe first: only its dots, turned to face its places, and its card
+// under the globe with "Open the Wall of X" (the viewer) and "Show all walls". Same as the Grand Wall of GLAM.
+function showHall(h) {
+  closeWall(); focus = null;
+  HALLS.forEach(x => { x.on = x === h; }); drawHalls();
+  const pts = h.wall || [], lat = pts.reduce((t, a) => t + a.lat, 0) / (pts.length || 1);
+  const lon = Math.atan2(pts.reduce((t, a) => t + Math.sin(a.lon * R), 0), pts.reduce((t, a) => t + Math.cos(a.lon * R), 0)) / R;  // mean on the circle, so ±180° don't cancel
+  if (pts.length) fly(lon, Math.max(-60, Math.min(60, lat)), 1); else redraw();
+  const card = $('card'); card.hidden = false;
+  card.classList.add('hallcard');
+  card.innerHTML = `<img class="hall-og" src="${site(h)}assets/og.png" alt="" onerror="this.remove()"><div>
+    <h3 style="--c:${h.c}"><i></i>Wall of ${esc(h.name)}</h3>
+    <p class="meta">${live(h) ? `${count(h).toLocaleString()} places · ${(h.wall?.length || 0).toLocaleString()} hand-picked` : 'Opening soon'}</p>
+    <p class="acts"><a class="more" href="${site(h)}">Open the Wall of ${esc(h.name)} ›</a> <button type="button" class="chip" id="all-walls">Show all walls</button></p></div>`;
+  $('all-walls').onclick = () => { HALLS.forEach(x => { x.on = true; }); drawHalls(); redraw(); card.hidden = true; };
+  requestAnimationFrame(() => card.scrollIntoView({ behavior: 'smooth', block: 'end' }));  // the card, with the globe above it
+}
