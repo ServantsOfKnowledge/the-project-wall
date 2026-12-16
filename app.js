@@ -210,12 +210,13 @@ $('legend').addEventListener('click', e => {
 const viewer = $('viewer');
 function openWall(href) {
   $('v-frame').contentWindow.location.replace(href); $('v-full').href = href;  // replace: no extra Back steps
-  if (!viewer.open) { viewer.showModal(); history.pushState({ wall: 1 }, ''); }
+  if (!viewer.open) { viewer.showModal(); history.pushState({ wall: 1 }, '', '#w=' + href.slice(3)); }  // #w=wall-of-x/#a-id: a link that opens straight into the wall
 }
-const closeWall = () => { if (viewer.open) { viewer.close(); $('v-frame').contentWindow.location.replace('about:blank'); } };
+const closeWall = () => { if (location.hash.startsWith('#w=')) history.replaceState(null, '', location.pathname); if (viewer.open) { viewer.close(); $('v-frame').contentWindow.location.replace('about:blank'); } };
 $('v-close').onclick = closeWall;
 viewer.addEventListener('cancel', e => { e.preventDefault(); $('v-close').click(); });  // Esc
 addEventListener('popstate', closeWall);
+if (/^#w=wall-of-[\w-]+\/|^#w=grand-wall-of-glam\//.test(location.hash)) addEventListener('load', () => openWall('../' + location.hash.slice(3)));
 document.addEventListener('click', e => {
   const a = e.target.closest('a[href]'), href = a?.getAttribute('href');
   if (!a || href.startsWith('#') || a.id === 'v-full') return;
