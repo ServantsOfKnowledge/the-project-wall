@@ -19,8 +19,17 @@
 <body>
 <header class="topbar">
   <a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="26" height="26"><span>The Project <b>Wall</b></span></a>
-  <nav aria-label="Sections"><a href="#globe">Globe</a><a href="#trails">Trails</a><a href="#passport">Passport</a><a href="#gaps">Gaps</a><a href="#halls">Halls</a><a href="#about">About</a></nav>
+  <button type="button" class="menu-btn" id="menu-btn" aria-controls="dock" aria-expanded="false">☰ Menu</button>
 </header>
+<aside class="dock" id="dock" aria-label="Menu: sections and walls">
+  <button type="button" class="dock-tab" id="dock-tab" aria-controls="dock" aria-expanded="false" title="Walls: tap, or slide out"><span>Walls</span></button>
+  <div class="dock-panel">
+    <div class="dock-head"><b>The Project Wall</b><button type="button" id="dock-side" title="Move to the other side" aria-label="Move the menu to the other side">⇄</button><button type="button" id="dock-close" aria-label="Close the menu">×</button></div>
+    <nav class="dock-sections" aria-label="Sections"><a href="#globe">🌍 Globe</a><a href="#trails">Trails</a><a href="#passport">Passport</a><a href="#gaps">Gaps</a><a href="#halls">All halls</a><a href="#about">About</a></nav>
+    <p class="dock-label">The walls</p>
+    <ul class="dock-walls" id="dock-walls"></ul>
+  </div>
+</aside>
 
 <main id="top">
   <section class="hero">

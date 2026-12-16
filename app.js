@@ -163,7 +163,7 @@ $('near-me').onclick = () => {
     me = { lat: p.coords.latitude, lon: p.coords.longitude }; $('near-me').disabled = false; fly(me.lon, me.lat, 8);
   }, () => { $('near-me').disabled = false; $('maphead').textContent = 'Could not get your location.'; }, { timeout: 10000 });
 };
-addEventListener('resize', redraw);
+
 
 // ---- halls: chips, tiles, totals
 const count = h => (h.wall?.length || 0) + (h.world?.length || 0);
@@ -173,6 +173,8 @@ function drawHalls() {
   $('tiles').innerHTML = HALLS.map(h => `<a class="tile${live(h) ? '' : ' soon'}" href="${site(h)}" style="--c:${h.c}">${live(h) ? `<img src="${site(h)}assets/og.png" alt="" loading="lazy" onerror="this.outerHTML='<span class=ph>${esc(h.name)}</span>'">` : `<span class="ph">${esc(h.name)}</span>`}
     <span class="tb"><b>${live(h) ? count(h).toLocaleString() : '…'}</b> <span>Wall of ${esc(h.name)}</span><small>${live(h) ? `${(h.wall?.length || 0).toLocaleString()} hand-picked` : 'Opening soon'}</small></span></a>`).join('')
     + `<a class="tile" href="../grand-wall-of-glam/" style="--c:#1c1917"><img src="../grand-wall-of-glam/assets/og.png" alt="" loading="lazy"><span class="tb"><b>GLAM</b> <span>Grand Wall of GLAM</span><small>Galleries, libraries, archives and museums through time</small></span></a>`;
+  $('dock-walls').innerHTML = HALLS.map(h => `<li${live(h) ? '' : ' class="soon"'}><a href="${site(h)}" style="--c:${h.c}"><i></i>${esc(h.name)}<small>${live(h) ? count(h).toLocaleString() : 'soon'}</small></a></li>`).join('')
+    + `<li><a href="../grand-wall-of-glam/" style="--c:#1c1917"><i></i>Grand Wall of GLAM</a></li>`;
   const open = HALLS.filter(live), total = open.reduce((s, h) => s + count(h), 0);
   const countries = new Set(open.flatMap(h => [...(h.wall || []).map(a => a.country), ...(h.world || []).map(p => p[2])]).filter(Boolean)).size;
   $('total').innerHTML = open.length ? `<b>${total.toLocaleString()}</b> places of knowledge in <b>${countries}</b> countries, across ${open.length} of ${HALLS.length} halls${open.length < HALLS.length ? ' <small>(more opening soon)</small>' : ''}` : 'Opening the walls…';
@@ -185,7 +187,7 @@ $('legend').addEventListener('click', e => {
 // ---- load: each wall's hand-picked list first, then its world layers (Wikidata, and OpenStreetMap where it has one)
 (async () => {
   HALLS = (await json('walls.json')).walls.map(w => ({ k: w.key, repo: w.repo, extra: w.extra || [], name: w.name, c: w.colour, hash: w.hash || 'a-', pass: w.passport, wall: null, world: null, on: true }));
-  strip(); drawHalls(); draw(); tick();
+  strip(); drawHalls(); draw(); tick(); addEventListener('resize', redraw);  // not before: draw needs explore.js (GAP)
   await Promise.all(HALLS.map(h => json(site(h) + `data/${h.k}.json`).then(d => { h.wall = list(d).filter(a => a.lat != null).map(a => ({ ...a, h })); drawHalls(); redraw(); }).catch(() => {})));
   onWalls();  // passport and trails (explore.js) need the hand-picked lists
   if (!HALLS.some(live)) $('total').textContent = 'Could not open the walls. Check your connection and reload.';
@@ -210,16 +212,44 @@ $('legend').addEventListener('click', e => {
 const viewer = $('viewer');
 function openWall(href) {
   $('v-frame').contentWindow.location.replace(href); $('v-full').href = href;  // replace: no extra Back steps
-  if (!viewer.open) { viewer.showModal(); history.pushState({ wall: 1 }, '', '#w=' + href.slice(3)); }  // #w=wall-of-x/#a-id: a link that opens straight into the wall
+  const here = href.split('#')[0]; for (const a of dock.querySelectorAll('.dock-walls a')) a.toggleAttribute('aria-current', a.getAttribute('href') === here);
+  if (viewer.open) history.replaceState({ wall: 1 }, '', '#w=' + href.slice(3));
+  else { viewer.show(); document.body.classList.add('viewing'); history.pushState({ wall: 1 }, '', '#w=' + href.slice(3)); }  // #w=wall-of-x/#a-id: a link that opens straight into the wall
 }
-const closeWall = () => { if (location.hash.startsWith('#w=')) history.replaceState(null, '', location.pathname); if (viewer.open) { viewer.close(); $('v-frame').contentWindow.location.replace('about:blank'); } };
+const closeWall = () => { if (location.hash.startsWith('#w=')) history.replaceState(null, '', location.pathname); if (viewer.open) { viewer.close(); document.body.classList.remove('viewing'); dock.querySelector('[aria-current]')?.removeAttribute('aria-current'); $('v-frame').contentWindow.location.replace('about:blank'); } };
 $('v-close').onclick = closeWall;
-viewer.addEventListener('cancel', e => { e.preventDefault(); $('v-close').click(); });  // Esc
+addEventListener('keydown', e => { if (e.key === 'Escape') dock.classList.contains('open') ? setDock(false) : closeWall(); });
 addEventListener('popstate', closeWall);
 if (/^#w=wall-of-[\w-]+\/|^#w=grand-wall-of-glam\//.test(location.hash)) addEventListener('load', () => openWall('../' + location.hash.slice(3)));
 document.addEventListener('click', e => {
   const a = e.target.closest('a[href]'), href = a?.getAttribute('href');
-  if (!a || href.startsWith('#') || a.id === 'v-full') return;
+  if (!a || a.id === 'v-full') return;
+  if (a.closest('.dock') && innerWidth < 1100) setDock(false);
+  if (href.startsWith('#')) { closeWall(); return; }
   if (href.startsWith('../')) { e.preventDefault(); openWall(href); return; }
   a.target = '_blank'; a.rel = 'noopener';
 }, true);
+
+// ---- the menu: a dock on the screen's edge with the sections and every wall. It floats over an open wall too,
+// so you can jump wall to wall. Tap the tab or slide it out; slide it back to the edge to tuck it away. Either side.
+const dock = $('dock');
+function setDock(open) {
+  dock.classList.toggle('open', open);
+  for (const b of [$('dock-tab'), $('menu-btn')]) b.setAttribute('aria-expanded', open);
+}
+const side = v => { dock.dataset.side = v; try { localStorage.setItem('tpw-dock-side', v); } catch {} };
+side((() => { try { return localStorage.getItem('tpw-dock-side'); } catch {} })() || 'left');
+setDock(innerWidth >= 1100);
+$('dock-tab').onclick = $('menu-btn').onclick = () => setDock(!dock.classList.contains('open'));
+$('dock-close').onclick = () => setDock(false);
+$('dock-side').onclick = () => side(dock.dataset.side === 'left' ? 'right' : 'left');
+let sx = null;  // a slide towards the edge closes, away from it opens (touch: the browser may cancel pointer events while panning)
+const slideEnd = x => {
+  if (sx == null) return;
+  const dx = (x - sx) * (dock.dataset.side === 'left' ? 1 : -1); sx = null;
+  if (Math.abs(dx) > 40) setDock(dx > 0);
+};
+dock.addEventListener('touchstart', e => { sx = e.touches[0].clientX; }, { passive: true });
+dock.addEventListener('touchend', e => slideEnd(e.changedTouches[0].clientX));
+dock.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse') sx = e.clientX; });
+dock.addEventListener('pointerup', e => { if (e.pointerType === 'mouse') slideEnd(e.clientX); });
