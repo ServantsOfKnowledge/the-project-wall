@@ -1,6 +1,6 @@
 // The Project Wall: every Servants of Knowledge wall on one globe. Reads each wall's data at runtime
 // (same site, ../wall-of-<key>/data/), keeps no copy of places. Its one job, the weekly gap map (tools/gaps.py), only counts them. A wall that isn't live yet shows as "opening soon".
-let HALLS = [], SEL = null;  // HALLS from walls.json, one line per wall; SEL: the wall picked in the menu
+let HALLS = [], SEL = null, NEWS = [], newsAt = -1;  // NEWS: places named in the walls' news (data/news-places.json, daily Action)  // HALLS from walls.json, one line per wall; SEL: the wall picked in the menu
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 // a wall's file holds one list of places, named after the wall (not always its key: science-centres uses 'centres')
@@ -55,6 +55,15 @@ function draw() {
     g.fillStyle = h.c;
     for (const a of h.wall) { const [x, y, v] = proj(a.lon, a.lat); if (v) { g.beginPath(); g.arc(x, y, 3.6, 0, 7); g.fill(); g.stroke(); n++; } }
   }
+  const t = performance.now() / 600;  // places in the news glow, and breathe while the globe turns
+  for (const p of NEWS) if (p.h.on) {
+    const [x, y, v] = proj(p.lon, p.lat);
+    if (!v) continue;
+    const r = 13 + 3 * Math.sin(t + p.lat), glow = g.createRadialGradient(x, y, 0, x, y, r);
+    glow.addColorStop(0, 'rgba(255,214,90,.95)'); glow.addColorStop(.35, 'rgba(255,184,40,.55)'); glow.addColorStop(1, 'rgba(255,170,0,0)');
+    g.fillStyle = glow; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill();
+    g.fillStyle = p.h.c; g.beginPath(); g.arc(x, y, 3.6, 0, 7); g.fill(); g.stroke();
+  }
   if (TRAIL.length) {  // the chosen knowledge trail: a line through its stops, numbered
     g.strokeStyle = css.getPropertyValue('--ink'); g.lineWidth = 2; g.setLineDash([5, 4]); g.beginPath();
     TRAIL.forEach((a, i) => { const [x, y] = proj(a.lon, a.lat); i ? g.lineTo(x, y) : g.moveTo(x, y); }); g.stroke(); g.setLineDash([]);
@@ -100,8 +109,7 @@ const cv = $('cv');
 cv.addEventListener('pointerdown', e => {
   cv.setPointerCapture(e.pointerId); ptrs.set(e.pointerId, [e.clientX, e.clientY]);
   if (ptrs.size === 1) down = { x: e.clientX, y: e.clientY, lon0, lat0, moved: false };
-  else { const [a, b] = [...ptrs.values()]; pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), k }; down = null; }
-  setSpin(false);
+  else { const [a, b] = [...ptrs.values()]; pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), k }; down = null; setSpin(false); }
 });
 cv.addEventListener('pointermove', e => {
   if (!ptrs.has(e.pointerId)) return;
@@ -109,7 +117,8 @@ cv.addEventListener('pointermove', e => {
   if (pinch && ptrs.size === 2) { const [a, b] = [...ptrs.values()]; zoom(pinch.k * Math.hypot(a[0] - b[0], a[1] - b[1]) / pinch.d); return; }
   if (!down) return;
   const dx = e.clientX - down.x, dy = e.clientY - down.y;
-  if (Math.abs(dx) + Math.abs(dy) > 4) down.moved = true;
+  if (!down.moved && Math.abs(dx) + Math.abs(dy) > 4) { down.moved = true; setSpin(false); }  // the globe keeps turning until someone moves it
+  if (!down.moved) return;
   const per = 180 / Math.PI / rad;  // degrees per pixel at the centre
   lon0 = down.lon0 - dx * per; lat0 = Math.max(-85, Math.min(85, down.lat0 + dy * per));
   redraw();
@@ -127,6 +136,12 @@ const zoom = v => { k = Math.max(1, Math.min(3000, v)); redraw(); };  // 3000: c
 function pick(e) {
   const b = cv.getBoundingClientRect(), mx = e.clientX - b.left, my = e.clientY - b.top;
   if (GAP.on) return gapPick(unproj(mx, my));
+  let news = null, nd = 22 ** 2;  // a glowing place wins over the dots around it
+  for (const p of NEWS) if (p.h.on) {
+    const [x, y, v] = proj(p.lon, p.lat), d = (x - mx) ** 2 + (y - my) ** 2;
+    if (v && d < nd) { nd = d; news = p; }
+  }
+  if (news) return showNews(news);
   let best = null, bd = 18 ** 2;
   for (const h of HALLS) if (h.on && h.wall) for (const a of h.wall) {
     const [x, y, v] = proj(a.lon, a.lat), d = (x - mx) ** 2 + (y - my) ** 2;
@@ -141,6 +156,26 @@ function pick(e) {
       <p>${esc(best.about)}</p><p class="acts"><a class="more" href="${url}">Open on the Wall of ${esc(h.name)} ›</a> ${stampBtn(best)}</p>`;
   }
 }
+
+// ---- places in the news: a small preview of the headlines, each opening the story in a new tab
+const day = d => new Date(d).toLocaleDateString(undefined, { day: 'numeric', month: 'short' });
+function showNews(p) {
+  focus = p; redraw();
+  const h = p.h, url = site(h) + (p.id ? '#' + h.hash + p.id : ''), card = $('card');
+  card.hidden = false;
+  card.innerHTML = `<span class="tag" style="--c:${h.c}">${esc(h.name)}</span> <span class="tag news-tag">✦ In the news</span><h3><a href="${url}">${esc(p.name)}</a></h3>
+    <ul class="newsprev">${p.news.slice(0, 3).map(n => `<li><a href="${esc(n.u)}">${esc(n.t)}</a><small>${esc(n.src)}${n.src ? ' · ' : ''}${day(n.d)}</small></li>`).join('')}</ul>
+    <p class="acts"><a class="more" href="${url}">Open on the Wall of ${esc(h.name)} ›</a> <button type="button" class="chip" id="news-next">Next in the news ›</button></p>`;
+  $('news-next').onclick = nextNews;
+}
+function nextNews() {  // newest first, only walls that are shown
+  const shown = NEWS.filter(p => p.h.on);
+  if (!shown.length) return;
+  newsAt = (newsAt + 1) % shown.length;
+  const p = shown[newsAt]; fly(p.lon, p.lat, Math.max(k, 2)); showNews(p);
+}
+const drawNewsBtn = () => { const n = NEWS.filter(p => p.h.on).length, b = $('news'); b.hidden = !n; b.textContent = `✦ In the news (${n})`; };
+$('news').onclick = nextNews;
 
 function fly(lon, lat, kk) {  // ease the globe to a place
   setSpin(false);
@@ -180,12 +215,13 @@ function drawHalls() {
   if ($('dock-walls').innerHTML !== dockHtml) $('dock-walls').innerHTML = dockHtml;  // don't swap a link out from under a finger
   const open = HALLS.filter(live), total = open.reduce((s, h) => s + count(h), 0);
   const countries = new Set(open.flatMap(h => [...(h.wall || []).map(a => a.country), ...(h.world || []).map(p => p[2])]).filter(Boolean)).size;
+  drawNewsBtn();
   $('total').innerHTML = open.length ? `<b>${total.toLocaleString()}</b> places of knowledge in <b>${countries}</b> countries, across ${open.length} of ${HALLS.length} halls${open.length < HALLS.length ? ' <small>(more opening soon)</small>' : ''}` : 'Opening the walls…';
 }
 $('legend').addEventListener('click', e => {
   const b = e.target.closest('[data-i]');
   if (e.target.closest('[data-all]')) return showAll();
-  if (b && !b.disabled) { const h = HALLS[b.dataset.i]; h.on = !h.on; b.setAttribute('aria-pressed', h.on); $('legend').querySelector('[data-all]').setAttribute('aria-pressed', HALLS.every(x => x.on)); redraw(); }
+  if (b && !b.disabled) { const h = HALLS[b.dataset.i]; h.on = !h.on; b.setAttribute('aria-pressed', h.on); $('legend').querySelector('[data-all]').setAttribute('aria-pressed', HALLS.every(x => x.on)); drawNewsBtn(); redraw(); }
 });
 
 // ---- load: each wall's hand-picked list first, then its world layers (Wikidata, and OpenStreetMap where it has one)
@@ -194,6 +230,7 @@ $('legend').addEventListener('click', e => {
   strip(); drawHalls(); draw(); tick(); addEventListener('resize', redraw);  // not before: draw needs explore.js (GAP)
   await Promise.all(HALLS.map(h => json(site(h) + `data/${h.k}.json`).then(d => { h.wall = list(d).filter(a => a.lat != null).map(a => ({ ...a, h })); drawHalls(); redraw(); }).catch(() => {})));
   onWalls();  // passport and trails (explore.js) need the hand-picked lists
+  json('data/news-places.json').then(d => { NEWS = d.places.map(p => ({ ...p, h: HALLS.find(h => h.k === p.w) })).filter(p => p.h); drawNewsBtn(); redraw(); }).catch(() => {});
   if (!HALLS.some(live)) $('total').textContent = 'Could not open the walls. Check your connection and reload.';
   const seen = new Set(HALLS.flatMap(h => (h.wall || []).map(a => a.wikidata)).filter(Boolean));  // one dot per place
   for (const h of HALLS) {  // in order, so a place on two walls lands on the first

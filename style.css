@@ -196,3 +196,12 @@ body.viewing { overflow: hidden; }
 .dock-walls .tile .tb { padding: .55rem .75rem .65rem; }
 .dock-walls .tile b { font-size: 1.5rem; }
 .dock-walls .tile small { margin: .2rem 0 0; color: #fff; font-size: .8rem; }
+/* places in the news: the chip, and the headlines in the card */
+.news-chip { border-color: #f0b429; }
+.tag.news-tag { --c: #b7791f; }
+.newsprev { list-style: none; padding: 0; margin: .5rem 0; }
+.newsprev li { padding: .45rem 0; border-top: 1px solid var(--line); }
+.newsprev a { display: block; font-weight: 600; color: var(--ink); text-decoration: none; line-height: 1.35; }
+.newsprev a:hover { text-decoration: underline; }
+.newsprev small { color: var(--soft); }
+.news-chip[hidden] { display: none; }

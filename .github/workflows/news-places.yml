@@ -1,0 +1,24 @@
+name: news-places
+on:
+  schedule: [{ cron: '47 2 * * *' }]   # UTC, daily, after every wall's news job (01:17 UTC)
+  push:
+    branches: [main]
+    paths: ['tools/news_places.py', 'walls.json', '.github/workflows/news-places.yml']
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: data-writes, cancel-in-progress: false }
+jobs:
+  news-places:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: '${{ github.ref_name }}' }  # latest branch head, not the commit that queued this run
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install shapely && cd tools && python3 news_places.py   # shapely: tools/gaps.py, whose readers this shares
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add data/news-places.json
+          git diff --cached --quiet || (git commit -m 'Places in the news, from every wall' && git pull --rebase -X theirs && git push)
