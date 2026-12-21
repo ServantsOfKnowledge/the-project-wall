@@ -13,7 +13,8 @@ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const strip = () => document.body.style.setProperty('--strip', `linear-gradient(${HALLS.map((h, i) => `${h.c} ${i / HALLS.length * 100}% ${(i + 1) / HALLS.length * 100}%`).join(',')})`);
 
 // ---- globe: orthographic projection, centred on (lon0, lat0), zoom k
-let lon0 = 78, lat0 = 20, k = 1, spinning = !reduce, focus = null, me = null;
+let lon0 = 78, lat0 = 20, k = 1, spinning = true, focus = null, me = null;
+// turns even with Reduce motion on (Om's call): it is slow, and ❚❚ Stop or a drag stops it
 let W = 0, cx = 0, cy = 0, rad = 0;
 function proj(lon, lat) {  // -> [x, y, visible]
   const l = (lon - lon0) * R, p = lat * R, p0 = lat0 * R, cp = Math.cos(p);
