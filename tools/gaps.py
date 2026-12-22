@@ -30,8 +30,8 @@ def wall_file(w, name):
         return None  # wall not live yet, or has no such layer
 
 
-def places_list(d):  # same rule as app.js: the first list that isn't fields/days
-    return next((v for k, v in d.items() if k not in ('fields', 'days') and isinstance(v, list)), [])
+def places_list(d):  # same rule as app.js: the first list that isn't one of these
+    return next((v for k, v in d.items() if k not in ('fields', 'days', 'links', 'skipped') and isinstance(v, list)), [])
 
 
 def points(walls):

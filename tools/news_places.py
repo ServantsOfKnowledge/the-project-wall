@@ -33,7 +33,7 @@ def specific(name):
 
 
 def places(walls):
-    """{wall key: [(name, lat, lon, id or None)]}: the hand-picked list first, then the world layers, as on the globe;
+    """{wall key: [(name, lat, lon, id or None)]}: the hand-picked list first, then the world layers (less OpenStreetMap and directories);
     and the set of every city, state and country they are in."""
     out, towns = {}, set()
     for w in walls:
@@ -42,7 +42,8 @@ def places(walls):
             if isinstance(a, dict) and a.get('lat') is not None and isinstance(a.get('name'), str):
                 rows.append((a['name'], float(a['lat']), float(a['lon']), a.get('id')))
                 towns |= {a[k] for k in ('city', 'state', 'country') if isinstance(a.get(k), str)}
-        for name in [f"world-{w['key']}", f"osm-{w['key']}", *w.get('extra', [])]:
+        # not OpenStreetMap or the makerspace directories: shops called "Book Fair" or "Peter Pan" match any headline
+        for name in [f"world-{w['key']}", *(x for x in w.get('extra', []) if not x.startswith('directories-'))]:
             d = wall_file(w, name)
             if not d or not isinstance(d.get('fields'), list) or 'name' not in d['fields']:
                 continue

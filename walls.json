@@ -1,11 +1,11 @@
 {
   "about": "Every wall on The Project Wall. To add a wall, add one line: key (its data stem: data/<key>.json, data/world-<key>.json and, if it has one, data/osm-<key>.json), name after 'Wall of', and a dot colour. Optional: 'repo' when the repo is not wall-of-<key> (give the part after 'wall-of-'), 'extra' for more world-layer files in data/, 'hash' for the prefix of a place link on that wall (default 'a-'), 'passport' for the localStorage key of the wall's own passport, so stamps made here show there too. A wall that isn't live yet shows as 'opening soon'.",
   "walls": [
-    { "key": "archives", "name": "Archives", "colour": "#0f8a94", "passport": "woa-passport" },
-    { "key": "libraries", "name": "Libraries", "colour": "#4f5bd5", "passport": "wol-passport" },
-    { "key": "manuscripts", "name": "Manuscripts", "colour": "#92400e" },
-    { "key": "museums", "name": "Museums", "colour": "#9b4fd1", "passport": "wom-passport" },
-    { "key": "galleries", "name": "Galleries", "colour": "#c8861a", "hash": "g-" },
+    { "key": "archives", "name": "Archives", "colour": "#0f8a94", "passport": "woa-passport", "extra": ["iima"] },
+    { "key": "libraries", "name": "Libraries", "colour": "#4f5bd5", "passport": "wol-passport", "extra": ["iima"] },
+    { "key": "manuscripts", "name": "Manuscripts", "colour": "#92400e", "extra": ["iima"] },
+    { "key": "museums", "name": "Museums", "colour": "#9b4fd1", "passport": "wom-passport", "extra": ["iima"] },
+    { "key": "galleries", "name": "Galleries", "colour": "#c8861a", "hash": "g-", "extra": ["iima"] },
     { "key": "heritage", "name": "Heritage", "colour": "#ea580c", "passport": "woh-passport" },
     { "key": "universities", "name": "Universities", "colour": "#be123c" },
     { "key": "science-centres", "name": "Science Centres", "colour": "#0ea5e9", "passport": "wosc-passport" },

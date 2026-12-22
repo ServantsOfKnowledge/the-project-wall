@@ -3,8 +3,9 @@
 let HALLS = [], SEL = null, NEWS = [], newsAt = -1;  // NEWS: places named in the walls' news (data/news-places.json, daily Action)  // HALLS from walls.json, one line per wall; SEL: the wall picked in the menu
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-// a wall's file holds one list of places, named after the wall (not always its key: science-centres uses 'centres')
-const list = d => Object.entries(d).find(([key, v]) => key !== 'fields' && key !== 'days' && Array.isArray(v))?.[1] || [];
+// a wall's file holds one list of places, named after the wall (not always its key: science-centres uses 'centres'); these other lists may come first
+const META = ['fields', 'days', 'links', 'skipped'];
+const list = d => Object.entries(d).find(([key, v]) => !META.includes(key) && Array.isArray(v))?.[1] || [];
 const json = u => fetch(u).then(r => { if (!r.ok) throw Error(u); return r.json(); });
 const site = h => `../wall-of-${h.repo || h.k}/`;
 const R = Math.PI / 180;
