@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T09:35+00:00",
+"updated": "2026-12-22T19:58+00:00",
 "headlines": 1462,
 "places": [
 {
@@ -1180,6 +1180,20 @@
 ]
 },
 {
+"w": "theatres",
+"name": "Jordan Hall",
+"lat": 42.341,
+"lon": -71.086,
+"news": [
+{
+"t": "Navy Band Northeast joined the New England Conservatory Chamber Singers and Symphonic Winds for a holiday concert at historic Jordan Hall in Boston, Massachusetts.",
+"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMW1BV05qSXpSMlI4R3VlSzVBWk9oVWlMWGpBcy1kMDhYZHJUZTZObFloejVyMmZTQ1E3M19LU1JGVllieGxyd2Vma1d0aWN0RnhJRERHTTYzd1RwTU1Id2tVejFfT2NvNDZTU2FhVnhIWGNPbWtHajd3VmUzMTZLd2FUWkp5TGpYaDV0NzFLNmM0RHdZQmtFMkF3WENDQk03STgwanIwcHdkRTNMcHpScWE1azNMMXR0UHdYelNuMkVMNHp6dUdDbUNVZFdnbzJydzZQUnBxV1p0X2ttenpsOEE0dUFBSVhqQTFrTnlPZ1Q?oc=5",
+"src": "DVIDS",
+"d": "2026-12-19T12:51+00:00"
+}
+]
+},
+{
 "w": "music",
 "name": "New England Conservatory",
 "lat": 42.3411,
@@ -1196,20 +1210,6 @@
 "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQeGNROExBZU1RQlFsemN0Tk5zTmFNNTM1SDVSNGE1WFh5ZE94Z1U2cnlVWUR0MU5mbEVFQUUzdGlNbGpoMkZ4MlhRdVo4YkRnZzZmLUtHc1g0d2JtUm1PQW5jUHJSM1NfMmJaT3l2LXd0YXVSNlRjajdZRWxqRUk0OU1mVjJoalI5Y3lsVFRDSW5mUXhwYVRydUE2QXUteWEyaEhmWDFzVTFYaFRDSHBjdERTcUhYNTNuQ1RzSVY2ZGVpMmFXUmc2cDFxSGhMSHJJZGVTLURQU200RTE3NWw5aDRWUXJlTXlDMnVqUlRvalBWX2RPNFR3R0xB?oc=5",
 "src": "DVIDS",
 "d": "2026-12-19T12:20+00:00"
-}
-]
-},
-{
-"w": "theatres",
-"name": "Jordan Hall",
-"lat": 42.341,
-"lon": -71.086,
-"news": [
-{
-"t": "Navy Band Northeast joined the New England Conservatory Chamber Singers and Symphonic Winds for a holiday concert at historic Jordan Hall in Boston, Massachusetts.",
-"u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMW1BV05qSXpSMlI4R3VlSzVBWk9oVWlMWGpBcy1kMDhYZHJUZTZObFloejVyMmZTQ1E3M19LU1JGVllieGxyd2Vma1d0aWN0RnhJRERHTTYzd1RwTU1Id2tVejFfT2NvNDZTU2FhVnhIWGNPbWtHajd3VmUzMTZLd2FUWkp5TGpYaDV0NzFLNmM0RHdZQmtFMkF3WENDQk03STgwanIwcHdkRTNMcHpScWE1azNMMXR0UHdYelNuMkVMNHp6dUdDbUNVZFdnbzJydzZQUnBxV1p0X2ttenpsOEE0dUFBSVhqQTFrTnlPZ1Q?oc=5",
-"src": "DVIDS",
-"d": "2026-12-19T12:51+00:00"
 }
 ]
 },
