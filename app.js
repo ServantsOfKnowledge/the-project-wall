@@ -230,8 +230,12 @@ $('near-me').onclick = () => {
 
 
 // ---- halls: chips, tiles, totals
-// today's countries: the 193 UN members, Palestine and Vatican City, as the walls spell them. Territories, old states and other spellings in the data don't count.
-const COUNTRIES = new Set('Afghanistan|Albania|Algeria|Andorra|Angola|Antigua and Barbuda|Argentina|Armenia|Australia|Austria|Azerbaijan|Bahamas|Bahrain|Bangladesh|Barbados|Belarus|Belgium|Belize|Benin|Bhutan|Bolivia|Bosnia and Herzegovina|Botswana|Brazil|Brunei|Bulgaria|Burkina Faso|Burundi|Cambodia|Cameroon|Canada|Cape Verde|Central African Republic|Chad|Chile|China|Colombia|Comoros|Costa Rica|Croatia|Cuba|Cyprus|Czech Republic|Democratic Republic of the Congo|Denmark|Djibouti|Dominica|Dominican Republic|Ecuador|Egypt|El Salvador|Equatorial Guinea|Eritrea|Estonia|Eswatini|Ethiopia|Federated States of Micronesia|Fiji|Finland|France|Gabon|Gambia|Georgia|Germany|Ghana|Greece|Grenada|Guatemala|Guinea|Guinea-Bissau|Guyana|Haiti|Honduras|Hungary|Iceland|India|Indonesia|Iran|Iraq|Ireland|Israel|Italy|Ivory Coast|Jamaica|Japan|Jordan|Kazakhstan|Kenya|Kiribati|Kuwait|Kyrgyzstan|Laos|Latvia|Lebanon|Lesotho|Liberia|Libya|Liechtenstein|Lithuania|Luxembourg|Madagascar|Malawi|Malaysia|Maldives|Mali|Malta|Marshall Islands|Mauritania|Mauritius|Mexico|Moldova|Monaco|Mongolia|Montenegro|Morocco|Mozambique|Myanmar|Namibia|Nauru|Nepal|Netherlands|New Zealand|Nicaragua|Niger|Nigeria|North Korea|North Macedonia|Norway|Oman|Pakistan|Palau|Palestine|Panama|Papua New Guinea|Paraguay|Peru|Philippines|Poland|Portugal|Qatar|Republic of the Congo|Romania|Russia|Rwanda|Saint Kitts and Nevis|Saint Lucia|Saint Vincent and the Grenadines|Samoa|San Marino|Saudi Arabia|Senegal|Serbia|Seychelles|Sierra Leone|Singapore|Slovakia|Slovenia|Solomon Islands|Somalia|South Africa|South Korea|South Sudan|Spain|Sri Lanka|Sudan|Suriname|Sweden|Switzerland|Syria|São Tomé and Príncipe|Tajikistan|Tanzania|Thailand|Timor-Leste|Togo|Tonga|Trinidad and Tobago|Tunisia|Turkey|Turkmenistan|Tuvalu|Uganda|Ukraine|United Arab Emirates|United Kingdom|United States|Uruguay|Uzbekistan|Vanuatu|Vatican City|Venezuela|Vietnam|Yemen|Zambia|Zimbabwe'.split('|'));
+// one name per country: other spellings and new names of the same country, and cities, states or regions the data gives as a country. Old countries (Soviet Union, Prussia…) count on their own.
+const SAME = { Czechia: 'Czech Republic', "People's Republic of China": 'China', 'Republic of Ireland': 'Ireland', 'Kingdom of the Netherlands': 'Netherlands', 'Kingdom of Denmark': 'Denmark', Swaziland: 'Eswatini', 'East Timor': 'Timor-Leste', 'Guinea Bissau': 'Guinea-Bissau', 'S. Sudan': 'South Sudan', 'British Raj': 'British India', 'Kingdom of Prussia': 'Prussia', 'Czechoslovak Republic': 'Czechoslovakia', 'Czechoslovak Socialist Republic': 'Czechoslovakia',
+  'Occupied Palestinian territory': 'Palestine', 'Palestinian National Authority': 'Palestine', 'West Bank': 'Palestine', 'Gaza Strip': 'Palestine',
+  Paris: 'France', Orvieto: 'Italy', 'Kuwait City': 'Kuwait', 'La Paz': 'Bolivia', 'Port Sunlight': 'United Kingdom', Hawaii: 'United States', Illinois: 'United States', 'British Columbia': 'Canada', Puebla: 'Mexico', 'State of Mexico': 'Mexico', 'Canary Islands': 'Spain',
+  'Federation of Bosnia and Herzegovina': 'Bosnia and Herzegovina', 'Republika Srpska': 'Bosnia and Herzegovina', 'German cruiser Deutschland': 'Germany', Borneo: '' };
+const country = c => { c = (c || '').replace(/^The /, ''); return /^Q\d+$/.test(c) ? '' : SAME[c] ?? c; };  // Q…: a Wikidata id with no name yet
 const count = h => (h.wall?.length || 0) + (h.world?.length || 0);
 const live = h => count(h) > 0;
 function drawHalls() {
@@ -245,7 +249,7 @@ function drawHalls() {
     + `<li><a href="../grand-wall-of-glam/" style="--c:#1c1917"><i></i>Grand Wall of GLAM</a></li>`;
   if ($('dock-walls').innerHTML !== dockHtml) $('dock-walls').innerHTML = dockHtml;  // don't swap a link out from under a finger
   const open = HALLS.filter(live), total = open.reduce((s, h) => s + count(h), 0);
-  const countries = new Set(open.flatMap(h => [...(h.wall || []).map(a => a.country), ...(h.world || []).map(p => p[2])]).map(c => c?.replace(/^The /, '')).filter(c => COUNTRIES.has(c))).size;
+  const countries = new Set(open.flatMap(h => [...(h.wall || []).map(a => a.country), ...(h.world || []).map(p => p[2])]).map(country).filter(Boolean)).size;
   drawNewsBtn();
   $('total').innerHTML = open.length ? `<b>${total.toLocaleString()}</b> places of knowledge in <b>${countries}</b> countries, across ${open.length} of ${HALLS.length} halls${open.length < HALLS.length ? ' <small>(more opening soon)</small>' : ''}` : 'Opening the walls…';
 }
