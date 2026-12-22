@@ -12,6 +12,6 @@ Live at https://servantsofknowledge.github.io/the-project-wall/
 - **Knowledge trails**: one hand-picked stop per hall in a city, in walking order, made in the browser from the walls' lists.
 - **Adding a wall = one line in [`walls.json`](walls.json)**: key, name, dot colour. A wall that isn't live yet shows as "opening soon"
   and joins the globe by itself once its Pages site has data.
-- Globe: orthographic projection on a canvas, no libraries. Land: Natural Earth 1:110m (public domain) via world-atlas, in `land.js`.
+- Globe (orthographic) or flat map (equirectangular) on one canvas, no libraries; `proj()` in `app.js` switches between them. Land: Natural Earth 1:110m (public domain) via world-atlas, in `land.js`.
 
 A project of [Servants of Knowledge](https://servantsofknowledge.in/). Code: MIT.

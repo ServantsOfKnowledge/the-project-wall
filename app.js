@@ -15,8 +15,14 @@ const strip = () => document.body.style.setProperty('--strip', `linear-gradient(
 // ---- globe: orthographic projection, centred on (lon0, lat0), zoom k
 let lon0 = 78, lat0 = 20, k = 1, spinning = true, focus = null, me = null;
 // turns even with Reduce motion on (Om's call): it is slow, and ❚❚ Stop or a drag stops it
-let W = 0, cx = 0, cy = 0, rad = 0;
+let W = 0, H = 0, cx = 0, cy = 0, rad = 0;  // rad: pixels per radian at the centre, on the globe and on the flat map alike
+let flat = false;  // the flat world (equirectangular, endless sideways) instead of the globe
+const kmin = () => flat ? 1 / (0.94 * Math.PI) : 1;  // the zoom that shows the whole world
 function proj(lon, lat) {  // -> [x, y, visible]
+  if (flat) {
+    const x = cx + ((lon - lon0 + 540) % 360 - 180) * R * rad, y = cy - (lat - lat0) * R * rad;
+    return [x, y, x > -20 && x < W + 20 && y > -20 && y < H + 20];
+  }
   const l = (lon - lon0) * R, p = lat * R, p0 = lat0 * R, cp = Math.cos(p);
   const x = cp * Math.sin(l), y = Math.cos(p0) * Math.sin(p) - Math.sin(p0) * cp * Math.cos(l);
   const z = Math.sin(p0) * Math.sin(p) + Math.cos(p0) * cp * Math.cos(l);
@@ -25,13 +31,15 @@ function proj(lon, lat) {  // -> [x, y, visible]
 
 function draw() {
   const cv = $('cv'), dpr = devicePixelRatio || 1;
-  W = cv.clientWidth;
-  if (cv.width !== Math.round(W * dpr)) { cv.width = cv.height = Math.round(W * dpr); }
+  W = cv.clientWidth; H = cv.clientHeight;
+  if (cv.width !== Math.round(W * dpr) || cv.height !== Math.round(H * dpr)) { cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); }
   const g = cv.getContext('2d'), css = getComputedStyle(document.body);
-  g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, W);
-  cx = cy = W / 2; rad = W / 2 * 0.94 * k;
-  g.save(); g.beginPath(); rad > W * 4 ? g.rect(0, 0, W, W) : g.arc(cx, cy, rad, 0, 7);  // canvas draws huge arcs badly; up close the rim is off screen anyway g.fillStyle = css.getPropertyValue('--sea'); g.fill();
-  g.strokeStyle = css.getPropertyValue('--line'); g.lineWidth = 1; g.stroke(); g.clip();
+  g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
+  cx = W / 2; cy = H / 2; rad = W / 2 * 0.94 * k;
+  lon0 = ((lon0 + 180) % 360 + 360) % 360 - 180;
+  if (flat) { const half = cy / rad / R; lat0 = Math.max(half - 62, Math.min(88 - half, lat0)); }  // the flat map stops at its top and bottom edges
+  g.save(); g.beginPath(); flat || rad > W * 4 ? g.rect(0, 0, W, H) : g.arc(cx, cy, rad, 0, 7);  // canvas draws huge arcs badly; up close the rim is off screen anyway g.fillStyle = css.getPropertyValue('--sea'); g.fill();
+  g.strokeStyle = css.getPropertyValue('--line'); g.lineWidth = 1; if (!flat) g.stroke(); g.clip();
   g.beginPath();
   for (const poly of LAND) for (const r of poly) ring(g, r);
   g.fillStyle = css.getPropertyValue('--land'); g.fill('evenodd');
@@ -60,7 +68,7 @@ function draw() {
   for (const p of NEWS) if (p.h.on) {
     const [x, y, v] = proj(p.lon, p.lat);
     if (!v) continue;
-    const r = 13 + 3 * Math.sin(t + p.lat), glow = g.createRadialGradient(x, y, 0, x, y, r);
+    const r = (13 + 3 * Math.sin(t + p.lat)) * (flat ? Math.min(1, Math.max(.5, W / 700)) : 1), glow = g.createRadialGradient(x, y, 0, x, y, r);  // smaller on a phone's flat map
     glow.addColorStop(0, 'rgba(255,214,90,.95)'); glow.addColorStop(.35, 'rgba(255,184,40,.55)'); glow.addColorStop(1, 'rgba(255,170,0,0)');
     g.fillStyle = glow; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill();
     g.fillStyle = p.h.c; g.beginPath(); g.arc(x, y, 3.6, 0, 7); g.fill(); g.stroke();
@@ -76,12 +84,23 @@ function draw() {
     if (v) { g.strokeStyle = col; g.lineWidth = 2; g.beginPath(); g.arc(x, y, 9, 0, 7); g.stroke(); }
   }
   g.restore();
-  $('maphead').innerHTML = `<b>${n.toLocaleString()}</b> places on this side of the Earth`;
+  $('maphead').innerHTML = `<b>${n.toLocaleString()}</b> places ${!flat ? 'on this side of the Earth' : k > kmin() ? 'in view' : 'on the map'}`;
 }
 
 // add one ring of [lon, lat] to the current path; points behind the globe are pushed out to its rim, so filled shapes stay closed.
 // shortcut: rim projection instead of true horizon clipping; fine at 1:110m, switch to d3-geo if edges ever look wrong.
 function ring(g, r) {
+  if (flat) {  // three copies side by side, so the land runs on past the edge of the map
+    const pts = [];
+    for (const [lo, la] of r) { const last = pts.at(-1)?.[0] ?? lo; pts.push([lo - Math.round((lo - last) / 360) * 360, la]); }  // carry on over the date line, not back across the map
+    if (Math.abs(pts.at(-1)[0] - pts[0][0]) > 180) pts.push([pts.at(-1)[0], -90], [pts[0][0], -90]);  // Antarctica goes all the way round: close it along the bottom
+    for (const o of [-360, 0, 360]) {
+      const xs = pts.map(p => cx + (p[0] - lon0 + o) * R * rad);
+      if (xs.every(x => x < 0) || xs.every(x => x > W)) continue;
+      pts.forEach((p, i) => { const y = cy - (p[1] - lat0) * R * rad; i ? g.lineTo(xs[i], y) : g.moveTo(xs[i], y); }); g.closePath();
+    }
+    return;
+  }
   let first = true;
   const pts = r.map(([lo, la]) => proj(lo, la));
   if (!pts.some(p => p[2])) return;
@@ -92,6 +111,7 @@ function ring(g, r) {
   g.closePath();
 }
 function unproj(x, y) {  // screen -> [lon, lat], or null off the globe
+  if (flat) return [lon0 + (x - cx) / rad / R, lat0 + (cy - y) / rad / R];
   const ux = (x - cx) / rad, uy = (cy - y) / rad, r2 = ux * ux + uy * uy;
   if (r2 > 1) return null;
   const z = Math.sqrt(1 - r2), p0 = lat0 * R;
@@ -132,7 +152,7 @@ const up = e => {
 };
 cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
 cv.addEventListener('wheel', e => { e.preventDefault(); setSpin(false); zoom(k * Math.exp(-e.deltaY / 400)); }, { passive: false });
-const zoom = v => { k = Math.max(1, Math.min(3000, v)); redraw(); };  // 3000: close enough to walk a street
+const zoom = v => { k = Math.max(kmin(), Math.min(3000, v)); redraw(); };  // 3000: close enough to walk a street
 
 function pick(e) {
   const b = cv.getBoundingClientRect(), mx = e.clientX - b.left, my = e.clientY - b.top;
@@ -178,8 +198,8 @@ function nextNews() {  // newest first, only walls that are shown
 const drawNewsBtn = () => { const n = NEWS.filter(p => p.h.on).length, b = $('news'); b.hidden = !n; b.textContent = `✦ In the news (${n})`; };
 $('news').onclick = nextNews;
 
-function fly(lon, lat, kk) {  // ease the globe to a place
-  setSpin(false);
+function fly(lon, lat, kk) {  // ease the globe or the flat map to a place; kk 1 = the whole world
+  setSpin(false); if (kk <= 1) kk = kmin();
   const from = [lon0, lat0, k], dl = ((lon - lon0 + 540) % 360) - 180, t0 = performance.now(), T = reduce ? 0 : 900;
   const step = now => {
     const t = T ? Math.min(1, (now - t0) / T) : 1, e = t < .5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2;
@@ -189,6 +209,13 @@ function fly(lon, lat, kk) {  // ease the globe to a place
   requestAnimationFrame(step);
 }
 
+function setFlat(v) {
+  const whole = k <= kmin(); flat = v; k = whole ? kmin() : Math.max(kmin(), k);
+  $('as-globe').setAttribute('aria-pressed', !v); $('as-flat').setAttribute('aria-pressed', v);
+  cv.parentNode.classList.toggle('flat', v); redraw();
+}
+$('as-globe').onclick = () => setFlat(false);
+$('as-flat').onclick = () => setFlat(true);
 $('spin').onclick = () => setSpin(!spinning);
 $('india').onclick = () => fly(80, 22, 3.2);
 $('whole').onclick = () => fly(lon0, 15, 1);

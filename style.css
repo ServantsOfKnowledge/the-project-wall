@@ -205,3 +205,8 @@ body.viewing { overflow: hidden; }
 .newsprev a:hover { text-decoration: underline; }
 .newsprev small { color: var(--soft); }
 .news-chip[hidden] { display: none; }
+/* Globe / Flat map switch */
+.viewas { display: flex; justify-content: center; gap: .4rem; margin: .8rem 0; }
+.viewas .chip { min-height: 40px; }
+.viewas .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.globewrap.flat { max-width: none; aspect-ratio: 2.4; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
