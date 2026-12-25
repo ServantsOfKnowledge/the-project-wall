@@ -1,7 +1,477 @@
 {
-"updated": "2026-12-24T09:25+00:00",
-"headlines": 1467,
+"updated": "2026-12-25T09:32+00:00",
+"headlines": 1469,
 "places": [
+{
+"w": "gardens",
+"name": "Auckland Zoo",
+"lat": -36.863,
+"lon": 174.721,
+"news": [
+{
+"t": "Auckland Zoo animals celebrate Christmas with festive feast",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV2N1U0cweVdfeGNFQlZDVmVkcmRzM3hjY3V0QlBEUDlRWXc3cm5FVWQ4VVI2Nms5QmdaZHhLM2QxOUJMMWRtWUdzNkpEMTRjd3d1VkJJcUJYRlRQVkpQOTlXdGVvTGk2Q29iNzl0TWs1VW5SeG5sQUdHSFU1QUpIdU1fakZyLUpkOU9YenRVWTJhUW9RQUp0OTB1UQ?oc=5",
+"src": "1News",
+"d": "2026-12-25T06:36+00:00"
+}
+]
+},
+{
+"w": "gardens",
+"name": "Chhatbir Zoo",
+"lat": 30.604,
+"lon": 76.793,
+"news": [
+{
+"t": "Leopard movement triggers alert in villages near Chhatbir Zoo",
+"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU252UjFSX3kzSlFJY3ZsX1Qzbm1fOFdmY1hlSlJFNHNNV0FEd1Y3RXdpbEhnUzdWQ0k3V0l3RVI4ZWh2RDZNUjJweVY3YzR3VGdXVVRGeFZTVmJTTzByeXo0WGpmV01aM2ZEcjA3bUJ6eF9EV0xJOGhlY01oNnNTYkpydkxKekVqRjRkTC01SlM2ckFBOVQ3MQ?oc=5",
+"src": "Punjab Newsline",
+"d": "2026-12-25T05:22+00:00"
+}
+]
+},
+{
+"w": "gardens",
+"name": "Melbourne Zoo",
+"lat": -37.785,
+"lon": 144.952,
+"news": [
+{
+"t": "Melbourne Zoo’s New Giraffe Calf Is Katavi: Plan Your Visit",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc3B3bG5pN0dady1SNVRZYTdfNmVKa3I3b0pCYmx3ZFY5T1E4Sk15aTROTU84VUNwTDRmWEtrRGFkdEI4c2V5cEVEUVU4WkFlLVM5VlV4ZnUyczN2eF9rSFBTcjJQcFk0NTRjdW5qMmlvLVpIbE5iT0YxVzZVTlk5bkQxWQ?oc=5",
+"src": "https://deeparrival.com/",
+"d": "2026-12-25T05:15+00:00"
+}
+]
+},
+{
+"w": "universities",
+"name": "Andhra University",
+"lat": 17.729,
+"lon": 83.322,
+"news": [
+{
+"t": "India-US education cooperation gets fresh push during Andhra University VC visit",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR01CSVZDTW5UaGVwLUVoMV9yZlNzTk5tdnI3NDhwS2xvLVhfZmRadUphTkNyYnhrV3ZnN2dQeVFKanloMVJ3OWVsLTRucGNiMzJidVg2cWxzU3FvVXdDVTFxS0drQ1ZCdi1CeklJV0Nrc1dGYnFtNjhKOUZRZVlSRmpZWGxybU1YR2FsalVYeFpaRjBBdzhtdGEyaWZqd3p3YlFsU1J4bkg4NmJZaTE0TFpoV0FLMXRCcC1CdGc0MWVoN0E?oc=5",
+"src": "New India Abroad",
+"d": "2026-12-25T03:51+00:00"
+}
+]
+},
+{
+"w": "heritage",
+"name": "Ramappa Temple",
+"lat": 18.2593,
+"lon": 79.943,
+"id": "ramappa",
+"news": [
+{
+"t": "ASI completes seven restoration works at Ramappa Temple",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZEg3Zm4wWFBZTm5wbTZFdTlTV0ZUMXVSYm1xYThqZlRZc1lDbE84NFhVSE9FWkJrSDFHeW9TRXIyQzhhNHFEcUF2OVZ6TlIxaFVKTWs3NUdBeElzQ0hUYk5BODNNZjI1NTZTNUJDUkRKc2hYQmtxOXo0ZWZmNTdyb3dWRDV6eGRuNmxFMzVqdjAxNEdOcmNjUGNBaGNqeHdaaVJLdDI3WjVGdURpWllWTFpjNUVoeWhrNTUw0gHIAUFVX3lxTE5hbTZBRDVVQ1YwYk9ob0hkYUlVRTdBNDJCcXE0LUZYQ21ObTFtNldCWFdnM1FPdTFJc3h4VEN2eUZJcktzeDNMOTE1YzNQRXQ0NFVxZTZVTnVKbl9RMTY4RFBXQnpXN0QwMjFIOWE0aVgxdG5YeUZXcFBKRHJSQWlOQXNiWEZjYlFjZjBOcDZ6UFRBUi1lZkhTb1owUld1S2NSb0RhSUExWG9Ic3ZEa2F4UE5EVDdCSWFIWFktVGRWX0RtaGpSWHFj?oc=5",
+"src": "The New Indian Express",
+"d": "2026-12-25T03:44+00:00"
+}
+]
+},
+{
+"w": "libraries",
+"name": "Jericho Public Library",
+"lat": 40.7928,
+"lon": -73.5352,
+"news": [
+{
+"t": "Upcoming Events at the Jericho Public Library",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOTBsT3RnR3pkUm5aU0xaTTEzdTVBRUlCYUxadXNha2VCQ1pjckhEVXNJVjJfdW9UbW9KLUR0TjVuZEV5c2RYelMyVl9CS1lURzZHSUNRSHhaQUhheG5aOFdQNXRSQklhZ01CY19RRUpuNE1uR1RWcFFJMWo2amlfMlEwdEdFcWJHbjh0N3Btd1VOaE9kUFkzcS1lSGI?oc=5",
+"src": "Jericho News Journal",
+"d": "2026-12-25T03:24+00:00"
+}
+]
+},
+{
+"w": "gardens",
+"name": "Ragunan Zoo",
+"lat": -6.312,
+"lon": 106.82,
+"news": [
+{
+"t": "Ragunan Zoo offers Christmas-themed gorilla feeding event",
+"u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNXgzc2tuTE95cXQteFk2UlZFdEI5dUsxVlI5Z2FJNlFxTF9YU3Y2QjdkVlVZTS1ELXY3bXhBX2tUU2pNT3NucElDMDJnenZORnZCMHE3SVlHVEZwZUVwbEQ3VFREZGRfTlcyYWh3Q0lMRm45WGtmQ2F1LW5sM3RpQWlUTWRIbDVIVkxHTFBEdlFUbmJLQUx2NVVfVdIBoAFBVV95cUxONExhNDNpcnRuRVRQRDBXdDFQZXQ5LTNCMnBjNUdkc2RsTHE0Rkt0anpDSDRoc0ZXcHplckZhNkdxdnYtcWVraE9qQVNvVmltekh0bmt6TzlmUHozQXpEU0hrNzZvQUdLbkx2eU00dGhwOTRLekxLTjVfQ2RGTHFmN1BsZDRRQVpldndFcnh3NUQyemlvZHh0Nll5bTZUT2FR?oc=5",
+"src": "ANTARA News",
+"d": "2026-12-25T03:03+00:00"
+},
+{
+"t": "Ragunan Zoo Is Free on 4 Holiday Dates: Is It Worth the Crowd?",
+"u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXFLSzlrOTBYblFISjNBRmVZb293dmZKX1IwR2s2R2dkSDRIZWptYnZhR2RXNVNHdzFtcmJpN2RRTURoTzlWdkVPRFJ3YzlBbHlpRnlXNlY1ejAwRE01cTVyUDJ6UjU1WWdRWWtwcWVDZklmYVBYRWFlempjUUdlT2xueFIzbWMtQVBxU0YxSFk2dGhKUHV0OERR?oc=5",
+"src": "https://deeparrival.com/",
+"d": "2026-12-23T18:11+00:00"
+}
+]
+},
+{
+"w": "gardens",
+"name": "Santa Barbara Zoo",
+"lat": 34.419,
+"lon": -119.665,
+"news": [
+{
+"t": "Santa Barbara Zoo’s early Christmas gift? A new, two-year-old rescued capybara",
+"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbE9vQkxzVDRoa0xaM2VYN0QtTTQtUWVKNjZZRHRFY0RJcFBZemVSQzhUT1lreUV1czh0UzNIUzRzTzNoVk1xbTI4SlpwZnNWaGdzOWNlRHpCaDZqNHRvZERjZEo1OGZaa2dXcmNva1V4M0ZBRlFneW0wT2ZwcDl2NEZTMkF1MG8yemFKNnJqRHQxVU1CSkdKb3EyU0RKVGZBbHBVN2RCM05EWnZFclM1M2Z6TQ?oc=5",
+"src": "Santa Barbara News-Press",
+"d": "2026-12-25T01:48+00:00"
+}
+]
+},
+{
+"w": "filmarchives",
+"name": "Jerusalem Cinematheque",
+"lat": 31.77,
+"lon": 35.228,
+"id": "jlem",
+"news": [
+{
+"t": "\"Golden Boy\" on Screen at Jerusalem Cinematheque",
+"u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56OGlvLTBtdnFCWUxMSkp1eHo4T2YxVVZCdjY2NmdpOE5wOTVXSGJjUTVFeFVBV1VRRTZkMEs1Yjc1MnJUMVZHd3lpYjVmMGNiYWI1V3pCcG9tdUFQaHFrTWJTVlhXOEJrVlRmTHU4eDF5VWhMQ0E?oc=5",
+"src": "עיריית ירושלים",
+"d": "2026-12-25T00:16+00:00"
+}
+]
+},
+{
+"w": "gardens",
+"name": "Aquarium of the Pacific",
+"lat": 33.762,
+"lon": -118.197,
+"news": [
+{
+"t": "Aquarium of the Pacific receives $250,000 in state funding",
+"u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMlpCSUxGb3Q0azBNR1JZRGtQUXdLbG1WNF9mTFRvdDk2dzYtcjVWQW85bzBhNjQ0ZUZBRlppNWZmbERHaDRnLUhybWRhUTdBbUFpb2R2TC1mRlpSZGdaekZ0MkdkS0FrSEplSWs0d2xVQmxCVk1CU3lxOWdtUURxSHZmOA?oc=5",
+"src": "Signal Tribune",
+"d": "2026-12-24T21:58+00:00"
+}
+]
+},
+{
+"w": "universities",
+"name": "Krohn Conservatory",
+"lat": 39.115,
+"lon": -84.49,
+"news": [
+{
+"t": "Krohn Conservatory Transforms Into a Christmas Wonderland for Cincinnati Families",
+"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcGZoMlUzRUFpZHVGMS1tYWlSejZmUmhNMUVsR1lYNTgxY05jN25QUHFkdXgzeVJTZkJiSjI4SFFQMU1LR1V4Qks5UnEzSE9FUDNzM1pOYnNfQ0pWZTZHN1Z2c0t5TFVBUERCNXdYM3pDOFhEY2dMQUt5bkNpRUxNc01xSkk4ejFCTEVGY2ZpSTd4MjdDdW1PSkdnNkx6RUYt?oc=5",
+"src": "Yahoo",
+"d": "2026-12-24T20:21+00:00"
+}
+],
+"also": [
+"gardens"
+]
+},
+{
+"w": "universities",
+"name": "Botanic Gardens",
+"lat": 54.582,
+"lon": -5.931,
+"news": [
+{
+"t": "Behind the magic of Cheyenne's Botanic Gardens Conservatory of Lights",
+"u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcmpyd00xZXR2TlZUTFJ4LWV3MElqZnRpc1c4UHV5X2pJN1BrVFJPOXN3VmxTTmZFazBKTmZEYlZzSHdPNlZ6QXVBUHhKWVRBencweEVLVVVBZzNEOWNfTmhuYzJBZkJjZmxwUEYxclRQMEJzV0tPQ1NveWxrb1lvUHJiX2JDUWpvVkVienRRbUFBUEpMNHhYMnduMjh3TkxKbXE3SW5USnV4ME14b0RfeUZ1UmF4dTB6bDAyOS1pY1pKZjZELXc1SXhFQ05pOWtBa3o1aW5IVzFWUERrcU1yMnEyby1jQU1rVC1YR3gzeXZQelU?oc=5",
+"src": "Your Wyoming Link",
+"d": "2026-12-24T19:54+00:00"
+}
+],
+"also": [
+"gardens"
+]
+},
+{
+"w": "museums",
+"name": "Montclair Art Museum",
+"lat": 40.819,
+"lon": -74.224,
+"news": [
+{
+"t": "Nadia Myre creates new possibilities for bead art in Montclair Art Museum exhibition",
+"u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaFozMzBGSXk4RTlOWVF3cDZ4MFlsM05lQVRnblNDNzBlRHdvUncwSUlMSVJGUGpBNWxtcnBTNEJxLVJQbmdaRXEtYVBEb3ZlYzlKcTZJZ0c0UVUtRTZCRGlhWVdBenk2SW9WUDY2VG5uUThxbTdfLTdYR0dDUjdScDg4XzFvdUJubXhEZW5Uak9QMS10UHQ5WVVuYVE5RzI2NV9LZnE1d2pnNHps?oc=5",
+"src": "NJArts.net",
+"d": "2026-12-24T19:28+00:00"
+}
+]
+},
+{
+"w": "museums",
+"name": "Garfield Park Conservatory",
+"lat": 41.886,
+"lon": -87.717,
+"news": [
+{
+"t": "“Oh Deer!”—The Garfield Park Conservatory winter flower show is in full bloom",
+"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2NXZhSVc5bzVfMVZ1NW9KLUcyNlY0bmRoOFRNMGZLN3djajZvNXpLc3VKWUlZSUxkNXZmVE5QcmRZel93dHdmOGgwWWdrd25BUVFUSW1CeWROLTBrTGl6LXZHbXd6MGZXeGhmbFhlZEdfRHR2MldZUy1n?oc=5",
+"src": "Secret Chicago",
+"d": "2026-12-24T19:00+00:00"
+}
+]
+},
+{
+"w": "gardens",
+"name": "Jersey Zoo",
+"lat": 49.229,
+"lon": -2.074,
+"news": [
+{
+"t": "A gorilla named Jambo stayed beside a 5-year-old boy who fell into his Jersey Zoo enclosure in 1986 as ot",
+"u": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOdWphaHFLanVwcVlHX2dTai1XWlMyOHNKampleGV4XzBlLTFreHVyLUl6ZWk1VDFnbUJ1WDNwSTR5WGhoMW5xQXJRanY5bVA4T0FQR3FtdnNoNUprWk1kWnBzWEl4cEdLYWwxajZod2hDZUU5V0doWjYtT2ktWkhBY3Q4UnJBOWVEV1pGRjF1Y3pwVXVWdWM4YXk4ZTN1OHEydHNVbEwtQjEyY1NvQTNKTjNWbzlZdGlRa2VPM0xZLTlfSzRPcFNsSjVjSVVTT1FWLXdDRk9TMmlkakwta1Z5bWRvSjlMT1dYeFN4cGNuRlVfLURENEVHX2NzRnktQTNmY3RnaU5RY3U3WVBsY1A4ZWtDMHB5R1JBTVBNbDlfZGpkZ2ltRi1tWldES2lkTUZhUTBfNTRZSFlubThzQlItRk5RZlN3ZXhlc1ptbUlUYUnSAdYCQVVfeXFMT0J6ekdhWHRIM1NtSmlsdmRHVjhhaFhFc2YycmZMUi1QM2dNNV9zb3BUZk9icUxsR1Q0ZUZuSWlkbDl5VVFpbWFhdWpVb0RaUUFNNEVsSzRaNnRtQ2hnRzVRWENHNmVRaEdMVC0yMS1PN08zTHhsUHlGWlZNLUpCaXNrcXFQRXpkRlU1Q0FQaFlibUt3X3YtdUgwMU9ReVUwVVZqTGVBYU9UYkVZa0dJNmZSVnNwOHM0XzhBTGlWTWtvXzNqNUE2TjgtaW9vc19BUXNGT3lobU1HV3BjMi1sYVVnTHNQWnJpMVFWX3daZVhNVlEtNVdZN28xSkJQd282UDJVV3Fsbm9GQ2JPVTNCQlhQU0NhNGh0MFB4MXpacEhpX0cwZnpfWnlVVGtTRHFtZU9oX2piVDhvSTVIdy11NDhRU1A5SkxTb1FQSVZZUV9xZzlTYW5B?oc=5",
+"src": "The Times of India",
+"d": "2026-12-24T18:20+00:00"
+}
+]
+},
+{
+"w": "libraries",
+"name": "New Holstein Public Library",
+"lat": 43.9516,
+"lon": -88.0958,
+"news": [
+{
+"t": "Dec. 28 - Sit & Knit at the New Holstein Public Library at 5pm on the fourth Monday of the month",
+"u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOckRidXVWZXdyZldEdVV1VklEbGlSRmVucHJpM1hKOUxWLVRqZHliM3JQUzZVNUtVeUk0WDhxMk9pZzhXRDNmSkJwcTB3anlfTGVBZ2E1LURQU1hCQXh4XzhHaUFudF9yYUJVTjM0UXBJYnN3NWdYZDlFNDg4dXRfb3NIWTNpN1ZGZHVOYXVRc2xmUzFRQUZTc2RhbjlNWjJtbm15YmpkTmNHZnhtRGdTMndYbF9JakhVNzRTc3hpOFR1QmFoR2hUUnJBQmNQRjBQbGh1UDRTSnphUTlBNU45Y2lR?oc=5",
+"src": "Tri-County News",
+"d": "2026-12-24T18:00+00:00"
+}
+]
+},
+{
+"w": "museums",
+"name": "Glencairn Museum",
+"lat": 40.137,
+"lon": -75.064,
+"news": [
+{
+"t": "Art of Aging: Glencairn Museum volunteer arranges more than 50 nativity scenes for annual exhibition",
+"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMU1vb2hBcm9KbFhSdmhMSFFZZlhWMklhNHY1QUt0TUdPVUhkbkN2Zk5QZXBDZk9rWk93MFU2VkR3TnJUOTRXNFRYZXh6S0NBSmpWUkFDRlNjeEpsdkd0dmpWOHpjS0tHcnEwZFFnT0FDeEQtRTV3YTF6ZjZxdHNab2lWMG0yM0NicWQyX1pOUkZoZWU4OUZ0Tm52T1h5Z25EQkpLdGhRQngtUWtzaGxhWVRFd3hVYmxwemd30gHAAUFVX3lxTFBqY1NJWXpfUU8wRjBZenJxLUNHMTBKSTNqWEljNXBHSzhpMl9LX1pyY3A3X1Q3dEY2aGpZdERJeGFiMy1qSGRGX0NvYUFsUDRqdWo5UXQ5M2oxTlc1Tl9XeFNWWFVOUjNLb1NkY3JvZnNNVXBfTXZKUU1QcDAzWXVJcGJWeEg3eHEyX1h6VFBXYTVpSGlndzRBSVI3M0pnMWhKQTdUcDZMcllxeGN5MllxWWZ1M3ZpcEJvalVwaUFtcw?oc=5",
+"src": "6abc Philadelphia",
+"d": "2026-12-24T17:12+00:00"
+}
+]
+},
+{
+"w": "gardens",
+"name": "Birmingham Zoo",
+"lat": 33.487,
+"lon": -86.78,
+"news": [
+{
+"t": "Birmingham Zoo to ring in 2027 with two axolotl-themed celebrations",
+"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZGQwdl9MQjIyOE8tS0NyX0R3U1JYWjBrV1l5bG5NS0RDckp2YW1HRjFWZ0g4UXl3VkhWU3B1R01ZM3M0TzFJT05pc2c0bm82RV85NGtvbmFHb0pWSmtLcWtGX3R3dDI0ZnRabS1qaHl2RHREMEkxNWFiQzRvYk9wSVVnSFBBUnYxVlJvMnRKTUoxVkxPU21TSEY2eUx4MEh5dEFrY9IBrwFBVV95cUxQZ2FnWTdtM3pqa2F6dXhiQzgxUkxaOElRdjE1RjFuU2FOTGF5X2o1eTN6Qk52ckVlN21EbVlYUFgzNG8xbEgzZDFwVTkwdHZ1Qk8wNXBDZHZEQlE2VTZDVnhnSl9VZzZqN0NoX3owMlg0cGpNZ1ZMejg5a0F5RDdFMmxOaDBoemVTQ0c0WmdmdGNSVnhsbXZZbEpFOTFrMFlJLTM4Rm5WTG5mWVhsR25N?oc=5",
+"src": "villagelivingonline.com",
+"d": "2026-12-24T16:48+00:00"
+}
+]
+},
+{
+"w": "universities",
+"name": "Allan Gardens",
+"lat": 43.662,
+"lon": -79.374,
+"news": [
+{
+"t": "Monthly Allan Gardens After Dark events to fill conservatory with music and a night market",
+"u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNnU4WVhQWC15cTNTWk53Rkd6NkVlaHctcTFtZXQxMFpORGpCWm10VllnZExNOFNESWFqZG9zRkRMNVZNRGU4eGxNZllGRDB4TW1RYzRIa3Z5OUhJMXpMWF92OU0yUmE0cW9mbHY2VzN1REw3U05sLWMtblRuLS1zUG9RWTA4VGJxUFIyWnNkSkZaa0RYa3o1VTQ0VHBwaUlGSC0zeUIxWUo?oc=5",
+"src": "TorontoToday.ca",
+"d": "2026-12-24T16:33+00:00"
+}
+],
+"also": [
+"gardens"
+]
+},
+{
+"w": "libraries",
+"name": "Mentor Public Library",
+"lat": 41.6648,
+"lon": -81.3464,
+"news": [
+{
+"t": "Mentor Public Library’s Fine Arts Club sets January meeting date",
+"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSTB3MmUyOTA1M1J0cDhQVzVkeVFyTHJpcVExNmlpYWRDYTVmQ2U3LVZaZFRfbUZ6QzhMVC1TNmg3dDh1Z0ZOLXBsOGZsRVBMRGhVNFNfWERmMXVmQ1AwUjBRcGg3R0o1VVl6Vnp6QnB1NER6Ql9NLUV3ZmtKUzNMeFhxWDVQdHBUdjdrU0Q5NGJ5X1BOcFJoYTZ2WlNPVU5JNk94cjNn?oc=5",
+"src": "News-Herald",
+"d": "2026-12-24T16:07+00:00"
+},
+{
+"t": "Mentor Public Library hosting exercise programs for kids and their grownups",
+"u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORG5IUmlDOUdNeUVDdEl4dUduUlJHMVpGSUw4WkhreTNEdHk4SzdsYnFFNWpuTmt6TzdybWtKamJISXVkd3c2elpqWjBDY0lZUDExZWtXdG1UbDNzQ0JoOTRFVmM2b0pIUkExMzl6M2lfNU5NcnRjeExTQmprb2lhb19odWswbWV0M0RFU0gxcUR3Yl9nUXdaVGdPSTRZNWN4YndBeWFjeTBUQ2t2blVUMmp6SGFydw?oc=5",
+"src": "News-Herald",
+"d": "2026-12-24T15:09+00:00"
+}
+]
+},
+{
+"w": "gardens",
+"name": "Prague Zoo",
+"lat": 50.117,
+"lon": 14.406,
+"news": [
+{
+"t": "Prague Zoo’s Elephants to Feast on the Christmas Trees Nobody Bought",
+"u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xSnhEWDFEZG9OekxHT1RseTVkYUl6dENzLWc0Y2ZHbUlyZUxEdzh0clN4LXV3RnJkd2xJaUZMSjJDYWpCX1J2cDlDMVEwelktNUdUcmpURjA5NlNuZmNmWmhKTUZJM21lVTRGaDZn?oc=5",
+"src": "Wood Central",
+"d": "2026-12-24T16:00+00:00"
+},
+{
+"t": "Prague Zoo Animals Get 300 Christmas Trees December 28 to 30: Plan a Visit",
+"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQWs0UTFQTkhDSTdjeVZZbzYzb2sxLUFOX3ptbzh2c3ZkVXVrMkZOZ3UzZUF1czUxZHZIVUZYanlSYWtrRkZUVG43LUpfQ1FubE1PUjVWN050U05PaDFTRHpWVjVfTHZXZ1JFcGRDU2RpSmE4NmJhTXR5WXI5eDNvMzlLaG9yYmxDSk0wTA?oc=5",
+"src": "https://deeparrival.com/",
+"d": "2026-12-24T14:04+00:00"
+}
+]
+},
+{
+"w": "universities",
+"name": "Mounts Botanical Garden",
+"lat": 26.685,
+"lon": -80.114,
+"news": [
+{
+"t": "Ilumina lantern festival lights up Mounts Botanical Garden with a 195-foot dragon this holiday season",
+"u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTGFPMFJGbVBwODFPVzdXendpWTdRQ00yYzREc295T1hOZGNfZ2VtVkR6dzRRTnVDUmZ2ZWpMSlEzNnM3UnVtWjRQbFVhSUgzb1U1OWU4Q01sQUF4Y19xSGx6SEJPS0xZM0hJODRyeFNOaGsyQjZXR0RyVDZtTXNGVnZVbmJUc0gwT2RQcFVYcnJKUjh5d2dPRzc1VGRCbWRSRWVwWFl5SU8xb3htR2NGUVF0ekJkWC1mYlpvbng1T2ExX3JkdmkwSHlva3NERU4wbVB4V1lKTXBSdUVNS1FCX00tSjVHSlhpNGUwNGltWkZMbHFPWm8yMDB1VlhFTE1kQ2c?oc=5",
+"src": "WPTV",
+"d": "2026-12-24T15:22+00:00"
+}
+],
+"also": [
+"gardens"
+]
+},
+{
+"w": "gardens",
+"name": "Potawatomi Zoo",
+"lat": 41.669,
+"lon": -86.218,
+"news": [
+{
+"t": "Have the Potawatomi Zoo animals been naughty or nice? Check out the list!",
+"u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSklEOHpKbFlqcF9VMTdtVFRWVnVsc3ZQUzktMXB0enpqVF9KM2Uta3JhMFhrSHQtYkxsV1RPQ2xaRmN6SG5zWFg1UTZreWxvci13QnBKX2xNTk1RdzFMRGI1NDVxT0xBUUsxbk1hcEIxdU1vajlNWGFEZ3RWQjZXLTJINU5fVFVqVlBxVEIyTUJnekNIR1pZdm0zQ1c?oc=5",
+"src": "WNDU",
+"d": "2026-12-24T15:20+00:00"
+}
+]
+},
+{
+"w": "libraries",
+"name": "Rockland Public Library",
+"lat": 44.105,
+"lon": -69.1115,
+"news": [
+{
+"t": "Happy Noon Year's Party at Rockland Public Library",
+"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNTFBcDVxQXhyTXNhNGp5UTFrUkYyX0tZdGJDeERWNW5Ua3gyTDhKVFRKZjlBXzBYSldWNFpNSTlsMDNQZHg3QnNWaWQxUnZvbzNmUFZ4c0tLbUVYWld0U1lDcWhQTWtzUHJvSmllUkdrWDBTUGZVSDF2Q0JNWW5JR2h3MlRKUk12MnYzQlc3aXNKX2c?oc=5",
+"src": "PenBay Pilot",
+"d": "2026-12-24T14:02+00:00"
+}
+]
+},
+{
+"w": "gardens",
+"name": "San Antonio Zoo",
+"lat": 29.465,
+"lon": -98.472,
+"news": [
+{
+"t": "Congo Falls help San Antonio Zoo reach 1 million visitors early",
+"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHljUjVhcGlGSXJaV2dXNFNYd3NxRkxqbnY1Rko0d1BuQVNxLUdMVGNYT1oyd1BHS2pSOGkwd3hoLVJFUll5ZF9jRUVXTktYRUFQYW9wU2dkamVGYUthcTEwZGRyNGRROHkxbjhnbm93MXNSQXZGQjJxdGdhTVh5TVZlN0E0OVdDRC1FdWZqRUoyalRyNG12aHYyaDRMaUFCVURtNlhYYWpvdWs?oc=5",
+"src": "KSAT",
+"d": "2026-12-24T13:01+00:00"
+}
+]
+},
+{
+"w": "gardens",
+"name": "Denver Zoo",
+"lat": 39.75,
+"lon": -104.95,
+"news": [
+{
+"t": "A 16-year-old howler monkey found comfort in a six-year-old capybara at Denver Zoo; visitors often spot h",
+"u": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNV3lDakgySGRWWVJNYkQ2ZFRKZVAySXlBMVJfRWhvdDVQNFZMQVZwelB1WEZuYnRUUFVmUGlPWHZhOVh1a3Q5dEhMT05FMjdnOE5BX3NYMkxzdjc2RXNOZUQtZVViTEpySDdRVVlKT1NGZ3dwWWQyWERmLVltQ1lrTHFtN2lTS2F2ZzkxVkVoNDFWTS11cU1TdXhIOHg5MkFNOHJOMm95ZTB4WElvUjdITDFIVF8wZV9tYzdFU3R5UkJDVGxwcnFPTmhvZDZ3Mkh1WWtDTTRBd3o5RVQ4NEUtQnBqMU9tZTlwZ3pfZElTQUtlcUUzaGpnWnBfM19zdlItVXJXRFhuTVRycnU4am5SVEprdURrbzRlUGtZWlpaUVBXWEZHOFp6TE5vOXdhakVVRXFZeGM2Z2lwNTNkN19mbjRYTm1GOXB2Rll4V9IB0gJBVV95cUxQdTFkUG04aEp2alZmcW9QZmRtRVN6Y2x2WDZlUWNqZkN4Zzc4WUQ1V0RTUEJRSnF3Y0xkeGs2UnNJX3paclhTU3hlS1pndHhZTGRMOGlzNW1ZZE91U0dEY2M1ZkJ5aW9MXzR1WTRNbEdRVjdYclp3WWJOT2xwMUhrNmVNLWM2Nlh0VGdjVDIyejRORG1XdjZ0OUZqcFFSNTJWNDVyNGRXVVVPUExxTkQ5b1NERHRveWRBLXB6YlR2RVdhZnVQTk1NVXNzdDZ6dUxZektKRUkxM2ZhN2VVZ3RVdFdMb3hiaUVrdV9haEZNZVdKZUZNYjFCQXl4QktIZG9XN3BzVkNGQlNISHd6UTJDWElxVkRQRV9TSmUyaENhdkdGUVNZVW5UZHVmRkN4ZXhNRWVlazl5bUxpMTRUTlEta05uNFBEZ21tTVJRYkE2enZPZw?oc=5",
+"src": "The Times of India",
+"d": "2026-12-24T13:00+00:00"
+}
+]
+},
+{
+"w": "gardens",
+"name": "Whipsnade Zoo",
+"lat": 51.85,
+"lon": -0.544,
+"news": [
+{
+"t": "Washington Post. . Cheetah cubs and elephant calves at Whipsnade Zoo in England received festive treats ahead of their first Christmas. Keepers filled wrapped presents with meat for the cheetahs and hung Christmas tree branches for the elephants to explore.",
+"u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbkJIM3ZCRkpPN0F5NmFESnJsMVdEX2VWZ0ZDa1haQkxVUEl6a2lWT3hUYzlSUmRQby1wdllPWWlmaDhjVkw4QmlxY3pTVEV2M0N0bU1iSjAxVVY0eC1FNi12cHBhbXZxUnBhTlhUNE5Ia2JRQWdWVWp1UGhOVmFSV3RrZjhBbzdHTHpyejR0YWlCQ0lsRDRKTEtJcmlnelpiY2E3U3VPZkxlX3hQNlBTSUxtdTNXTDZaRkQ0OHZDRXFnYVduZUd5MWFYSFVoVi16XzhhYVJVTGFrRU5uN0E?oc=5",
+"src": "Facebook",
+"d": "2026-12-24T12:15+00:00"
+}
+]
+},
+{
+"w": "universities",
+"name": "Indian Institute of Astrophysics",
+"lat": 12.926,
+"lon": 77.621,
+"news": [
+{
+"t": "Jitendra Singh lays foundation for Rs 75 crore new facility at Indian Institute of Astrophysics",
+"u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRmZ0dDdDNVk4bW04cDRmRV9OSG4zekVxTnRiS1FrTWJiRVVqVWdtTlo0bWJxM2lLMEVVVGVkVjFJdDVUbU83U2k2OFhvMnp0VUFGYTJ4aVFVbjR6Y1lpQkk0SXltVllSR3NOLS03YkkxUTBVazJMU3FpdU9vdHhURnIwUlZBMFI3U3hQdHRocVdVeVh1dFBsRFpRTnNyOFJYUkFLQWFHREZzREtVNGE3d2ZYMS1yUXRkcE0wQ0t3?oc=5",
+"src": "DD News",
+"d": "2026-12-24T10:50+00:00"
+}
+]
+},
+{
+"w": "heritage",
+"name": "Goshono Site",
+"lat": 40.198,
+"lon": 141.306,
+"news": [
+{
+"t": "Goshono Site: ancient site, map and history",
+"u": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMLUFkRE5ic3NmZy15Wl9XaElxNnBwMEZEQ0F4X1FoZ2xoeVZKbHRVSTRVc281cWtJYjBGNzN4NW5xMmRnU1ppQmlrSndoby00c294cUlmWkhEVnhJcGhZQWhJUGg0Z0E0dmc?oc=5",
+"src": "Ancient Origins",
+"d": "2026-12-24T09:00+00:00"
+}
+]
+},
+{
+"w": "museums",
+"name": "Leeum Museum of Art",
+"lat": 37.5384,
+"lon": 126.999,
+"id": "leeum",
+"news": [
+{
+"t": "Koo Jeong A’s “OUSSSMOS” at the Leeum Museum of Art",
+"u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSUh6N2NEM1MxVEQ0WDNJV01pYWRkZ3puSEw2a2lqZ2tnbEtyaU01b3NFMWVPeTBld0V0LXBkeDIyNFl5dk9qY3NnYkw1VDQzOWZmOVlwUW5WT1dzS1NNTmlnS0Z6VE9CSUVya2JJVXpqSjFCWVBNbFRmUFYwalJiYUN5SnhUMTlMcTJYU1RyYw?oc=5",
+"src": "ArtAsiaPacific",
+"d": "2026-12-24T08:25+00:00"
+}
+]
+},
+{
+"w": "museums",
+"name": "Gwacheon National Science Museum",
+"lat": 37.439,
+"lon": 127.005,
+"news": [
+{
+"t": "[Science Bulletin] Gwacheon National Science Museum opens 'museum-within-a-museum' on hydrogen and AI",
+"u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41UndJaVlVZGJ2dktGQmo5ZEl5WGgzdjBQV2FMQlc4Nnd2eDU4VlE1Q3RQVG1wU3FFcHB3ZmM3WnVtX3ZnR2pxcldxam5haWdOS3FaeA?oc=5",
+"src": "DongA Science",
+"d": "2026-12-24T07:34+00:00"
+}
+],
+"also": [
+"science-centres"
+]
+},
 {
 "w": "libraries",
 "name": "Maulana Azad Library",
@@ -27,6 +497,41 @@
 "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNk1EazR4RXdsbFdOVVdLX1NScEFCOEZfN0J5RUd3ZVd0SWNLWExoVEsyb29FdnZYZ09tU1lGVU5VRjRNUVpiWHpqNDc0cE53OWMzclhFRlJoalh6Q21HZDY3X2JMc2MxMlZpcnRyYlBrZk5WUDBlYllWQUctTUtaS2pCVnZDN1ktNGI3SU55U1JzSTZZNDlLOEpLOVBpX2pYbFpFbWZZbmlHTm83OHBUNUl5d0ZXOURwckdpYUNvLXVUMGttazA0Y1FHdTc3eXhPaXpFRnk3SG9TU3JsZjQtRVB3dDdNanBReWdXNTVlU0ZXVGV4UldXV0Rn0gH_AUFVX3lxTE9NNUVLMzB2Z2FfX2NzcDFfejJrbTFsWUtVWDZQeUFnd3pNZkZ1akM3TGVlTlcwUnpxSzMzQ3FUNFRxZjl0Y2VFQnFRSEYwM0hrM0RtM0JJVkM1a015VXV4SllQQlFidERVRm9Uc0wtMHV3R2xvQ2VoZjFzSVEybWtGY0R5ZGtpRW5PSkdyaHdnaG5ZTFl6MVZwdWRxZVg1Z3Z5c3lvQlR2LUhGSFBJS2VVTHhhdXkxMngtQk45MGltOVV1M05LeEFTOTB0R0pLeDZ3bC1uMEl2M2dfbFVmMzZSVUdiZndSX2FVQm5sczl0LTVmTkVvY3VydFpETkdHWQ?oc=5",
 "src": "ET Government",
 "d": "2026-12-24T06:17+00:00"
+},
+{
+"t": "2026: Sarnath site got UNESCO tag, India returned to Venice Biennale after 7 years",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMVlwZlhwR2w2alNSVWUtUjI0Q0RsVnV4blI4Y3VmaWNockVFb2xEUVowd2QwZ2s4TFRmYm1ER0toN2xhendkd2hTYUtTUlhNWTM3dk5MVGNrRTRtQmJEWnp4QXBTc2hmSk1IMmp6VW1jUEpadjhFUWhxbkgzM3B2bWdOTjVIVWtIRTRhQVFSbkRFejZjXzFfeURWcHJpY3VYZ3BxbXBtMkRybTcxdTZ5NE5PaElGSnA2UEtNcnIzSWg4cjQ?oc=5",
+"src": "Press Trust of India",
+"d": "2026-12-24T05:48+00:00"
+}
+]
+},
+{
+"w": "libraries",
+"name": "Stoughton Public Library",
+"lat": 42.1228,
+"lon": -71.0989,
+"news": [
+{
+"t": "Stoughton Public Library staff: Books of the year",
+"u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQR2VDUk1sOTlxUFFkaFNEcjROc3ZRZmlOY2Z1NWJKMGZhd3ZJLUZaQ0ZySW1vWC1CQXZEQWJQTXJscVdGSUVXWmNodkNSblpxVjUzazk1Q3JZZmhEZXdmRUpGMHdXaXRucTBXdUR0ci10aU1idTNqS1pTRFpUb1FDdXNzdnlFbnNZbGM0TVdqMm5qdEJCQmdwTDlRbTdyYzlSM0FjVWFMR2liajVyTXZVeTktdWdzNThQTWxBUUI1OExOQzRRQTJGdmZzU25nMV9zclROMFNvMXlFanc?oc=5",
+"src": "stoughtonnews.com",
+"d": "2026-12-24T05:30+00:00"
+}
+]
+},
+{
+"w": "theatres",
+"name": "Royal Albert Hall",
+"lat": 51.5009,
+"lon": -0.1774,
+"id": "rah",
+"news": [
+{
+"t": "Air India Brings Sitar for Mental Health to Royal Albert Hall",
+"u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWM2xGTzZxbDU0RGlzLW1uYVRVWC1oVWhJTXVTMVdsX180d0htRk5vS0EwVU1JVkJFQnVyV3gtc1l3d2hodXFTSEo2OEtCemQ2SmRSRUxibnRmcS1CYnBzenRUMHFIZlhIeHVlWlNDYm5xTjQ?oc=5",
+"src": "https://safariindia.com/",
+"d": "2026-12-24T05:24+00:00"
 }
 ]
 },
@@ -46,6 +551,21 @@
 },
 {
 "w": "heritage",
+"name": "Humayun’s Tomb",
+"lat": 28.5933,
+"lon": 77.2507,
+"id": "humayun",
+"news": [
+{
+"t": "Delhi’s Humayun’s Tomb Museum is showcasing a rare golden Ramayana",
+"u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM2dTejZhNnBncFZQcld5Q0FPZ1ZrNkhvcGh6REdXWnBha0FpOXdqRDM5eTlwVDZRNFhHMFdzU2QtVHNhODVHTjNRTG02Y2h4cEtma3AxbzlyZ1dUOUtreTlJYjFyaTdUd0VwdFFFcUNYZGlTOFFkUWprbVJ2U2RadWJ3Ung3cVJMcUJXOEsyQ0FwdjQ1OG9VY25rYVF1LXlCZnU4?oc=5",
+"src": "Time Out Worldwide",
+"d": "2026-12-24T02:35+00:00"
+}
+]
+},
+{
+"w": "heritage",
 "name": "Bikini Atoll",
 "lat": 11.6,
 "lon": 165.4,
@@ -56,6 +576,39 @@
 "src": "The Times of India",
 "d": "2026-12-24T00:23+00:00"
 }
+]
+},
+{
+"w": "libraries",
+"name": "Marion Public Library",
+"lat": 40.5873,
+"lon": -83.1197,
+"news": [
+{
+"t": "MakerSpace open hours at Marion Public Library, Dec. 23",
+"u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNamdRdld2dzhXN3VuOVg3REVJMEJNcVhBVlFtMnQxemZnOTlGVzk0NERhWnE3SEJvUG5ubFVSVElISERwby12REthTHljck5FMExiSXhBUVF6czc1NmkzemN1RDFWcUtsWTNTQS1sc3BxVjNNdVlLN0pQNGJuRmp4T04zcG5JLTBaczRBYkFsTzJxTmt3N0lnbUJTWEtucnRJQ2hwbDR1VTRkc3h3ZVZiZ1hXRm1MSUJLTGVfcFpESW9OWEU?oc=5",
+"src": "NewsBreak: Local News & Alerts",
+"d": "2026-12-23T21:02+00:00"
+}
+]
+},
+{
+"w": "archives",
+"name": "Library of Congress",
+"lat": 38.8887,
+"lon": -77.0047,
+"id": "loc",
+"news": [
+{
+"t": "Wellington 10-year-old's sea turtle books added to Library of Congress collection",
+"u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQLWptV3dJS01YTmVaaU1zMlZYWDlCNFBRM0ViWWRWelFEQUZqcGxuU0hzQ0ZUdEpmcnhFdnVGZ0RqYnRYaUZ4TkZGNmZzNDVla2xjZHFpZzBFUlI3dGltd05paVhobm40QUpzSDJHUm9tTkpLMVZXNlNUTXFwSGE2QVlhZmNxbWJwTmVVaXJib2tIbElieG9qYk9SWkM3bW9TYVR4eUhaaUlaVlRpT3FNZDZtQkF5Ym01VnluTi1NSWR3U09hX1lCcnhncmFuZ0JXTE9Ca283b0xQZE9tYkNoMlpjSUpic1hEVXRZR0dBbXpaRVJhaDJCb3dTMEY?oc=5",
+"src": "WPTV",
+"d": "2026-12-23T20:54+00:00"
+}
+],
+"also": [
+"libraries",
+"manuscripts"
 ]
 },
 {
@@ -193,12 +746,6 @@
 "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSW5EZlk4Y1lBeGVQM2ZELXlrUGxZcFAzQkgtcUhjMW1wRkpyaUxaRGI4REQ2UDUzQ1ZZTEEtOGxUbkdLWFVsWE54TU54aG0zNGZkYnA1QzZXUmYtNTMxUS03MEc2aEJYQnVMc28tTEhkdG5NN2ItR01MeWV0eUlsTUwtUDctTVpUMTNzSHc3STNwTWpBZXRLSjY2NmJWZEFHWEpWRjFmLUZabkNS?oc=5",
 "src": "Inside Ecology",
 "d": "2026-12-23T16:20+00:00"
-},
-{
-"t": "Sweetcorn-Loving Babirusa Arrives at Chester Zoo to Help Protect His Critically Endangered Species",
-"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaWlpVVU2d082MkpRR0VwTlZtM0s1WS1HdnktZUZ3V19NQ2VjQlBXOFNkTURfWWRpUlRfeHFLNHdTZlhyN1h0Y3BPT2JyMDZmc2t6NVNMNlRHZmlrdENNTVdrb0ZkU1R6NGktXzI1c05nUjNGRVk0T25qbFd3cTNtOWM5ZVVyOHVKXzBrTjd2Q2tLekNUb0hwYU02ZzhCbkhSVXk3MkF1bUltcmxHSFg4S28wUERFYjVmT3dCdzhoN0U1bGN4YzQ3cVJnUUFkLWEtS3U4?oc=5",
-"src": "Discover Magazine",
-"d": "2026-12-23T00:04+00:00"
 }
 ]
 },
@@ -255,9 +802,9 @@
 "news": [
 {
 "t": "Sun Valley Winter Sports Hall of Fame Installation ‘Remembers Greatness’",
-"u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRnlVR2ZCUFRXSEViLVhDN2FvUWJLeVYyMklHZFlvNG1uYm5yV3d1Um5FT3c4Z1FEYVJjaU1xUG5hRFZrMnBCTFJ4TGtjNVZPM2k1OG4tRGo5UlNuM2pGLThCSzNfcy02NjBfendkR0ZvSFc1YTRnN2NHZzdvYmhHd2h1a3I3bWFuWDJwamdZYWM1a0oxcWtQem5MeUpFWUlGb1Iwd1pySTBXUHM4TUF4S1dYQTBrWjd0VDFVbWYycl9kaVFkcUlOaDdiTnozdlZs?oc=5",
+"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYTE1Rm95LXpVT29mcUVKNlFzQXE5QUtrd2NtTURGVzBNVVd0cjRscFVHeUFNZnRDQXM5YWg4UEstMTJtcjRBYUpNVVJjZ1BtZk5Qc2g2d3kyeTZnR0RXdmVyTzh0Y01RenJXeTFXRWIwd04wdDFfQmVXY0c4SG1KV3BjamtkelMxaDBEMnRoTGl1cmdUcFpaSHBjcVF4QQ?oc=5",
 "src": "Eye On Sun Valley",
-"d": "2026-12-23T13:30+00:00"
+"d": "2026-12-23T13:39+00:00"
 }
 ]
 },
@@ -351,20 +898,6 @@
 ]
 },
 {
-"w": "gardens",
-"name": "Cougar Mountain Zoo",
-"lat": 47.553,
-"lon": -122.081,
-"news": [
-{
-"t": "Power restored to Cougar Mountain Zoo; staff worked ‘around the clock’ to provide animal care",
-"u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRlpoYmpwWnBmQk9kUEx5MUpLRDhOeFpoTDFhR3lyQ1I4TG9KSHRUczVneGNmZTM1VDdhNlVpa1F1ZkJiX2g1dzFLX0VwZXpoNmtycTBKRGs5bUR5M0lrYVFFaHF2OUhCUGpCQnh0Wk9FTFlFdHNTODFDMThlX3VjNVZzaWFkSldzYVRMbDUzTVN4TDJuaUxIbTN1bjJDMklBaVBNNU5MVHFWMzkwUWNTNGdiVlRoZTVxYkdubzl6eVdWRUNBVDgwWlJWVkMwM2NkUVlxeFlOaDTSAewBQVVfeXFMTnhaQ3lUaHp3NEUwWDQxLWtLMGR4LXVnS2pwSDJTazBQN1QtWWRaLWFqOHFnSFk3aEx2MUdjeFg1ZkY5RGYyMEpQYUtaTVBMVUJxR2F1clliZVNTX3NsWVJsUTU0aFhMaWl3dlROQlBjUEc4WmVzQjJUNWtiLXRBS2ZBUlgzakUtbEJkMXI1bDlyclFYWEVDYUt5ZDRxdFVZeEtYOHRuR0tzUnlmRVdHWWR1LWc3LW0wSWlLdkFoYjBObG5oVUZ6OG9MWXdmUGhPNWZySzRLMl9UVno5LThoVTdCZ1gyYVdCNTh2dWw?oc=5",
-"src": "KIRO 7 News Seattle",
-"d": "2026-12-23T11:55+00:00"
-}
-]
-},
-{
 "w": "libraries",
 "name": "Akron-Summit County Public Library",
 "lat": 41.0828,
@@ -379,16 +912,34 @@
 ]
 },
 {
-"w": "gardens",
-"name": "Edinburgh Zoo",
-"lat": 55.943,
-"lon": -3.27,
+"w": "manuscripts",
+"name": "Art Gallery of New South Wales",
+"lat": -33.869,
+"lon": 151.217,
 "news": [
 {
-"t": "Edinburgh Zoo monkey gets manicure as part of post-operative care",
-"u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rZ0t6WFJsMnZ1VEYyY3YycnMzSjRHUFZEazlwV05WbFFlOHZxN0ViRU1JTnJJZnhZLXdEQU9kZEs2cldwS1ZHQWduc2E5Ym1pc0U4eXA1UTUtYjBBQ3ljanRIczNWdXFtUDNVaFExTmc?oc=5",
-"src": "Blooloop",
-"d": "2026-12-23T10:00+00:00"
+"t": "Double-Helix Sazaedō, Art Gallery of New South Wales",
+"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xMW9WSnVwbTZ2SUN5RHJ1Unpsb3A3bXVCSkVkX1R5ZHhYZUFOemFwZXc1TEd6SFFqYTlNaE90WlNtelZYWGNlWVhmbGdDVV9ndU9Zd2FvYnNlNENJd0VfdFRFMnhNUQ?oc=5",
+"src": "e-architect",
+"d": "2026-12-23T10:45+00:00"
+}
+],
+"also": [
+"galleries",
+"museums"
+]
+},
+{
+"w": "universities",
+"name": "Chandigarh University",
+"lat": 30.769,
+"lon": 76.575,
+"news": [
+{
+"t": "From GMC Guwahati, PGIMER Chandigarh, University of Bombay and Pune University to Nebraska: Three India-e",
+"u": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxNRThTNVd6X1ZDYzJaUmFvV3Jld2F3cVFrZGU3OEFCeDUyY0FIMzl3RFYtRkVCNHFuODVhNjdYX0YxemtvSGJ6RHFCWk1mVmxXWFhQNVZZRWNQVDB1N1RlZ1RjMElmeko4NWxaQkUwMHhiUDNXYjRjeC0zV00zaF9ObHZwbHJkWjRKMmV1aGlLejI4dmFPZ0ZWT20ySXlxTkpDR2U1cF9MTGRwRGFnZV9yZnBzYjJFZXRnNWgzdTdiWUVJanI2LW5STV9EYnpUUlFwLW4xQmFzNU9HbEhsNWV5MDd5eE50bEl6S3Q1VW5UbU15N1NWbFdRTU9fS2ZEdHE1eWtBVHdPWkFqRHAwTVc1Z2VzcGNFTm9RM21GQURHY0pxbGFPMmdVdDJFQmVtZjRPWF8xZDRIVE5sd0JQLUxDeVJBZEhHVmMtLVg0Z0J4ekRNVV9xdnlEZTVSU0d5WDBjZ2JLd2t4OFVuam5wX0YzalpjQmpTbm9tZTlZRW9tR2poeHVIUGUwNFNmRXBtaGRJTmR6MmZZaGNsTHBjQVlsWEliZjFUNkhEeDlHQmt2bHM5VlRSOHlIM1hqNzF5ZXFsV2pHbXlycWtIMHpkM0E3U21nUmMwZ9IB2wNBVV95cUxQVl96dy1Ud3Y4Y1h0SXZVTTNhMWVsYWRPUm40UW56R0prSVlEdjI0dXNBMFo3a1hZZlNzQVcwNTRCUzRZZ2dSMWFlem0yMk5OQjRkZGN2TEpQVHRINXFINXhxTkh4SDZILTN0SVFtYk5yMk0zMEgzVUtxWnhXVWJ1dWd2TENic0NmdFY4VWJTbkgyZjVITXd1cXFtNWc5X19oZTdkTHhDQVhQVGo2Tzd2TTIyanlwbExSTFNLVTZqa0F4alEteURCMjRpV2FCVG14d3J5OW9uRjhsaDc2X0RrNlp1ZHQzRll4eUdOODVkSFpMb0g1NVgyRW9fQ0ZxMW1DbmoxSERqZzRBa3A0WlJ1ak1qaTJRaS1GMkdsTE1fVnV3ZGoyd05sZk1EOVBRQWdreG5ycHpQX1BzSjI1bWQ5MUtmYWliSmRCU2F1NUhhT1NMQ0Y5ZllzNTZYS1RsYU9EN3dvYTZ4RkV2WklMR2RpMWVHSTh4MnVic0pWcEdzU2tVYjhUTk5meVppbGlwTWpWRmNQbE1halVUYVlIMGlqZkkwZnc4SXE1TWc3dU1IMUFQZ1U2U1ZyeGMwSmVVUVVHUTN5SHVweV9LLU96TDJaeDZrS1lVdl9VbGpj?oc=5",
+"src": "The Times of India",
+"d": "2026-12-23T10:10+00:00"
 }
 ]
 },
@@ -421,37 +972,6 @@
 ]
 },
 {
-"w": "museums",
-"name": "Galata Tower",
-"lat": 41.026,
-"lon": 28.974,
-"news": [
-{
-"t": "Galata Tower becomes canvas for Kazakhstan’s artistic heritage | Daily Sabah",
-"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWTA5WXgyQ2l3UkhTcTVJRmhuN2NkUkpQOUUtQm5ybFpXdzZ6SWRuWVl0dDJnNm4xSGxSYWFpM0lZaTVWZjJoRC1hZEJNeHR5SDMxa1dNdVZWRVQzQm9Ia0ZnbGZmcG9OWW94bmRBNTVlZDBJaG1uVElicmxDTm1pOVI0a0R4b1o2VDFRMWVVdXU4Y216TFdRek9fN1ZIanNoQWfSAacBQVVfeXFMTy1FUlVVODVJZUFLRURMYlRZNGlnWkpETjBpQmhtWl9mNEkzTXNLc0ctTWttMGpFMUdEQWJuSUQtaUgtUHJycy1mdDN1STkyRHg1aVpRTksxcjFKaWFpOG5VQzN6WlRibVhsTHFJQ2VYQ1dWV0xZeFlaalIyUDBsVDFaSl9kbXZGMGJnVTRXOUNBR1N6c3NmLTF4NjlINmpRb1IxR3p2alE?oc=5",
-"src": "Daily Sabah",
-"d": "2026-12-23T08:56+00:00"
-}
-]
-},
-{
-"w": "manuscripts",
-"name": "Salar Jung Museum",
-"lat": 17.371,
-"lon": 78.48,
-"news": [
-{
-"t": "Salar Jung Museum Executive Office Assistant for Director's Peshi Recruitment 2026: Apply Online",
-"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb1JZN0pKT25iNGUzcEgxckJWOFpTc0VfaGhaMndrN1hmTXE0dzc1aXNxSnJBRjVTZktxVE51U3htMUhtczlkSl9lRFc4VnBpRDZVNzhaelMyajN0OWI1amlITThHNnEwN2o1SUx1SmZYTXU0ZEl0QzFrYTNzWUJteFAzRzZYdUZZS2JfSDNSZ1JUZVFXOUV3YlY1em01djJlVVE2OC1FSVNpZHc?oc=5",
-"src": "FreeJobAlert.Com",
-"d": "2026-12-23T08:40+00:00"
-}
-],
-"also": [
-"museums"
-]
-},
-{
 "w": "universities",
 "name": "Guru Kashi University",
 "lat": 29.961,
@@ -462,82 +982,6 @@
 "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeXlBUlRaX2pMc1FDbWZfYm15SlNudUpnUVR3TDAyZkdpV3ctSTJBUDZSQmg3MzFyeUhJYVJyR0pBV24yVE1mbVNraUpyUmVBUG1qeTgxUUlDdXdFRTVPbGtiRVF4M1Q2cmszMjBiQUNHSkg5ZDliMXdRSEkxczdKelRyX2hkRlctekVNYjRGTk9HcjNMaUZIT2pmVjA0YkJkWl9wRFdvZkRSSTJQMXFsYXI4TkFLX1NIZGVrV1A4QUkxdw?oc=5",
 "src": "The Business Standard",
 "d": "2026-12-23T08:32+00:00"
-}
-]
-},
-{
-"w": "gardens",
-"name": "Whipsnade Zoo",
-"lat": 51.85,
-"lon": -0.544,
-"news": [
-{
-"t": "Young cheetahs and elephants celebrate Christmas at Whipsnade Zoo",
-"u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ocXNTOFJMU3ZVV2J6THphVnpLbTc0Vl9VU0xGR0RpRjRVVHdTOER0a1hRV1U5Qlh6NmVBX2VodXlzTndFWTRxZDhTbEJOM0ZwaklXc1l1TzhIVmFt?oc=5",
-"src": "Reuters",
-"d": "2026-12-23T07:50+00:00"
-},
-{
-"t": "Christmas cheer at Whipsnade Zoo as cheetahs unwrap gifts and elephants play with a Xmas tree",
-"u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdGcwSFJWU2tmbEd2UndzdFBOZUlZVlZiLWEzWmlDUi1QSFhweW8zekdiLVcwSWxRUzFXNS04c2swRXJWX0tTU0MwWFE4SDlzSDBkbVgwNFdRRlg3WE9sYzdadDZvT2dGRzVDQW5Kd256d3h0N3pPd2JNaUpSOUQ0c2cyUDRlU0NHaFU4N3BnVDBfZnBUMFRqVFJKQTc4dU9HdjJMalMwdWtSckNnMWdENmVwR0RRUkJVX1U5d1I3YWdqREdPYl9CQ3J0UlFNb3dJZDZDb2ZnSnVtX2kyUGdaMUhRLXVDVURtM0huVHhqamJpR3A4VlHSAfsBQVVfeXFMUElyTzFEazQ4VDZGTnVBalEtLWZpN2dOdlVtRTdsSXU2bzFNT0xydVlYYzBDS0g3ZDIzQVR6UmJ6bUgzVEx3R2M1bURiR0dPRXlMU3FoOExKZHJSZTF6YzZuSFRXSFA3V003d3UtUl8wbDlwaERBbmJEcjFfUE5XbGdjTkg3ZWkzdk9lR3lnajBHNzJhMUdtWEtJbTZ6eFlnamRaVVhkOE02bXZTRTQ3N3BWZ21kZzVZNGVxYzhCMEFla0ltazNIMDMwZk5Na1ZyX3dlLVhJWS1YSlNGVWxLQTVWU2xmd1NZZ3lTaTBHRi0zV0tsQ0p2eWhJYjA?oc=5",
-"src": "The Economic Times",
-"d": "2026-12-23T04:52+00:00"
-}
-]
-},
-{
-"w": "gardens",
-"name": "Bronx Zoo",
-"lat": 40.85,
-"lon": -73.878,
-"news": [
-{
-"t": "An American chestnut blight first detected at the Bronx Zoo in 1904 killed an estimated 3 to 4 billion tr",
-"u": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOSS1oWW1NS01Ba1Q5dDFGYWlWNEtGUHVLcGY1YTF6R2hvZWd3cWMxVFd4THVsbFB1dVNzck9uQnZrdXpucTF1LUN6VU1TWHUtLTh6V1RWejRxeHBTd0UyTFJVQ3dLcFNTNHdqZ1BVZWUtdkhYMnJZbnVSazUtOC1iOFJSVS1Ha205TGdNTUVUTUp6U2ZfN1VPWlBaVGdkemRaVmk5NjJTTzRaRkFaZjh6TTl2VFhZSFRkQkFvbXFQSkQwR2t1Yy00MEY4TF9CUHg2TFFhMTZ4TzExa1YzSGJYRlJLdm0zSXBFZEtsMmx4R1NWRXppNTZpOGUxN0lLYkt2ZnJaY1dFT1A5T1FJRUlzdXB6U21OLWwwaFg4cnRVLXIxenZpRV94b0RXRy1pelZvdHRXaHcydmZEUkJNSWRDQWtpUXZRS01RdjJtVlVvMjRZTnNmTWVuQTBlaFFRSjFlNWcwMER4ZDZnNTlCVmJZZlNUN2ZrUjdwRVBCVWVMT0FJY2RBUFBYb2dpZ0RRWTJvNkN6YjZ30gGbA0FVX3lxTE1vNGJOUmhMY3V1aWhTNDVBNWlNUURBeUVnRkNleDBnQXVtRkJYdE02ZkhmdG5VYlY1TEhoOGVxVDk0emRpbFlCcUFELS0wZVZBbmU2UHdpd0hiVFliMmZ1U25jMkZ3Y3ZfcjVieVVRcVo5b3FLLWJ4VGh3YjBwMWxIcmg5X2ZCbnBUbXZ4SU5ndzNMUXNDNVhyLUdiOEJVRFZzYjlqbk1FYlBReTdJVXBSSEowSENhc3ZETTVYdzRPQUpiZXlEY2dDNVlOWGVFMWhLSzRRVTNjNDZhV25xQ203bWNVc0FZYmFjOFJnYzlIVXlLY1BzeVN0ak5tS09oci1TY0lxemNBZzh0R1FzNWRfX3BEdFBjOUpUdTZFTkN1Zkt4VlRKZmhsNUhJS0tnT1JTV3RNVzRRWDMzMDBPN2c2cXQxN3JDWE1nTXEtbVBfRDliOXhTLUd1UTZ1bDZicW1KQUVIc2ItRnkwTzBUT1Bsck4xYWlHcUtLX1o5R1ljaThSeVAxUm1wLUhLXy0tWjZMVHhPNVZuRm1wMA?oc=5",
-"src": "The Times of India",
-"d": "2026-12-23T07:40+00:00"
-}
-]
-},
-{
-"w": "museums",
-"name": "Guangdong Museum",
-"lat": 23.117,
-"lon": 113.321,
-"news": [
-{
-"t": "‘Art in Gold: Jewelry in the Hellenistic World’ inaugurated at Guangdong Museum",
-"u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fOGw2MkxuQm1yaE1CUHp5ZUdBQUlodC1qbUdmeGF5N2k1d0NzVEJRMnFMbDJOeExKTlBwZ3J5MEdxYzA0RzhaNUFjdzhvYzdMUmpveEpwejQyU2JVTW04WElR?oc=5",
-"src": "Global Times",
-"d": "2026-12-23T07:28+00:00"
-}
-]
-},
-{
-"w": "theatres",
-"name": "Centre Stage",
-"lat": 34.849,
-"lon": -82.402,
-"news": [
-{
-"t": "Van Gogh's 'The Peat Barge' Takes Centre Stage in Delhi Among Other Rare Dutch Masterpieces from Drents Museum",
-"u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQOWJ0STZMRnBUeGIydVU0bFdPdW9tOGd6RGxoUkpmWWVQUTdfaExWUllVbTFQbm5LczRKX1pSMkhSVjlWeEhneHZTam9fRjQyYnZDVXlWVGU4Vm50bWtjbE9fT3RIU3UzcHYtNWxoWkVaVTVHMVNteGgweXBUM080Y2RIOGhMOV9SQy1uc2ZxNUE2NHpLZDVIbHBkc3VZOHJaV0dfS1dMSE5VWVE0eUhKS0d5elJUNEN1dkpoVlY4ZEpJWWpic0tYVFV2S2lXRkR0UjR1UGt5eloySDZpT2lfWjFSbGlNbkhXZHZkVzdLTnZHQWo1cjRWX0hCMzVKZFpZ0gGGAkFVX3lxTE1mU1BsOGU1eGNYdWU1SXFJMklkTmNEeDBiRkdMN29MU1k2QmtBVnAySmlUWjhNdnF1OFFucERLSXlNNjdnblRSU0RpdmJ4VWFENlNoTkpiaWN6LUlrZmtUdGczWWlOZWNzLW9XLWtxQ3A2cTFUTmw1Y1JScUZ3V1VZaFIzdWZqOE1OaG5rMWpSdHd4WmZDbEtNbHVjeXp2WC1kT3pZOUxoXzdIdzhfQ0VUVDBvQmJNSzRDanJNWlBob1UzNW5fc05HMTYwU3FpV1lDeE04cmg4YzVUN2h5R3NMU2xJUC12aVRVRklxYzJnS1hkV0lMSUgyZ2o1bFhOVFNkRTRPTkE?oc=5",
-"src": "Times Now",
-"d": "2026-12-23T06:01+00:00"
-}
-]
-},
-{
-"w": "museums",
-"name": "Drents Museum",
-"lat": 52.993,
-"lon": 6.564,
-"news": [
-{
-"t": "Van Gogh's 'The Peat Barge' Takes Centre Stage in Delhi Among Other Rare Dutch Masterpieces from Drents Museum",
-"u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQOWJ0STZMRnBUeGIydVU0bFdPdW9tOGd6RGxoUkpmWWVQUTdfaExWUllVbTFQbm5LczRKX1pSMkhSVjlWeEhneHZTam9fRjQyYnZDVXlWVGU4Vm50bWtjbE9fT3RIU3UzcHYtNWxoWkVaVTVHMVNteGgweXBUM080Y2RIOGhMOV9SQy1uc2ZxNUE2NHpLZDVIbHBkc3VZOHJaV0dfS1dMSE5VWVE0eUhKS0d5elJUNEN1dkpoVlY4ZEpJWWpic0tYVFV2S2lXRkR0UjR1UGt5eloySDZpT2lfWjFSbGlNbkhXZHZkVzdLTnZHQWo1cjRWX0hCMzVKZFpZ0gGGAkFVX3lxTE1mU1BsOGU1eGNYdWU1SXFJMklkTmNEeDBiRkdMN29MU1k2QmtBVnAySmlUWjhNdnF1OFFucERLSXlNNjdnblRSU0RpdmJ4VWFENlNoTkpiaWN6LUlrZmtUdGczWWlOZWNzLW9XLWtxQ3A2cTFUTmw1Y1JScUZ3V1VZaFIzdWZqOE1OaG5rMWpSdHd4WmZDbEtNbHVjeXp2WC1kT3pZOUxoXzdIdzhfQ0VUVDBvQmJNSzRDanJNWlBob1UzNW5fc05HMTYwU3FpV1lDeE04cmg4YzVUN2h5R3NMU2xJUC12aVRVRklxYzJnS1hkV0lMSUgyZ2o1bFhOVFNkRTRPTkE?oc=5",
-"src": "Times Now",
-"d": "2026-12-23T06:01+00:00"
 }
 ]
 },
@@ -585,20 +1029,6 @@
 ]
 },
 {
-"w": "museums",
-"name": "Edo-Tokyo Museum",
-"lat": 35.696,
-"lon": 139.796,
-"news": [
-{
-"t": "Special Exhibition at the Edo-Tokyo Museum: “Maruyama Ōkyo Beyond Realism—Spatial Revolution”",
-"u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BM2cyRFpLd3lkSjF1Uk5XeEp3Z0dEQzhCdEhtN29KLVBCVTg4RDhSdjhfaFRtcDA1Y2NWT0NMbzF3a3htSmpwYWluZWxUenNHU2NzeA?oc=5",
-"src": "Nippon.com",
-"d": "2026-12-23T01:49+00:00"
-}
-]
-},
-{
 "w": "universities",
 "name": "University of Guelph",
 "lat": 43.533,
@@ -609,54 +1039,6 @@
 "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWTZaNnNndWQ4QmFaZm54YXVGUVNvaDN4dGFnWG9LbmM2Z0V0NktkcHR0WDB2cVVxU0xNT1BuTG5CdjcxRGNvb2VHRnJQRjNGRWYwa1ZGTnpwZXZvTzBqM25qWTEyN1pjbElheUNXMzM0dU1QR1pXNmNWSWRyYTBNSGY0X18wWXhMeVlUTlBrQlRKQ2tiOWlJem5Ca0RIY1oybFhjNA?oc=5",
 "src": "Caught in Guelph",
 "d": "2026-12-23T01:38+00:00"
-}
-]
-},
-{
-"w": "gardens",
-"name": "Prague Zoo",
-"lat": 50.117,
-"lon": 14.406,
-"news": [
-{
-"t": "Washington Post. . The Prague Zoo welcomed two mantled guereza monkeys in early December. The infants are only the third and fourth of the rare Congolese subspecies in the history of the exhibit, a zoo spokesperson said.",
-"u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSWJPZjlEZTI0c0stZ0pCenFzYm9MeUtsd1E5UjduYk9uYldNWWU5dDlGZnJkWm1rTENacGgxMlB4RzEwLWdieXNycE9kVlBmYlQxZXRZOERpb1JBNEpPa3R2ajM2NXpuX3ZQMnlvZHI2MEFBMmZpSFhFV3hxTTdOZ3FVVFFUUHdQZEFoTWlkQktiX3NHZDdKeDByRFhfXzVDcVFaM3JqdE5lTVRTLVFrVUw1WktaU1NDSVpaWE9aU3NaZUxQZU9CaXFqTEdkd0YyYXc5eGdnekdsSGR6X0E?oc=5",
-"src": "Facebook",
-"d": "2026-12-23T01:30+00:00"
-},
-{
-"t": "‘Snow-white’ mantled guereza monkeys born at Prague Zoo",
-"u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSUF6dUJaQmRmX3gzdWFET3dYeEhsOFJOU2J6OW50TDl6dXVRRWZHRU05UW9mZENaZkd1b2lnM2tqQlhuYmdnRm1pWUtsTXpwbnBpOTl3MWF6MzMyeS11OHVJaGtGRXAwNHIxQUlMa1BaYjFUQTdTUHpGVjRRQW1KTlpUMnA5TjBkNHYwai1nZ2hZZWZ6TS0zSUN0V0RSelltQk9jRXRjSUpCQ0tVdE9lSlY4eHBnTFZUQkxJU296aWgxOU4yNmtWTjJhVEtGaTdtREJSZ0lpcVlzZTlOWGNhaEtnNUl3VFY3bmlQZThvMzJfcVBkMEhVOHR2QmJPdw?oc=5",
-"src": "The Washington Post",
-"d": "2026-12-22T21:57+00:00"
-}
-]
-},
-{
-"w": "gardens",
-"name": "Oregon Zoo",
-"lat": 45.508,
-"lon": -122.715,
-"news": [
-{
-"t": "Oregon Zoo celebrates release of rare Pacific Island bird",
-"u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRllST0s5dEpnMGlOdi1LYnM0RzZnbGI2MDc5S2RMRGoxMXBpellOZmhkblI1WlcyOWx6bmVBMjE0ZVgtR2NwdHA1VGpHNjZISU1pdTZMOThFdk1qTVJQYW04VzBOdU1rc3RUcTdkMjc5LWpLM013STNsR08zd1hhZXZhX3B3M2dFR2x4WFJmZ2lMWWFXLTNvMktEdU1UTUFHUnlfUC01czkzSEdJeldyVk5aQkRFUDVPTlM3d20zeV9BR0JCOWR5NjRNaVFXNzhxdW00?oc=5",
-"src": "KGW",
-"d": "2026-12-23T01:21+00:00"
-}
-]
-},
-{
-"w": "gardens",
-"name": "Alaska Zoo",
-"lat": 61.125,
-"lon": -149.792,
-"news": [
-{
-"t": "Alaska Zoo polar bear celebrates 5th birthday",
-"u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR1lfbkVnTTdOeWJMeFotR3ppUnR1eGtkbWRKN1JfY3hlZ2xxU05Pb2JRS3JkeVlrN2dJbTdfTDRuZ2hnb2p1TG5YTEFQbUk2TWhfUndOQlRaYjBzSkNZQ1RKQ0IwSW10d0ExV0kzSXdnT1FTZVJCV2wtVkM3VkgtWThpLXNVR1RIYkZydGx5VkJIUW5CdEHSAaoBQVVfeXFMT0VrNkFJZzZyMXdmM1JzT2dnYjhWajhwTGxSamVZVHNvUDlQcm91QlgxRzZTcUJhX2JQc2p6SHBqc2swZ0pJWjBtd05KekNrdFZxYmdpZGtjR2QwVmY2b2gyWkZqcjdRS3ZkMG1VNUpnaUVqRlliazd2c0J4STVwRmF6cU5tN2RpVlRBc3U0d2NqRFV2dVRvRnhHZVJlRXRrTkRKTTRhbWxud0E?oc=5",
-"src": "Alaska's News Source",
-"d": "2026-12-23T01:12+00:00"
 }
 ]
 },
@@ -688,20 +1070,6 @@
 "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JaGdidHdhY0t4Z0gtNDJacGtfOTRxN1M2Z29MSDB1MnhNaHFfMUV0cVZzT3RpVFd2NXNpa3Q5R1AwUEZEUDF6UjZzZGE2SDBZMlNGWVA4Y29DOC1nNW9qalhfWjY1ZGozLVowZ3IzcXlqeDhoX01id2s3UQ?oc=5",
 "src": "Ancient Origins",
 "d": "2026-12-23T00:44+00:00"
-}
-]
-},
-{
-"w": "libraries",
-"name": "La Crosse Public Library",
-"lat": 43.8114,
-"lon": -91.245,
-"news": [
-{
-"t": "La Crosse Public Library introduces new rules and guidelines",
-"u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOT0NCNC12RmlLd0hNWnhqSWY1dXNBcG5tbE1NczhuRURld1doS2RmcVFtbkpNcEFESWNfRk9WVTFQN3U2TS1hZzVpUU8yVHkyQnBhMW1xM3lmS2I3ck9hZzN6eXJJWnlaTnpiU2h6QkVJSS1Lbi1Fb3Vsckl2ODdVUDBQQWRyXzZGWURIWW5ZUXpPZVnSAacBQVVfeXFMTUtHNTRnZ1RtRkN3VVdNRktkRFlSc3pNTDN0bFFQVEhUNUZBb0dndXZTNW1yNkZzaWs5UmhJQ1ZxNHFnRm41S1ZyMlNESEN4Y0VwdTlON0NiMlYtLXZQeWIyaGczRG8tZkJneXB4ZVZnRGRqTThtYnJraVdYUlU2dVp3dDY2WUdmcFVNd1BLSHhGSTBfOVFXUFVhVnlhTjZyUDBhTnFJa00?oc=5",
-"src": "WEAU",
-"d": "2026-12-22T23:56+00:00"
 }
 ]
 },
@@ -762,21 +1130,6 @@
 ]
 },
 {
-"w": "gardens",
-"name": "Zoologischer Garten Berlin",
-"lat": 52.5079,
-"lon": 13.3377,
-"id": "berlinzoo",
-"news": [
-{
-"t": "Zoologischer Garten Berlin AG Market Cap – TRADEGATE:ZOO",
-"u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Ob0VxaTd0SHRmVGRMMTNSUlVmZTQ1VlJjeHNyMVpPdEJIRnNvck9Qd3JCLTNDWjMxWEFsdkFadUViMlJlWm5xZ2hfbU1QaWNxVHVrb0RGQ1BmT0hLbHhkWTFnb24zeUdMRWU5S2hSbkVpeExkcnpzZUh5N0g?oc=5",
-"src": "TradingView",
-"d": "2026-12-22T22:54+00:00"
-}
-]
-},
-{
 "w": "heritage",
 "name": "Winkel lakeside settlement",
 "lat": 47.297,
@@ -819,100 +1172,30 @@
 ]
 },
 {
-"w": "libraries",
-"name": "Kingsport Public Library",
-"lat": 36.5487,
-"lon": -82.5589,
+"w": "heritage",
+"name": "Lake District",
+"lat": 54.5,
+"lon": -3.167,
 "news": [
 {
-"t": "Plumbing issue closes Kingsport Public Library",
-"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZzhoNTRyNUh4UmpuUTAtb2wxQUNTc0otd3ZZVmFUNHE2a2dhdVZUUkZDai04S0ZRU1cwejZfbml3TTdRZUhIcXV1TFpKSTh2R2NGLWpROHNKSEZhTXV3T0FVdjZHQklVNFlqNTh2a1FPR2prTU90YzRVWlR6N0FuVGpGWXY2czRWd0lJ?oc=5",
-"src": "WJHL",
-"d": "2026-12-22T21:14+00:00"
-}
-]
-},
-{
-"w": "gardens",
-"name": "Little Rock Zoo",
-"lat": 34.746,
-"lon": -92.332,
-"news": [
-{
-"t": "Little Rock Zoo animals spread some holiday cheer",
-"u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOGxYczJ0SmhNWnJndV9ZNFpUMG4yNmlhRG9oY3hwT1BKZUs3RFlheFEtMTRlU09KVVQ5NmwxdlQ1cjNyT3BRdlRpT0tGb2wyc2phNlJUSGstUW1sSk5oYUxVY0MzRUhiVmhpbmxldHZiVVZGdEx0SzQtdVdrX0tqYlp5T2l2eUtPakhWX3VFcl9wU25Gdlp3bnhZU1NzLVV2dzJxY0pKT3g3TkREcHI5TkZLVmlrUUkwZDI2WUJSeXpwYlVNTHc?oc=5",
-"src": "THV11",
-"d": "2026-12-22T21:04+00:00"
+"t": "Lake District pub run by same family for nearly 30 years goes up for sale",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWi1veXVfOFk5czlEQnphSzg2ZEhlT2p2N1huOVhNdFZrRU1pZ1FKX19mSWI3X25YaFNTQWRQa3pIaXN2VE1zNWVOZUVRRXFtRFpKQ3h2TUNCR1ZaVFBkUUxJa0QzOVNnMk95UjVDa21yUW5nUklNNjNqbkxnNEQ1M3NSZDVVMU9xUGxlZ2NKb21McjZmb2Izb1lvVDhqVm8?oc=5",
+"src": "Whitehaven News",
+"d": "2026-12-22T16:35+00:00"
 }
 ]
 },
 {
 "w": "libraries",
-"name": "Terrace Public Library",
-"lat": 54.5181,
-"lon": -128.5873,
+"name": "Kibworth Library",
+"lat": 52.5372,
+"lon": -0.9948,
 "news": [
 {
-"t": "Terrace Public Library Card Can Now Get You Out Onto The Slopes This Holiday Season",
-"u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc1duZE1jU0pEQTJReWpTR1ZDSGFiMmtkSFI1S21CWkNsY2psay1CRno2NlNXa2xyYjhJRVJLaHpYQkZ5dTNDSVhKQWpTakFBWWVILWJOWUNibzdnM1Z4amtBU1RNdE5LLUd3ekk2cWhUaUc0LS1wU0duaGVhemJoUVZtWUhMeDdQVDh1c3RoVzBCVmI4ZkZUcWpLQ0N3azVuU1FEbjlzLVAzcnNTY2hZanI2dzBiVmxZY2d6VQ?oc=5",
-"src": "CFTK-TV",
-"d": "2026-12-22T20:42+00:00"
-}
-]
-},
-{
-"w": "gardens",
-"name": "Pittsburgh Zoo & Aquarium",
-"lat": 40.484,
-"lon": -79.918,
-"news": [
-{
-"t": "$22.5M Kamin donation to fund historic expansion of Pittsburgh Zoo & Aquarium",
-"u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNlR2bmRXNUVPWXQzMVRkWnJYdXVOelhwaE9IWFpyVFotZ3hXQlp0OHJ2OEZPM1hNY1I0SWY4bXBnMXdNU1BtbXlMdFczNExYQl9iNzdnUzU3eEtGclpMeUpMTTl4ZHNiOEpLZjYxbmN6U0FOYUV2a3YzZEdqOGVjNmlrUnhrMFNoVWFyeWNPOWRKT0JEVmo3UXFEdmdjTFhjd2thQVNIWUxKdw?oc=5",
-"src": "TribLIVE.com",
-"d": "2026-12-22T19:59+00:00"
-}
-]
-},
-{
-"w": "libraries",
-"name": "Spotswood Public Library",
-"lat": 40.3914,
-"lon": -74.3913,
-"news": [
-{
-"t": "Legal Notice - Spotswood Public Library",
-"u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMDc3RklhQktZNENHZ05hcGhNWXJFUHk3bk92UE1Sb2o3MWpFei1XTzc0T2hZbThNRjh0SWx3T2VVdjFNaFc5dlN1aU1jb3JkRC1zT3YyUzFoNjdRTGpCdHkwc1hmcWhQV25tb0NSNU1BMzZPXzJvQjU1amQxRHJ2N1J0YWF3cmhOVFpuRE5nb0VGMFhGV3JPTXNzV0ktOXAzcTB2cEswLTRQLTA?oc=5",
-"src": "TAPinto",
-"d": "2026-12-22T18:18+00:00"
-}
-]
-},
-{
-"w": "libraries",
-"name": "Ellsworth Public Library",
-"lat": 44.542,
-"lon": -68.425,
-"news": [
-{
-"t": "Ellsworth Public Library Hosts Free Kids' Noon Year's Eve Party On December 31 At 11 A.m.",
-"u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ibHlXSnpyc09aWnp5c19nRGZTdEprci1GeG9KSEVuRlA5ZTloS21Vc2lQaV96bFZSdTZESFZTRmJ5NFVyUmVnTW5IYzRvMnRkYVMzbQ?oc=5",
-"src": "WDEA AM 1370",
-"d": "2026-12-22T16:42+00:00"
-}
-]
-},
-{
-"w": "museums",
-"name": "National Folk Museum of Korea",
-"lat": 37.582,
-"lon": 126.979,
-"news": [
-{
-"t": "\"Faces: Facets of World\" Exhibition Opens at National Folk Museum of Korea",
-"u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVQ3blpvS1cwU3JYYXgyX0FQYWhLMUR2UUlhS2N4UUVIOUpGX1prUkR5eDlrNl9hYjVFLVBnMGVCV0FCa1lUYjgxQUhKVjRJNHRVREhHb0h3c2x0TlJwLW41RG1ldTMtTVlNNHJnWEhSWEgyNTh3UkI5a1ktcnZDcFRxc0hsTEtzZXZYNEJmT01xMTRyWDFBM1NwTGxUa29LM21jNXVn?oc=5",
-"src": "hellokpop",
-"d": "2026-12-22T16:00+00:00"
+"t": "Former Kibworth Library sold at auction for £129,000",
+"u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS2JGQm0wbUhfYlhhOHlQRkltUTZHOGpURmZkMkpWT0thOXJDSGhIY2xfZG5HdV80QzZYbmozUnZYOUVSSkEzMlVjanFHN2R2UWQ3UHBYakk4UTBESlJJWV9oQnZxMk9GaWpvQ0poOURBUnA1RUhoMFp6aE54MGtuRzAtZVRfYUVuT2lfNHE1cURPaU5aSEl0cEtIbHVmT3M?oc=5",
+"src": "Harborough Mail",
+"d": "2026-12-22T16:14+00:00"
 }
 ]
 },
@@ -931,62 +1214,6 @@
 ]
 },
 {
-"w": "libraries",
-"name": "Metropolis Public Library",
-"lat": 37.1483,
-"lon": -88.7324,
-"news": [
-{
-"t": "Winter Break Fun: Five Craft Days Remain at the Metropolis Public Library, Through December 30",
-"u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNm51b21EY3N6UUpuVWJDQTdPZmZBZDZSUEo0ZzZHQmZleHFfMS16c1A4dnRKcE5oV1lmdUhGOWVRZzNYMVZVMDNWUnZHSHBTVEp4RGQ1em9LbFF3Zi0wQ000NjU3WGdLS3Boai1wN1hqdFZlTzc2ZVhDZVgxWW5ZX3d0cFZpZGNBQ3FJNUJKNldrQzBNa1JrR0Q0LXMxNVRBU05WTmV1dTF6elRYMG9zcjc1VWttSnNCS1pYT2FBa0pSOHR5ZF93N2VJd0Q?oc=5",
-"src": "WMOK",
-"d": "2026-12-22T15:56+00:00"
-}
-]
-},
-{
-"w": "museums",
-"name": "Dib Bangkok",
-"lat": 13.712,
-"lon": 100.58,
-"news": [
-{
-"t": "One Year of Dib Bangkok, Thailand's Most Ambitious Art Museum",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYzJhUHZKd3FVT3Uzdkx2Q3N4REd2X2pZNF9uOWVoZzVMM0NVZGZDbnFuTGwyUWZPSm84Z3R6QnR6aUpSakMwNjdfYTl4RUZPV3JxRjRJXzNlVEd5b1R5c1k4UU9wdFlpSVVqM3E5cVgwMEl5aVU5M01NbEpvUHZma3FyWF9fb3BRYnRndl85TFRDZFhtU1B3dDEyVHRSTzdP?oc=5",
-"src": "The Art Journal",
-"d": "2026-12-22T15:28+00:00"
-}
-]
-},
-{
-"w": "libraries",
-"name": "Homewood Public Library",
-"lat": 33.4755,
-"lon": -86.7954,
-"news": [
-{
-"t": "Homewood Public Library honors 12 employees at Staff Development Day",
-"u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtRmVheDRyVnR4U1RuRVZVUEI2NGM5YjB2bnRjLXhpNGl4YlE5TzR6LW1ORUhSZlg2VmgwcTVqQjczZE1tSVZlc3JPTXB0SUJfNnZBazBzQmtlNzEyUWRpcjE3R2JMUUVEeG1XbnNQam9BVHJIcVJJMW530gGEAUFVX3lxTFBFbVZCcGNLRV96Ui1aS0FZM3kxUDZDZjFtb3p6cnFxc1YtWE1adDlXcGE5MGlWN0RtZ3pndWhkVkFvYWdrbjVhRkdKMU9qMzYzam43VDZlNThCOUloTV9zVGVlWTFqeUlTM25kaThNeXRTbTJYb1pfNDVHUUU2N19EZzNVaA?oc=5",
-"src": "thehomewoodstar.com",
-"d": "2026-12-22T15:15+00:00"
-}
-]
-},
-{
-"w": "libraries",
-"name": "Rapid City Public Library",
-"lat": 44.0783,
-"lon": -103.229,
-"news": [
-{
-"t": "Minkel to be named director of Rapid City Public Library",
-"u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR3JJemoybld5WDRvZjl2VXdvVzVUU3hrdnU2enZIRk13b0JVeWVkdHhNdG5aV3BUWkVOZHdmTHFsV2lMejdOTzR5VDJmUkpTYVZ6UkZhd0ExY2FSSDZ0S3pEM0FpNC1KTmV0NGxreUxfOFF0UkxtNnVMbzVJLWI1ZFVn?oc=5",
-"src": "The Rapid City Post",
-"d": "2026-12-22T15:08+00:00"
-}
-]
-},
-{
 "w": "digital",
 "name": "Wayback Machine",
 "lat": 37.7823,
@@ -997,20 +1224,6 @@
 "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYjRrWl8tVEtKcmxJU2pnU0tSblFUNjdzaVNhMjF3TTZfMzdycDYtVGU0VGZsMF9WbkVPRFdvaFVES2xsNU9lRnVVZ3Y1eFB2cjZ1WWRPTEVzRFV1NE1KcERvU2syS2JCN2NieW11SGE1QjhFWGd1QjFMOG1xclFuQ3UwWXF4aXo0YWwwMU1n?oc=5",
 "src": "Pasquale Pillitteri",
 "d": "2026-12-22T14:51+00:00"
-}
-]
-},
-{
-"w": "theatres",
-"name": "Barter Theatre",
-"lat": 36.712,
-"lon": -81.971,
-"news": [
-{
-"t": "Barter Theatre’s 2027 Season",
-"u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BeEVieUZEb2dhY05Ub0tCdDdvWDU3dTBmT2hKaU1XT1JRUTl1MGJvVjRPTWNlTGxRUVVCVkE4X1BSQjlDaVRGYWU0cWxEZ2lKWVF1Y2M1b2hRbUttQ28za0Y3cFU5ZVNRS2pJWFRQMDZXM0JTYUlV0gF8QVVfeXFMT1pfVmk1aTRhVWZtRmJhNUpYMXYyb2dlaUF1SlgyUFhORkhtcW5ycDU3LWRjcGVVRTRiQ1B3Nl9fRFFxeW5hODRWYUYwaTBud3VjR2hYOUpyZkJxTS1ZYWJYLUQtcVlTVnpmZENsY3BpdF9LbzdLVmRqV1hQYg?oc=5",
-"src": "WJHL",
-"d": "2026-12-22T14:48+00:00"
 }
 ]
 },
@@ -1029,81 +1242,16 @@
 ]
 },
 {
-"w": "theatres",
-"name": "Mini Theatre",
-"lat": 50.392,
-"lon": -105.534,
+"w": "music",
+"name": "New England Conservatory",
+"lat": 42.3411,
+"lon": -71.0864,
 "news": [
 {
-"t": "19th Niranthara Theatre Fest at Mini Theatre from tomorrow",
-"u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWXZ6OUM0QkhUMFRxOWt2VmFpOUNLV3VPbUw1M0JQWnpQSnVZejNtcmZtMFpWZXhhZjRJelVlS0Q3WVNGMVJRZ0tTRVRJX3FFTDNVeXlkOElraE9rZ3pOZy1ZMFh1Q3UxcDcyQlNpR3N1VWY5UEhHeG1ZWjNGRl82WURRbmI1Q1JnSjU1Yw?oc=5",
-"src": "Star of Mysore",
-"d": "2026-12-22T14:03+00:00"
-}
-]
-},
-{
-"w": "museums",
-"name": "University of Granada",
-"lat": 37.185,
-"lon": -3.601,
-"news": [
-{
-"t": "Jorge Franganillo gives a lecture on generative and agenital AI at the University of Granada",
-"u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTzE3SnlnOWxiVGNEaDVuelVITjNuTTJDZGg0T3VfV0NXUnljRmxlWERXMGpMMFhOcHVtSTRyQWNCS2VNZmFOUWx2d0ppUnhuUlZrVFZJdW9FUGhYaEdhMzhQeWFwTlJ4RmJYMFZOb01HR2F0Z0djWlVwY2FBVU5GSUxQQzhIS3FRVU0ya1hyLTMwNElJSlo1Y0lEUUdMUGdKNEJfUVJZeG1ZTkdaQU43QzdjSkxJNnNieDNmMjYtYzJwM0RrejY0azg0ZEhfRkxjQ251aldIR203cHdqWmNiMXAxRndtZWg5aWg4MEV3?oc=5",
-"src": "UB - Universitat de Barcelona",
-"d": "2026-12-22T11:42+00:00"
-}
-],
-"also": [
-"universities"
-]
-},
-{
-"w": "manuscripts",
-"name": "Kyoto University",
-"lat": 35.026,
-"lon": 135.781,
-"news": [
-{
-"t": "University of Hyderabad, Kyoto University launch three-year research collaboration",
-"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON2FGSVRVT2ZyZWpCcVEtN25KZjVIeUR0b0ZQcTFPMDY1RFpiUWhaR29aWGVoWGlmbXgzTDhrVkE4cXJ0cm9zQ2pBdHJuX3QtT2dnNS1iR3J4UFAyNmtmcmw4Z2ZWd2QzeG52amlIamh1RndmMGIwX0pNMXMxVEk0UkxtcFhFMktxSkV6RFRCZUNxR0hRVnlxLQ?oc=5",
-"src": "Hyderabad Mail",
-"d": "2026-12-22T10:51+00:00"
-}
-],
-"also": [
-"universities"
-]
-},
-{
-"w": "archives",
-"name": "University of Hyderabad",
-"lat": 17.4614,
-"lon": 78.3346,
-"news": [
-{
-"t": "University of Hyderabad, Kyoto University launch three-year research collaboration",
-"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON2FGSVRVT2ZyZWpCcVEtN25KZjVIeUR0b0ZQcTFPMDY1RFpiUWhaR29aWGVoWGlmbXgzTDhrVkE4cXJ0cm9zQ2pBdHJuX3QtT2dnNS1iR3J4UFAyNmtmcmw4Z2ZWd2QzeG52amlIamh1RndmMGIwX0pNMXMxVEk0UkxtcFhFMktxSkV6RFRCZUNxR0hRVnlxLQ?oc=5",
-"src": "Hyderabad Mail",
-"d": "2026-12-22T10:51+00:00"
-}
-],
-"also": [
-"universities"
-]
-},
-{
-"w": "universities",
-"name": "Duke University",
-"lat": 36.001,
-"lon": -78.939,
-"news": [
-{
-"t": "Why a Duke University application rejection letter got 15,500 likes on Instagram",
-"u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MUEtuWUxKbmFBMzRnenZHQkFwWDdpNWpNSS1YOENPNFBBX055UC1LZ1RnVUl1LXJxSjRzakdpbmV5Vm1LdkYwLWNPX0FLcEJWOW5Lb1htNGRDUWhSUXA0ZFptRkJYVWNZdDhBU2czT1FmOWJWSEVSblJSWdIBe0FVX3lxTE1FS291Qk5fWkF3c1hiUEF3VVBhSzIwREdkMTcteDRzUEFuakg4NmFlSXZSS0tZUGxhZFk4ZUJjNTI0Z1RQc2FBdm9mcXpoZ1lOeXNsTURUbUxuTjBLc1ZXNklBZDJMN1VRNU5udGRHMzRoM1U5cDRsMjl3VQ?oc=5",
-"src": "Raleigh News & Observer",
-"d": "2026-12-22T10:00+00:00"
+"t": "Complete Beethoven Sonatas, Puccini's LA RONDINE and Philip Glass 90th Birthday Concert Set For New England Conservatory",
+"u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZVFaWlhUWThzU0pQZDViU3RuQWdEVTlhZE1uZUtzUGQtbHRJWTFXNkMzYUx6alM0TGVaS29PVnZteFpWZDhneEdJSXhIU3RPN1d2ZTFWb1lfMXhqR3RTcEp4SUZHU3B5dExqX3lLUGNSRl9qM2M3YTVLVzhiQWRyWG5OdU1Dei1pRThNYlNkTGY4OTR5RWYwZnF5WTBfWTBvbWVndTZnV1pVcXNSb2NwOVg4eWVQbG0tNFdPMHhQY1Fka0tpbGJJeDF1ZVVuUTA0cnJORUpwVnNwYUstYndkUHFYTW1RenlVZ0xfelFCb2hmU25FaTlwcmp1cFJmQ21XSS0xQ21SOFphTlNobFBpbg?oc=5",
+"src": "NewsBreak: Local News & Alerts",
+"d": "2026-12-22T10:44+00:00"
 }
 ]
 },
@@ -1140,48 +1288,6 @@
 ]
 },
 {
-"w": "libraries",
-"name": "Kibworth Library",
-"lat": 52.5372,
-"lon": -0.9948,
-"news": [
-{
-"t": "Former Kibworth Library Sold at Auction for £129,000",
-"u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMjNSekdBbERBZVRyQ29YaFBDNWJjSGIyMVN6SV9uMVdJaGhSdnRPcVJ0NUc0YTFseERQVk04MnNjR2RvYUc1U2VVanR0V1hSazh3QzM0dXRVSlJ0aDBBbEhSdVpMY2N1Sl9sOVRickRwcnN1V0Z6Zk93TmpYR2k0eHBGa0Q?oc=5",
-"src": "HFM – Local Radio For Market Harborough",
-"d": "2026-12-22T09:32+00:00"
-}
-]
-},
-{
-"w": "universities",
-"name": "University of London",
-"lat": 51.521,
-"lon": -0.129,
-"news": [
-{
-"t": "Brunel University of London to open Gurugram campus offering AI and management programmes",
-"u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdzIzTl9pdnBkNmxScUtkNUNGZmZJdVptb1l3TjduUnIwOFFIa1hvaGRCTVotSmhjRTd4QWNIWExnVVZCU014TTFpRUFQbmxnMzNLRERaQmZDVHMtZ3ptMGloWC1OQkY3VmJIckpkcmxleVNzeHl5cEpZdS13R0ExSVpaZ3VhMkhISVk2RXkwV1g0RFVQZmtaWEtBbWxQYmJLdHlOcDViRjRtTzJ3by1JVGhKSkVxejlTNHdaNEYyV3B3M1BEN2xkNW5MNVNWVjZHTWtldzkxOVRQbjRxOXhyWjVqcGcxUdIB6wFBVV95cUxOLWQ0bVBoQVIxT2FGRFhGYl9vSHk5RUVqcVhndDdtLVBKMXNSQl9aakw3RENUWUIwZUczS2JUckNuY2tjcS0zRllnUDM5QUxNbmxLcTVzSXExVTZQcDJBOTRFdXRqN3l3bHVlYVZHT2t1RVByQk9ydFJCZTg4QUNmY1BZaVFHdlc1VDJaUkppOFdTYmxOQUx6UXl3Tm9EMmNGWVNDRmZIeklGQUZETWVZTGdtOEE5YjV5bnl1TXBpZWdOOXFsNVp6SENGTkdXRktaNVYxbU1DQi1XS3BzSmpTTFR2ZHByTzE4S1ZV?oc=5",
-"src": "Education Times",
-"d": "2026-12-22T09:26+00:00"
-}
-]
-},
-{
-"w": "universities",
-"name": "VIT Bhopal University",
-"lat": 23.078,
-"lon": 76.852,
-"news": [
-{
-"t": "VIT Bhopal University signs MoU with Germany-based BioSolveIT G to advance computational drug discovery",
-"u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTWM5cGQ3cVpVOVhWZW8wam1wVjl2Uzc0d01KT0tvN0NxY296UFAyZFlfZXlXZWIybGl2RFBGczlQX1NnM2g2elFDVnFIblF2Q3JHVkdXekwzRlJ5QW00c2ZtUXE1VmZUbS1oelJjeDJuNXpRdmFFYjQ1M253OFV4b1hFWHBjc052ekY1T2VRNUwwUWpZVkRlMnBBdGE3LUp4YmZvVlB0SVpNbDBXVXBJN2RNWWNTX2REMjR6UmtjVWJTY19lZWh3MHdQemQzUWxYd3hFM19DTi1JM0RvWkHSAeQBQVVfeXFMT0F1ZFZ5Snc4Z2RGR2ZqNUhJdXc2cUo3aWxSOW5BZHhLNllXN1I0cklEaVNHTUhSc1A5Q09rNlIzcF91ZWU2VzlVaW1OaHFpXzVXbWZHX3ZUcm5vTnI3Zm4xblV4bUVuLVk3WjJxOTlUWXBhX0FsREhOVkgxcjQ3bGlzaERjb2hlNjRQMlZpeUc1QV9XWXdVZVp1ckdld0dzRGJTR3FyLUstRUxVOW81YkxLdXhWWmVWYWZoeWFfVW5ScWxJb1hpQmFLTDhlc2ZQaE40Mk41Ymo1NG1BSnVPWUgzZUND?oc=5",
-"src": "Indian Pharma Post",
-"d": "2026-12-22T08:39+00:00"
-}
-]
-},
-{
 "w": "gardens",
 "name": "Ueno Zoo",
 "lat": 35.718,
@@ -1199,82 +1305,6 @@
 "src": "東京ズーネット",
 "d": "2026-12-21T20:15+00:00"
 }
-]
-},
-{
-"w": "communities",
-"name": "Igbo Wikimedians User Group",
-"lat": 9.0717,
-"lon": 7.4713,
-"news": [
-{
-"t": "72 Hours Virtual Marathon Edit-a-thon in the Igbo Wikimedians User Group – September 2026 Edition",
-"u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUhwaTZqY0lyWlVVXzM0SFpGU01OOVhfUEhoalhMQXgtQmxpUW1iQ0g5VUpEZzlxNlMwUVhqVnJpUVRibURPVVBKaXdHX3kwdTNiUGZNakZES242N0EwWjh2MG4tRmZ4U1FjRkk3ODVxS1F6RVZGUmdNZWFGbVM0TldvTkdDWkVYY0N4V2NiZWdlMGdlV00wSE12WVBUSVY1MDVmOUhUWEhXNW1IV0hRMG82Mm5TaVZ6R25Mc3JtUXQ3aVlUdkVCMnN0d0xnWTA?oc=5",
-"src": "Wikimedia.org",
-"d": "2026-12-22T07:00+00:00"
-}
-]
-},
-{
-"w": "universities",
-"name": "Santa Barbara Botanic Garden",
-"lat": 34.454,
-"lon": -119.709,
-"news": [
-{
-"t": "13th Annual Santa Barbara Botanic Garden Conservation Synposium",
-"u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdk04RFdoWVhEV3FVNWRqTEJyUTdCa0FzTGpHOGExUDgwYWVSSnRESGR0ZTVmNDlycDJ3SmNCS05ETDVCeHhSbmswanJBa29WVHFwLTgxRlVoamhOSkxEanNROWtNb3JaVnctV21kUXB2X1JQUG1xc2R3NHVqcHUzcERtZnA0T3g4Rm9JRkdOQ1BfQ182Z3ZDcnoyZlRUZ2dnazVaVkFsZWRWTzRBa3J1LS03MmRsVlR5OGc?oc=5",
-"src": "Santa Barbara Independent",
-"d": "2026-12-22T05:50+00:00"
-}
-],
-"also": [
-"gardens"
-]
-},
-{
-"w": "universities",
-"name": "Islamic University of Science & Technology",
-"lat": 33.926,
-"lon": 75.019,
-"news": [
-{
-"t": "TISS prof Abdul Shaban appointed vice-chancellor of Islamic University of Science & Technology, Kashmir",
-"u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSWxrSlNVUy1sa2g3dTZZZExKUjNKM05BS0F4b2daVGxjdi0wVmJQRDFuaXBoRWk4NzNuWkd3QlBUeTFyeU9VUWVsOWhmRnN4M3IyTXcybXM3WU5FcWR5enVISlMwaVRfdVVXcWI1TlE1bjVMd2xxeGdTRUJzUzVMX0NCVkgxODhFeGhVeVlfcGowQU5fZzNnYWRJZU9GM1lhdUdFQmJZajRQN0otRTNqTloyTVFMc0FIZVM2TVNMYjBHNV9uaExNNU5idldwckdNX05idWcweWNMTDd30gHjAUFVX3lxTE5vdW9meWNfdGl5aC1sbzlpaTMxNTBRaVpGVkM1eGJYaV8xVjVveldVdXd0ek5fTEg2UF9ZTVpyRm1EWV90V1FVUzFuNEJXV2RTcG1na29Pb2NRVkZ1QldiRXNRVnlWem0zNENZbEt1THN5MXZCaTBiaW9lU0RibXNXeDhoYzJHaG9qZC1MNG1PVEN2NlM5RU5IZG1xTUlOcHQxcHFuRUdWWVlzb25xZXFISGNwR29vd2UyX2lZZWlva01icUQ5XzRqWUxpZ2hRYnlRR3dtTGRCTjk3aDVDRGtKX080?oc=5",
-"src": "The Indian Express",
-"d": "2026-12-22T05:04+00:00"
-}
-]
-},
-{
-"w": "universities",
-"name": "University of Cyprus",
-"lat": 35.16,
-"lon": 33.378,
-"news": [
-{
-"t": "University of Cyprus library celebrates eight years of operation",
-"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcjdlX1ZrU3VxZDVfRGRYODVvNFl6bENXbzdKSUZWclVfNTVsVm82RHl1MExEYXpwWGx4WExMMFVMTVlCOFkxTjVMUFhVTTlMQS1BQ3VHSFd5NHpXVFRPcXpLX2oySWtrbHJHZ09DX0wzeE5RZ240TDNyNXNXR3dGZFRpOTdidjUzOVM0TDVaQWFEVnpVcHFjOUpvaTE2R1JwSmZKNg?oc=5",
-"src": "Stockwatch",
-"d": "2026-12-22T04:05+00:00"
-}
-]
-},
-{
-"w": "universities",
-"name": "Como Park Zoo and Conservatory",
-"lat": 44.981,
-"lon": -93.151,
-"news": [
-{
-"t": "Como Park Zoo and Conservatory mourns loss of 3-year-old giraffe Ivy",
-"u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeFRHU3JLRENKRUljV29fYVhtQnp6cmo3ZUFCT0xveFNzOVhpakRwNDctVmRxRzdKcTliLS1nVTd4cm8xNzdPWGtQWmVaZDc3eGZDdmhGejZPc2lWcVRnam1hODFxVTh1TXY5Wnl0YzZKMXpyeDJfSVUxbXhvcV9OZ2IyOHJ4T1RxUXQtNDZxNnN0cWZwZC02MjYzX1N5OUZKT2pCdGlaSEZFODVNdERkOV8tVQ?oc=5",
-"src": "NewsBreak: Local News & Alerts",
-"d": "2026-12-21T22:50+00:00"
-}
-],
-"also": [
-"gardens"
 ]
 },
 {
@@ -1305,7 +1335,7 @@
 "news": [
 {
 "t": "LPU students showcase ‘Kaal Rekha’ at Red Fort in India Biennale 2026",
-"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOODY2Q1NwdE9FcmdqUHRFV21SY1NLaENoYmljeTNSVjh5QUpiZ2UweVg5MF9sZkRKQ3lQZUowM2d0Q2VFZENVclhkcVM2NFgtNnBqSUQ4TWZWVF9VNjI5RTJZaGJfYmVlSGd2TWN2ZzJoTllDUnd4NU1Bc0tHaG1hNDZWN2dlRXJkem5kNTBYYnl6RmltMWJvZTlIcVFNb2VPODNpd3NEa1J2S1dZUHlLOU1hbUFVMW1XSmItODBtNmlTeHdsQnBfY0NRc3lINlBBZ2fSAdIBQVVfeXFMTjg2NkNTcHRPRXJnalB0RVdtUmNTS2hDaGJpY3kzUlY4eUFKYmdlMHlYOTBfbGZESkN5UGVKMDNndENlRWRDVXJYZHFTNjRYLTZwaklEOE1mVlRfVTYyOUUyWWhiX2JlZUhndk1jdmcyaE5ZQ1J3eDVNQXNLR2htYTQ2VjdnZUVyZHpuZDUwWGJ5ekZpbTFib2U5SHFRTW9lTzgzaXdzRGtSdktXWVB5SzlNYW1BVTFtV0piLTgwbTZpU3h3bEJwX2NDUXN5SDZQQWdn?oc=5",
+"u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeEN5N2ktN1IxVTJ3RHBnbVhRZ3FVeS1WandnZkF4Z1VqLWlnQmpMemJEaFlfS0ZIY3FuZEIwZ0dSZlRrd0J4RklTVFNZOElPUXBJZnlCR0tJOGw0OTc2X19BRGp3RnVHZDdiSFB2c3dqc3VGUG40ZnFQcmZJZmw5c2lNSGxLSGkwOHpkUU9kTlFGLXdWWmI2dlppeUtPOEgzLTJGZG1CV0REUnYzRUpVYjJ30gG2AUFVX3lxTE5KZTRVaXIydndBUGpvZXBETWFyMW5IbkJLbWt2OHF4TzJuaGl6NEprbGVZUWJEcFZNeDAza2NRSlJkb2JvM3J4cEZPTjVlWFQwZ1U3UG9oVXRHeWtmeUlXN2p4YlQxSWpROEdhOG1pUGFuQS1VMVN2WUNjUHRIanBtOHJLN1BTbzBwT0Jyc0xkbUNKX0txbU10d3dDMHg2MUtSYUdsbEhKeEllYjd4QmhLUENCY3pR?oc=5",
 "src": "The Tribune",
 "d": "2026-12-21T22:07+00:00"
 },
@@ -1314,80 +1344,6 @@
 "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR0Z4TTBHTDh6aE80cF8zb3dLYWY0N3pwS1RzRVQyT2Rub0x2TlY1aFRyS3N4TVR2ZlJtMnIxS1JoNnVkOERaeHNUcXpuWnNFS2pRUUtqbzE5S1M2US1ONlo3bER0WTFib3pzTHJHTmhUSmlsQU1jYzhsWGFvR19rYXNKWkJRM0diUm1SS2tob013RWdCQTkzSGpwd3BoVGpwT0g5b3ZiWllRSFhHWHBrbmtlcTZPcXlmOFE?oc=5",
 "src": "Cityairnews",
 "d": "2026-12-21T19:44+00:00"
-}
-]
-},
-{
-"w": "museums",
-"name": "Garfield Park Conservatory",
-"lat": 41.886,
-"lon": -87.717,
-"news": [
-{
-"t": "Garfield Park Conservatory in Chicago",
-"u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rOUhmTTJVUTA1S3B0SHRsRTZYNzhhc0NqZmJuS0FCUXZ3YnhKY3psNXd5dnJaZnlTaWNMQTdpbTJBM2NTV1FkbWtOMEhDVEdKLW5lNTRfOXJNckRmMEJpWU9wS2dNaE1MTHdCUkJrOA?oc=5",
-"src": "Atlas Obscura",
-"d": "2026-12-21T22:06+00:00"
-}
-]
-},
-{
-"w": "theatres",
-"name": "High School Theatre",
-"lat": 32.798,
-"lon": -96.792,
-"news": [
-{
-"t": "Sterling High School Theatre Department and Thespian Troupe to Perform at Kansas State Theatre Festival Jan. 9th",
-"u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNN2t6Qlh0YkpaX3RVR3E2dW5ZXzBlMHNZdG9lbVJNZjV0NXpVTXJwNF9fOFRYRXc0YW4waXZPZjJNdFFsSkF1Y3QxS0k5RHFJNXR5a2VFZjc5Y1hSbl9VOFFVdE96eTNFQjFNMno1ZFRSSU9nbWZfMndtVU1FV3NVYUR3bmpqX2t0a1JiX1ZiRHd3OTRVZXFQUkx5ZmF2VTQ0Q3ZMUTdNWU9Bc01sTnJBN0JMZEVnTlgza0FMSXVhOS1CMFpjOXJNZThCOEJMR0I5Q2dYcTN6dWxYNXlDUGxCZ1BnbmdsclpUSFE?oc=5",
-"src": "Ad Astra Radio",
-"d": "2026-12-21T22:01+00:00"
-}
-]
-},
-{
-"w": "universities",
-"name": "Krohn Conservatory",
-"lat": 39.115,
-"lon": -84.49,
-"news": [
-{
-"t": "Cincinnati studio turns Krohn Conservatory train exhibit sounds into music",
-"u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU3p3QkhWZXFPYnQ5OUxSQ2tWVnZ2QW41dGV5Tm9yUHBkNFNNV1BJcWFUTF82WkNlVmRIdEtiYjlSSzUtWGZRYXloWXM0aXhhc0NVMGhaYkJPTGhkcWJ1dTJYajdGZ0pNcURQZHcyNjNkZkdWaTBsdTk5amhjQWdQVU56RXRTMEJpVzdHNmhDRWNrVk1CRWZhd3lYbVJJWG1xX0oyM0RnZmRpb2NhVzdFSUE2YWpSczBrSjBWVUlCeHBJeWt1V0hwWkVLc2VwNEw1dFE?oc=5",
-"src": "WKRC",
-"d": "2026-12-21T20:32+00:00"
-}
-],
-"also": [
-"gardens"
-]
-},
-{
-"w": "heritage",
-"name": "Taj Mahal",
-"lat": 27.1751,
-"lon": 78.0421,
-"id": "taj",
-"news": [
-{
-"t": "\"I'm looking forward to coming back\": Rapper Big Sean checks off special bucket-list Taj Mahal wish during India trip",
-"u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPd2ZCcC1oSUFPRU5LbmVrUGt6dXBkdElCS25UUjhqc3VRNmw0aDVQUHNaVHlZdEw3NmNpSnJDZzVLTFlzZUZNZTFsMko3NHE5SzR2VXluR3JRRkRfSDQ2akk5X1R0MEhia1FqaEdEQTVfcWJoTlo3emdOdlprOEt0RmhyNWU3S1RfNEJCWFBIUWo3Qm1sak11MUUwZ29NZDJBNERjYXJzeF8yUl9TUkJaY2FBYUVmN0VxUzc4T2VRclEyLTcxaHBlTm5TNEJIQ0tsTVM4RUgtY29qaG9WRUs1QWpjOHphY2hVcmNCWTg1WFBQdVFsUkdFVGZyUlN5VjBQUmxtWFhHSQ?oc=5",
-"src": "ANI News",
-"d": "2026-12-21T18:53+00:00"
-}
-]
-},
-{
-"w": "music",
-"name": "Brooklyn Conservatory of Music",
-"lat": 40.6758,
-"lon": -73.9747,
-"news": [
-{
-"t": "Brooklyn Conservatory of Music, Holiday Traditions, and More",
-"u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNmpwYzMzLWI5RmdLMDN2ZzFpT1ZwVm5VRFNEOEtyQTNqMkVxUFZjSWt5b2JlRFhjMFdES0tmaHhzeVJGNFVTMl9fMTBvYWg0NVVJX01hRms3eG9kaWFETVdyVmVfTDNEZ1FueHZGX0RENWJEdHMwajFEb05NeHpwSm5IZFEzS1YwaW1fVmNOaFlLYmQzWUdLTEJYR2pnU1lpVDJGOA?oc=5",
-"src": "American Theatre Magazine",
-"d": "2026-12-21T18:11+00:00"
 }
 ]
 },
@@ -1422,24 +1378,6 @@
 ]
 },
 {
-"w": "museums",
-"name": "Muttart Conservatory",
-"lat": 53.535,
-"lon": -113.477,
-"news": [
-{
-"t": "Muttart Conservatory invites public to festive display",
-"u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkhFQ1NwWFVOYXBmSHVWeEFpclhCUG40dlhEVi0xYk1SVTlwaTVDTUljSjRkVUlXRnBLQm9DTk41d043Rko2dFg2RkYwbkRIa18xTjlfZk1nRGFPUkctY24tRFRVVlZIYlk2UC1QdkY4VU5wU1MyU2F3a3Y0RHN3MzRQR2d3d2stSHpyX3pZUE50dksyMVpwUnpybWZDRHNPYjFEUksyQQ?oc=5",
-"src": "CTV News",
-"d": "2026-12-21T16:20+00:00"
-}
-],
-"also": [
-"gardens",
-"universities"
-]
-},
-{
 "w": "digital",
 "name": "Abhilekh Patal",
 "lat": 28.6143,
@@ -1455,16 +1393,16 @@
 ]
 },
 {
-"w": "heritage",
-"name": "Qattara Oasis",
-"lat": 24.265,
-"lon": 55.751,
+"w": "universities",
+"name": "Babyn Yar Holocaust Memorial Center",
+"lat": 50.471,
+"lon": 30.448,
 "news": [
 {
-"t": "Qattara Oasis: ancient site, map and history",
-"u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JdjE3OUhKcGI0UGkwMUpYOXBUSzM3U1VvNkFGNWlUUW5Kdy1NR2xtdHJDNkZfVi1ZcmdTZHFpXzFHS3IxTmItMHpGUTE0SjlMVk9IUVlQX1E5N3dWWDEzMnFhX1BYQzBHamFv?oc=5",
-"src": "Ancient Origins",
-"d": "2026-12-21T13:49+00:00"
+"t": "The Babyn Yar Holocaust Memorial Center summed up the results of 2026",
+"u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wb0lTXy1iejdkdkgwSGxmQVRrczN6dTNROGFWbGJfaEVJY3V4LUwxVGRaOGFxbm55X1lGMnNPLWpQVGVKa0hVTkt0OVZRam1vVzFqSGdkM0JIdko0eUNNdExQWWQtc0pINXJlRDVYcGN6TXAtZXJxQUVMYXdNUQ?oc=5",
+"src": "Kyiv1",
+"d": "2026-12-21T14:23+00:00"
 }
 ]
 },
@@ -1497,34 +1435,6 @@
 },
 {
 "w": "universities",
-"name": "Benha University",
-"lat": 30.471,
-"lon": 31.182,
-"news": [
-{
-"t": "President of Benha University Reviewed University Efforts in Implementing the First National Human Rights Strategy Concurrently with the Launch of the Second Strategy",
-"u": "https://news.google.com/rss/articles/CBMiREFVX3lxTE40eEJUWFBXU1RqcV9MeDh1bXZMb3A2YnR1eFBYS2I1LVplZm1ocS1OQWhEeEJVU0dQZ2RrTFRzdWlzR0Nq?oc=5",
-"src": "جامعة بنها",
-"d": "2026-12-21T07:35+00:00"
-}
-]
-},
-{
-"w": "heritage",
-"name": "Ninstints",
-"lat": 52.099,
-"lon": -131.218,
-"news": [
-{
-"t": "Ninstints: ancient site, map and history",
-"u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5manpVZlNCUllIME4xYzdQMVRENEJXczlIVzJINmFhU3FmU2tfU3I1eGVEX3ZEbDRuaGZUaVJFQXlLVmhqaU5uS2FGdmZLSUxGSV9DSUxCdDRpQkYtZ0ttckVRczhwZw?oc=5",
-"src": "Ancient Origins",
-"d": "2026-12-21T03:50+00:00"
-}
-]
-},
-{
-"w": "universities",
 "name": "Hannam University",
 "lat": 36.354,
 "lon": 127.421,
@@ -1534,20 +1444,6 @@
 "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb2prMWJLRTFnYkprYmNqLTVwZnozMFktb3JSMGs4T20wQmdLMVN6T0JLakNpdWxQamc1NG04eGZPNTd4dElvYlZ4d3k2Q2VKcDlLdm9BckZ6MnRkcHdRRWIzYVk3TDBUNmxpcFk1RzdDc08tNEplT1VuaGJrNFdPeUZPUng4bmNTc0RzVUNhc1QtMWYwTmxLYVd3?oc=5",
 "src": "Seoul Economic Daily",
 "d": "2026-12-21T01:26+00:00"
-}
-]
-},
-{
-"w": "heritage",
-"name": "Canadian Rocky Mountain Parks",
-"lat": 51.425,
-"lon": -116.48,
-"news": [
-{
-"t": "Which national parks are part of the Canadian Rocky Mountain Parks World Heritage site?",
-"u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa0tWV01UQi1lWDZyMFdKT3BaQ0FFWl82Y2ZuTWFfcVNuTksxamsyLXpHSmV2R0tRMjFrNlZHUC15dGRyU25wXzFhamZ4a1dxYVdyWUVRLU9YajB6RVFDdTRQRFdOOVZzekFPWkItYmNLVmlQU3FtVmt4Z1RXc084bG5hUUdWU29JbGpQTE8yU0RROXplUDgtLUZ4S0FjSWlLdGxXOWVTQnhncjViQ1VoQXZyNVdBLVZKOGRN?oc=5",
-"src": "Britannica",
-"d": "2026-12-20T20:24+00:00"
 }
 ]
 },
@@ -1562,20 +1458,6 @@
 "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXl6bTJSTDZVV2pBb2ZPMG42aFA3NHBkWGd4eHM0S0ZmRVNJSklLSGVvSGxESE0tcmExZHlyd2tOVXctUV9GZ2hZU1JqSVFZMElHQ2NtMmhyczlNeG1qRnRIaGwtRnpfaU9YVlpIdGpUcFU4YXFlVzFDREZNay1fUm5XRlZCbXFYa2hBRHNuMnhVYlp4Rk5wZU1DNk40azdzbzd3UEE5TmJkV0JuclpVVQ?oc=5",
 "src": "БТА",
 "d": "2026-12-20T19:40+00:00"
-}
-]
-},
-{
-"w": "museums",
-"name": "Bihar Museum",
-"lat": 25.608,
-"lon": 85.121,
-"news": [
-{
-"t": "Exhibition at Bihar Museum explores weavers’ untold stories",
-"u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUU9NYldPMWdBd3R5QjdGMDhMbHg0Sm9fSUFtakR4NE9MX1NRNGI0VThJbW1WdUw5UTRlVkRuYzNlRW81azBiM2I1ZEM5MGdVQ3k0Vks5QUpHbDBOT3NfSUhvcU1zMGUzNWJndHRCSUFCeU1NbEZvMURpUlN6WkJLRm9yN0x2S1BQUXlQSTJRWVNhSnF5SmxoYzJ0Z2QxdnRrbzI0c2tvRXRqMlR6cU5fLWQxenBDZHl3d2JyQTJTcEI3MW5NNW56Zmxnd9IB0AFBVV95cUxONGFNaVNNN2YyenR4YkkxNWxpT1lheVREclRGZTIwalFiY1lybGhfa0w0bXM0MXMwT0pTVTFWVjBlLVpTNmpBN0RORFBrcm5fQ0ZnalpYcDYzb1FCME5Cd2VreC1EYmdxWF9MUnowZEFjTEhiZHZvdGpWUGpobjlKSmVsRmdhVzYweXZTd3duQ1l1enROUm01bzg0Uk1VQmJ4cW1GNXBOamVlQ2JZdUNVTUh5eXZPTElqaUNMTnV2dnFyNlo2Zmd2QzNLeE5sR3ph?oc=5",
-"src": "The Times of India",
-"d": "2026-12-20T16:32+00:00"
 }
 ]
 },
@@ -1623,20 +1505,6 @@
 ]
 },
 {
-"w": "heritage",
-"name": "Lake District",
-"lat": 54.5,
-"lon": -3.167,
-"news": [
-{
-"t": "Five Lake District towns in best 10 UK Christmas destinations",
-"u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZjI1djFyT002RTN0ZDhteFZ6UjJHN2NVOV9ZMHJnR1NNYzNNNEt1VjA5N3BVbWlqWExJaDlGSmkzbEV0TzBOd1RKWVREY2t0VkNZZGRGM1pCWjFyWFZPZjVINVZ6Qlh2NFRsWTduemFvWjN1OWYxR01yYS05eFU5QnR1NlVZMGVCWnVORGdWSWhjbmxDdkFUS0pwWExmU2V5?oc=5",
-"src": "Whitehaven News",
-"d": "2026-12-20T05:00+00:00"
-}
-]
-},
-{
 "w": "libraries",
 "name": "Anna Centenary Library",
 "lat": 13.0175,
@@ -1651,6 +1519,25 @@
 ]
 },
 {
+"w": "archives",
+"name": "National Library of Wales",
+"lat": 52.4144,
+"lon": -4.0685,
+"news": [
+{
+"t": "National Library of Wales to reunite medieval treasures for major new exhibition",
+"u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbDUtU2xtclVTWGx1MHpDR3BUd1hLX1VsckpBQ1VvU3ZxcnVmanFQQm1ROWd1NXZsNTJPc0NTWWd6RURLb3d1bjZTdTQ5aVdMX2h4X2JRdDg4cTVEcTdMZkpaUGEtWUFDRWpfY3R4aDRXb0pkaTBuTDZHakV3MEo4b1NDQW16d2dLQk9zVklIVng1LXdJWEJ1VzgwX1VwSS1zOTdGMjBMUFdrUHloSmlMWWxsUXpvZ213dXlHdWlTWnAzeFl5?oc=5",
+"src": "Herald.Wales",
+"d": "2026-12-19T11:32+00:00"
+}
+],
+"also": [
+"libraries",
+"manuscripts",
+"museums"
+]
+},
+{
 "w": "seed-banks",
 "name": "UK Biobank",
 "lat": 53.39,
@@ -1662,12 +1549,6 @@
 "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUFFWM3QxTmxWVjBKODd3bi11Q2s2MjRGVzBHTTVpQkNiV0Z1Nk5tMHRVS0dJREtUMFk2OG1oZVJ1OWdNMUxUUXVJQmxMUVZ5aVhGQUMtZjRqWDN0WWdqWk1uX2hTXzExLWUzNzlEZ04yV1RwS2xibnduZkJCTWtTdU9mMUJuQ3ZkQ1Vrcml0LWdzaURKOTd5QVVBQjItd1JGTW05Um1n?oc=5",
 "src": "Bioengineer.org",
 "d": "2026-12-19T07:44+00:00"
-},
-{
-"t": "Lower Cystatin C Estimates Linked to Blood Clots in UK Biobank Study",
-"u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT1VScVE0eEJjSFdpSmVzaTdVR1ZjbjVfWWwzakMtdURGZTdqN0ZDNXhNSzRod0FWbXpILVB3N2VGd3FIakJpMUlFMElsSG53ZlpaYWY4MUFvM29pLW53UjRQcTlNZXlVQnZTM3FsTXp1cWI4Y0YxeXcyNXgyb2I5WUhVa2pzM19WT0lSZWNoTS1nZlFrVm1IYw?oc=5",
-"src": "Bioengineer.org",
-"d": "2026-12-18T06:18+00:00"
 }
 ]
 },
@@ -1682,20 +1563,6 @@
 "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbGRlR1ptMXdzcUx4cndXQ3ZLRXJYOFBoYVJQRGpxTzhpQmMwcjdZZC02OE9iVXotTzFOcmxMT2NOTENKanVxOFJsUEpRMzVMQzZVbW9ad1FNN2FHSWZ0NGFYNkFXMnpGLTBINlp2UzdySFF4c0JIMkliaGMyZlV3WlYwTEUzVjltVWJlTHFGR1lRRWNPR0Rv?oc=5",
 "src": "News & Star",
 "d": "2026-12-19T05:00+00:00"
-}
-]
-},
-{
-"w": "libraries",
-"name": "Harlem Community Library",
-"lat": 26.7373,
-"lon": -80.9514,
-"news": [
-{
-"t": "Harlem Community Library Faces Deadline To Find New Home",
-"u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ3NfYVhFQVkxS24takhPXzFhdWU4c19jVG1EMGJTN29OZFlXbW0yX19XSTlQVEJDeklTLUptMXZFM0RDMXNBZGxpUWVybTBEN1N1ckhFNHRLSV9meEd1N0J5c0wwbG5jcU1SNnlpSUNwWFFLRGlVUFRsWk5OU255LWtpVjFmU21OYTJaUUwzMU82TzQxcV9oWmx5MFN5ZzEwc2c?oc=5",
-"src": "Harlem World Magazine",
-"d": "2026-12-18T18:03+00:00"
 }
 ]
 },
@@ -1718,23 +1585,6 @@
 ]
 },
 {
-"w": "manuscripts",
-"name": "McGill University",
-"lat": 45.505,
-"lon": -73.578,
-"news": [
-{
-"t": "How Social Media Distorted McGill University Sunscreen Research",
-"u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTElqYTVGbmp2UW5SRWk5MFlpWTRlcTVJanhqeVA4NTNJT2NubS1rRTJHcjRqV2dHNl9YeV84T3ZFVzR5SXFuQ3NTS1RKNmItamY3RFJkak8tLWMxdklCaEp6aGVmSzVVX2dPWUdWV0FBWHlXQkpZYlhmT2FnUzlZT19tZ21lcDNpRExhWjU4VHdjUW1LejJfLTNyajQ5Zw?oc=5",
-"src": "https://streamlinefeed.co.ke/",
-"d": "2026-12-18T15:09+00:00"
-}
-],
-"also": [
-"universities"
-]
-},
-{
 "w": "universities",
 "name": "Ames Research Center",
 "lat": 37.415,
@@ -1752,23 +1602,6 @@
 ]
 },
 {
-"w": "museums",
-"name": "Bangkok Kunsthalle",
-"lat": 13.74,
-"lon": 100.515,
-"news": [
-{
-"t": "Going Astray, 2026 | Bangkok Kunsthalle | Art in Bangkok",
-"u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nRXI2RUFIeGNkR0VNMGdNRUpqQTQ0Q3hBUWJBdEUwdkI0ZWVDaXE2eEdiYkVnZHhCUE9LMDBEaWZUMWdtTWdndGRyVkItTVdBU2N4ZWthMkt2TU16Q24tMUJudw?oc=5",
-"src": "Time Out Worldwide",
-"d": "2026-12-18T02:47+00:00"
-}
-],
-"also": [
-"galleries"
-]
-},
-{
 "w": "bookshops",
 "name": "The Last Bookstore",
 "lat": 34.0477,
@@ -1779,33 +1612,6 @@
 "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRHZ6RHp4bHFNa25kSllNcnFLN1Y3ZHhsTFM2MGhiUS16eTZNMWRMdzJIUU1UZUVxRC1UQ25QcFhLUjNUdVppczBLZVVqalp6b1RXTlgwOEJ5cjdXUHRYd3VBWVNHNHQ3dHpCQTJudE14TDBxN2RISkM3bEY0WlJyTVRibS1XM3BjdjEtdG5LNmNBU3c?oc=5",
 "src": "MyNewsLA.com",
 "d": "2026-12-16T14:27+00:00"
-},
-{
-"t": "DTLA’s The Last Bookstore Appeals for Public Support",
-"u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUTlpYXh5bG1qc3d5M0xGMlhBWWM0OFlCN0xFR3VOWTdockp6Y3BMUTdxWWZPeGxJRnlqQ2l3MzRYemxIU291VUF0eVYtUG1jWDNyazdNR2ROU29ENHdVM0kxOVh5b19PeXVGN0FQOUtIci1rdTFpck9pbVJfSHdxaGR1UjhjaUhGLVNUX1V3Umc?oc=5",
-"src": "MyNewsLA.com",
-"d": "2026-12-15T19:59+00:00"
-},
-{
-"t": "The Last Bookstore Appeals for Public Support",
-"u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUndBUlV6T1VJX3cyZ0JHdUVwWmI2dlhZekkydXhRenFCSFo2MXp4dTd3VlVuU2JTc21EVmJwc0d1V01udktIRXlkWlMzVlozcTZWZTJLeHRmXzdkMDA2S0xiM2RYRFJLWHFZNDVPZFZxRE1oSTVBUERXb0NiX0FnNVNXTWxDQkRTZFlF?oc=5",
-"src": "MyNewsLA.com",
-"d": "2026-12-15T19:43+00:00"
-}
-]
-},
-{
-"w": "observatories",
-"name": "IceCube Neutrino Observatory",
-"lat": -89.99,
-"lon": -63.45,
-"id": "icecube",
-"news": [
-{
-"t": "IceCube Neutrino Observatory Plans Expansion to Increase Detection Capacity Eightfold",
-"u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zZDg2Q21VYXJvcFFkOUFrdVd4ZGlyM1l4UzE5RWMtQkFkSTdWVEtaQWFGLTFzUU1GS2FZTXRNaV9yUVFsOXdMNlNTZk1qN00tM3lNRDNUM0ZWblZUSTVFSlRXMGtVNnR0RXdmeA?oc=5",
-"src": "TechRitual",
-"d": "2026-12-16T08:24+00:00"
 }
 ]
 }
